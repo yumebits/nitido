@@ -63,10 +63,10 @@
 > 如果现在关闭，该任务可能只完成一半
 
 <  y el que está en espera no se hará.
->  ，等待中的 1 个任务也不会执行。
+> ，等待中的 1 个任务也不会执行。
 
 <  y los 
->  ，另外 
+> ，另外 
 
 <  que están en espera no se harán.
 >  个等待中的任务也不会执行。
@@ -384,7 +384,7 @@
 >  个进程
 
 <  y perderás lo que no hayas guardado en ese programa.
->  ，该程序中未保存的内容会丢失。
+> ，该程序中未保存的内容会丢失。
 
 <  finalizado.
 >  已结束。

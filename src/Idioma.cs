@@ -23,6 +23,10 @@ namespace Nitido
         // Letra para los idiomas que no usan alfabeto latino. Chino, japonés y coreano comparten signos que se dibujan distinto en cada uno.
         public static string Fonts { get { switch (Code) { case "zh": return ", Microsoft YaHei UI, Noto Sans CJK SC"; case "ja": return ", Yu Gothic UI, Meiryo UI, Noto Sans CJK JP"; case "ko": return ", Malgun Gothic, Noto Sans CJK KR"; default: return ""; } } }
         public static string Sep { get { return Code == "zh" || Code == "ja" ? "\u3001" : ", "; } }   // entre elementos de una lista
+        // Signos que el código agrega al final de una frase. Chino y japonés usan los suyos; en japonés y coreano la pregunta ya viene hecha en el texto.
+        public static string Dot { get { return Code == "zh" || Code == "ja" ? "\u3002" : "."; } }
+        public static string Par { get { return Code == "zh" || Code == "ja" ? "\uFF09" : ")"; } }
+        public static string Ask { get { switch (Code) { case "zh": return "\uFF1F"; case "ja": case "ko": return ""; default: return "?"; } } }
         public static System.Windows.Markup.XmlLanguage Xml { get { string c = Code; return System.Windows.Markup.XmlLanguage.GetLanguage(c == "zh" ? "zh-CN" : c == "ja" ? "ja-JP" : c == "ko" ? "ko-KR" : c); } }
 
         static void Init()

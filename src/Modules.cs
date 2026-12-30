@@ -504,7 +504,7 @@ namespace Nitido
                 case 0x8A150014: return L.T("no se encontró en winget");
                 case 0x8A150011: return L.T("la descarga no coincide con la firma esperada; no se instaló");
                 case 0x8A150109: return L.T("instalado, falta reiniciar");
-                default: return L.T("falló (código 0x") + code.ToString("X8") + ")";
+                default: return L.T("falló (código 0x") + code.ToString("X8") + L.Par;
             }
         }
     }

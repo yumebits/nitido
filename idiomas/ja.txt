@@ -63,10 +63,10 @@
 > 今閉じると、この作業が途中で終わる可能性があります
 
 <  y el que está en espera no se hará.
->  。待機中の 1 件は実行されません。
+> 。待機中の 1 件は実行されません。
 
 <  y los 
->  。待機中の 
+> 。待機中の 
 
 <  que están en espera no se harán.
 >  件は実行されません。
@@ -120,7 +120,7 @@
 > エクスプローラーを再起動すると反映される変更があります。
 
 < Hay cambios que se verán al cerrar sesión y volver a entrar.
-> サインアウトして入り直すと反映される変更があります。
+> サインアウトしてサインインし直すと反映される変更があります。
 
 < Hay cambios que se verán al reiniciar el equipo.
 > PC を再起動すると反映される変更があります。
@@ -219,7 +219,7 @@
 > エクスプローラーの再起動後。
 
 < al cerrar sesión y volver a entrar, porque Windows lee este valor una sola vez, al iniciar.
-> サインアウトして入り直した後。Windows はこの値をサインイン時に一度だけ読み込むためです。
+> サインアウトしてサインインし直した後。Windows はこの値をサインイン時に一度だけ読み込むためです。
 
 < al reiniciar el equipo, porque Windows lee este valor una sola vez, al encender.
 > PC の再起動後。Windows はこの値を起動時に一度だけ読み込むためです。
@@ -384,7 +384,7 @@
 >  個のプロセス
 
 <  y perderás lo que no hayas guardado en ese programa.
->  。保存していない内容は失われます。
+> 。保存していない内容は失われます。
 
 <  finalizado.
 >  を終了しました。
@@ -465,7 +465,7 @@
 > 削除対象として選択中
 
 < Ver cuánto ganaría
-> どれだけ減るか確認
+> どれだけ空くか確認
 
 < Calcular cuánto se puede compactar
 > 圧縮できる容量を計算
@@ -474,10 +474,10 @@
 > Windows に問い合わせています。数分かかります。
 
 < DISM no entregó el cálculo (código 
-> DISM が計算結果を返しませんでした(コード 
+> DISM が計算結果を返しませんでした（コード 
 
 < Podrías recuperar hasta 
-> 回収できる最大容量： 
+> 解放できる最大容量： 
 
 < Buscar
 > 検索
@@ -495,7 +495,7 @@
 > Windows コンポーネントを圧縮
 
 < Borra versiones viejas de archivos del sistema. Primero te dice cuánto ganarías, y ahí decides.
-> システム ファイルの古いバージョンを削除します。先にどれだけ減るかを表示し、その後で決められます。
+> システム ファイルの古いバージョンを削除します。先にどれだけ空くかを表示し、その後で決められます。
 
 < Más espacio
 > さらに空き容量を増やす
@@ -528,10 +528,10 @@
 > DISM の戻り値： 
 
 < Listo. Se recuperaron 
-> 完了しました。回収した容量： 
+> 完了しました。解放した容量： 
 
 < Listo. No quedaba casi nada por recuperar.
-> 完了しました。回収できるものはほとんどありませんでした。
+> 完了しました。解放できる容量はほとんどありませんでした。
 
 < No hay archivos de más de 50 MB
 > 50 MB を超えるファイルはありません
@@ -687,7 +687,7 @@
 > なくても可
 
 < Se quitan de tu usuario junto con sus datos locales. Puedes reinstalarlas gratis desde la Microsoft Store.
-> ローカル データと一緒にあなたのユーザーから削除されます。Microsoft Store から無料で再インストールできます。
+> ローカル データと一緒に現在のユーザーから削除されます。Microsoft Store から無料で再インストールできます。
 
 < Quitando apps
 > アプリを削除中
@@ -810,7 +810,7 @@
 > Windows のファイルを修復
 
 < Corre DISM y luego SFC, en el orden que recomienda Microsoft. Entre 10 y 30 minutos.
-> Microsoft が推奨する順に DISM、SFC を実行します。10 ~ 30 分かかります。
+> Microsoft が推奨する順に DISM、SFC を実行します。10～30 分かかります。
 
 < Reparando Windows
 > Windows を修復中
@@ -825,13 +825,13 @@
 > 確認が完了しました。修復があった場合は再起動してください。
 
 < Terminó con avisos (DISM 
-> 警告付きで終了しました(DISM 
+> 警告付きで終了しました（DISM 
 
 < , SFC 
 > 、SFC 
 
 < ). Revisa el detalle.
-> )。詳細を確認してください。
+> ）。詳細を確認してください。
 
 < Reparar winget
 > winget を修復
@@ -870,7 +870,7 @@
 > 電力レポート
 
 < Observa 60 segundos y te resume qué gasta procesador y qué impide suspender.
-> 60 秒間観察し、プロセッサを使っているものとスリープを妨げているものをまとめます。
+> 60 秒間監視し、プロセッサを使っているものとスリープを妨げているものをまとめます。
 
 < Revisar el disco
 > ディスクを確認
@@ -930,13 +930,13 @@
 > 従来のパネル
 
 < Observando 60 segundos…
-> 60 秒間観察しています…
+> 60 秒間監視しています…
 
 < Generando…
 > 作成中…
 
 < Windows no generó el informe (código 
-> Windows がレポートを作成しませんでした(コード 
+> Windows がレポートを作成しませんでした（コード 
 
 < Informe listo.
 > レポートの準備ができました。
@@ -957,7 +957,7 @@
 > 。ゲーム、ビデオ通話、動画の再生中は正常です。使っていないものがあれば閉じてください。
 
 < El informe completo habla de ahorro de energía. Que diga "errores" no significa que algo esté dañado.
-> 完全なレポートは省電力に関するものです。「エラー」とあっても、故障という意味ではありません。
+> レポート全体は省電力に関するものです。「エラー」とあっても、故障という意味ではありません。
 
 < Mostrar el archivo en su carpeta
 > ファイルをフォルダーで表示
@@ -966,7 +966,7 @@
 > 電力レポート
 
 < Ver informe completo
-> 完全なレポートを表示
+> レポート全体を表示
 
 < Carpeta de descargas renovada.
 > ダウンロード フォルダーを新しくしました。
@@ -1038,7 +1038,7 @@
 > 変更しないプログラム
 
 < Ahí las F funcionan normal, para no romper atajos como F3 y F8 en AutoCAD.
-> ここでは F キーが通常どおり動くため、AutoCAD の F3 や F8 などのショートカットに影響しません。
+> これらのプログラムでは F キーが通常どおり動くため、AutoCAD の F3 や F8 などのショートカットに影響しません。
 
 < Probar ahora
 > 今すぐ試す
@@ -1404,7 +1404,7 @@
 > あなたが判断
 
 < Tu usuario
-> あなたのユーザー
+> 現在のユーザー
 
 < Todo el equipo
 > PC 全体
@@ -1440,7 +1440,7 @@
 > インストール済み、再起動が必要です
 
 < falló (código 0x
-> 失敗しました(コード 0x
+> 失敗しました（コード 0x
 
 < Automático
 > 自動
@@ -2610,7 +2610,7 @@
 > 画面に入るファイルが増えます。
 
 < Inicio y Galería no son carpetas reales, sino accesos con un código propio anclados al panel izquierdo. El valor en 0 los desancla para tu usuario.
-> ホームとギャラリーは本物のフォルダーではなく、固有のコードを持つ、左パネルに固定された入口です。0 にすると、あなたのユーザーでは固定が外れます。
+> ホームとギャラリーは本物のフォルダーではなく、固有のコードを持つ、左パネルに固定された入口です。0 にすると、現在のユーザーでは固定が外れます。
 
 < Panel izquierdo más corto. Tus fotos siguen en Imágenes.
 > 左のパネルが短くなります。写真は「ピクチャ」に残っています。
@@ -2640,7 +2640,7 @@
 > なめらかなグラデーションや細部の多い写真でだけ違いがわかります。コピーを作り直すため、壁紙を設定し直してください。
 
 < Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
-> Windows は Num Lock の状態を 2 か所に記憶します。あなたのユーザーと、パスワード画面が使うプロファイルです。2 はオンを意味し、両方に書き込みます。
+> Windows は Num Lock の状態を 2 か所に記憶します。現在のユーザーと、パスワード画面が使うプロファイルです。2 はオンを意味し、両方に書き込みます。
 
 < Puedes escribir un PIN con el teclado numérico en cuanto enciendes. Con Inicio rápido activo a veces no se respeta.
 > 起動してすぐ、テンキーで PIN を入力できます。高速スタートアップがオンだと効かないことがあります。
@@ -2763,7 +2763,7 @@
 > Windows は更新時に、元に戻す場合に備えて各ファイルの前のバージョンを残します。Nítido はまず Microsoft のツール DISM に、そのバックアップの容量を問い合わせて表示します。同意した場合だけ、すでに置き換えられたものを削除します。
 
 < Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
-> たいていは、ほぼゼロから数 GB です。終わると実際に回収した容量を表示します。その後、一部の古い更新はアンインストールできなくなります。
+> たいていは、ほぼゼロから数 GB です。終わると実際に解放した容量を表示します。その後、一部の古い更新はアンインストールできなくなります。
 
 < Windows tiene varias listas de programas que abre al iniciar sesión. Apagar uno aquí no borra la línea: pone al lado una marca de "desactivado", la misma que usa el Administrador de tareas. Si lo enciendes, la marca cambia y vuelve a abrirse solo.
 > Windows には、サインイン時に開くプログラムの一覧がいくつかあります。ここでオフにしても項目は消えず、タスク マネージャーと同じ「無効」の印が付くだけです。オンにすると印が変わり、また自動で開きます。
@@ -2772,7 +2772,7 @@
 > 起動時に競い合うプログラムが減り、空き RAM が増えます。8 GB の PC では特に効果を感じやすい項目です。
 
 < Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
-> これらのアプリは、あなたのユーザーに最初から入っています。Nítido は、1 つずつ右クリック > アンインストール するのと同じように、Windows にアンインストールを依頼します。
+> これらのアプリは、現在のユーザーに最初から入っています。Nítido は、1 つずつ右クリック > アンインストール するのと同じように、Windows にアンインストールを依頼します。
 
 < winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
 > winget は Microsoft 公式のコマンド型インストーラーです。各プログラムのダウンロード先とファイルの指紋を載せた公開リストがあり、内容が指紋と一致しなければインストールしません。Nítido は、どれがほしいかを伝えるだけです。
@@ -2841,7 +2841,7 @@
 > 「Full charge」 が 「Design capacity」 の半分を下回っていたら、交換をおすすめします。
 
 < Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
-> Windows は 60 秒間、どのプログラムが動き、どれが PC のスリープを止めているかを観察します。終わると Nítido がまとめます。完全なレポートは、Windows の言語でウェブ ページとして保存されます。
+> Windows は 60 秒間、どのプログラムが動き、どれが PC のスリープを止めているかを監視します。終わると Nítido がまとめます。レポート全体は、Windows の言語でウェブ ページとして保存されます。
 
 < Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
 > 気づかないうちにプロセッサを使っているものや、PC がスリープしない理由を探すのに役立ちます。レポートの「エラー」は電力消費のことで、故障ではありません。
