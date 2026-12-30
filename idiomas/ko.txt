@@ -6,7 +6,7 @@
 > 문제가 발생했습니다: 
 
 < Reportar
-> 신고
+> 문제 보고
 
 < Inicio
 > 홈
@@ -63,10 +63,10 @@
 > 지금 닫으면 이 작업이 중간에 끊길 수 있습니다
 
 <  y el que está en espera no se hará.
->  . 대기 중인 1개는 실행되지 않습니다.
+> . 대기 중인 1개는 실행되지 않습니다.
 
 <  y los 
->  . 대기 중인 
+> . 대기 중인 
 
 <  que están en espera no se harán.
 >  개 작업은 실행되지 않습니다.
@@ -114,16 +114,16 @@
 > 진행 중
 
 < Sacar
-> 빼기
+> 제거
 
 < Hay cambios que se verán al reiniciar el Explorador.
-> 탐색기를 다시 시작하면 보이는 변경 사항이 있습니다.
+> 탐색기를 다시 시작하면 적용되는 변경 사항이 있습니다.
 
 < Hay cambios que se verán al cerrar sesión y volver a entrar.
-> 로그아웃했다가 다시 로그인하면 보이는 변경 사항이 있습니다.
+> 로그아웃했다가 다시 로그인하면 적용되는 변경 사항이 있습니다.
 
 < Hay cambios que se verán al reiniciar el equipo.
-> PC를 다시 시작하면 보이는 변경 사항이 있습니다.
+> PC를 다시 시작하면 적용되는 변경 사항이 있습니다.
 
 < Reiniciar Explorador
 > 탐색기 다시 시작
@@ -153,7 +153,7 @@
 > 비어 있음
 
 < Qué cambia exactamente
-> 정확히 무엇이 바뀌나
+> 정확히 무엇이 바뀌나요?
 
 < Valor
 > 값
@@ -222,7 +222,7 @@
 > 로그아웃했다가 다시 로그인한 뒤. Windows는 이 값을 로그인할 때 한 번만 읽습니다.
 
 < al reiniciar el equipo, porque Windows lee este valor una sola vez, al encender.
-> PC를 다시 시작한 뒤. Windows는 이 값을 켤 때 한 번만 읽습니다.
+> PC를 다시 시작한 뒤. Windows는 이 값을 시작할 때 한 번만 읽습니다.
 
 < Carpeta\nAcceso directo
 > 폴더\n바로 가기
@@ -279,7 +279,7 @@
 > 먼저 복원 지점 만들기(약 1분)
 
 < Si la Protección del sistema está apagada, se enciende para la unidad de Windows.
-> 시스템 보호가 꺼져 있으면 Windows 드라이브에 대해 켭니다.
+> 시스템 보호가 꺼져 있으면 Windows 드라이브의 시스템 보호를 켭니다.
 
 < Aplicar
 > 적용
@@ -384,7 +384,7 @@
 >  개 프로세스
 
 <  y perderás lo que no hayas guardado en ese programa.
->  . 저장하지 않은 내용은 사라집니다.
+> . 저장하지 않은 내용은 사라집니다.
 
 <  finalizado.
 >  종료됨.
@@ -423,10 +423,10 @@
 > 전원 관리 옵션
 
 < En un PC de escritorio moderno, Equilibrado (Balanced) rinde casi igual en juegos y consume menos electricidad. Los planes Ultimate con otro nombre suelen ser copias del mismo.
-> 최신 데스크톱에서는 '균형 조정'도 게임 성능이 거의 같고 전기는 덜 씁니다. 다른 이름의 Ultimate 계획은 대개 같은 계획의 복사본입니다.
+> 최신 데스크톱에서는 '균형 조정'도 게임 성능이 거의 같고 전기는 덜 씁니다. 다른 이름의 Ultimate 전원 관리 옵션은 대개 같은 옵션의 복사본입니다.
 
 < Este equipo solo ofrece un plan. Es normal en laptops modernas: el modo de energía se elige en Configuración > Sistema > Energía.
-> 이 PC에는 계획이 하나뿐입니다. 최신 노트북에서는 정상이며, 전원 모드는 설정 > 시스템 > 전원에서 고릅니다.
+> 이 PC에는 전원 관리 옵션이 하나뿐입니다. 최신 노트북에서는 정상이며, 전원 모드는 설정 > 시스템 > 전원에서 고릅니다.
 
 < Usar
 > 사용
@@ -462,7 +462,7 @@
 >  개 파일은 사용 중이라 건너뛰었습니다.
 
 < seleccionados para borrar
-> 삭제하도록 선택됨
+> 삭제 대상으로 선택됨
 
 < Ver cuánto ganaría
 > 얼마나 확보되는지 보기
@@ -687,7 +687,7 @@
 > 없어도 됨
 
 < Se quitan de tu usuario junto con sus datos locales. Puedes reinstalarlas gratis desde la Microsoft Store.
-> 로컬 데이터와 함께 내 사용자에서 제거됩니다. Microsoft Store에서 무료로 다시 설치할 수 있습니다.
+> 로컬 데이터와 함께 현재 사용자 계정에서 제거됩니다. Microsoft Store에서 무료로 다시 설치할 수 있습니다.
 
 < Quitando apps
 > 앱 제거 중
@@ -756,7 +756,7 @@
 > DNS 캐시 비우기
 
 < Cuando un sitio cambió de dirección y a ti no te abre.
-> 사이트 주소가 바뀌었는데 나만 열리지 않을 때 사용합니다.
+> 사이트 주소가 바뀌었는데 내 PC에서만 열리지 않을 때 사용합니다.
 
 < Vaciar
 > 비우기
@@ -921,7 +921,7 @@
 > 레지스트리 편집기
 
 < Herramientas oficiales de Windows, con el resultado a la vista.
-> Windows 공식 도구를 결과와 함께 볼 수 있습니다.
+> Windows 공식 도구를 실행하고 결과를 한눈에 볼 수 있습니다.
 
 < Diagnóstico
 > 진단
@@ -945,7 +945,7 @@
 > 1분 동안 프로세서를 가장 많이 쓴 것
 
 < Ningún programa gastó lo suficiente como para aparecer. Excelente.
-> 눈에 띄게 쓴 프로그램이 없습니다. 아주 좋습니다.
+> 프로세서를 눈에 띄게 많이 사용한 프로그램이 없습니다. 아주 좋습니다.
 
 < Programas que no dejan dormir al PC
 > PC의 절전을 막는 프로그램
@@ -1005,7 +1005,7 @@
 > Win+E 같은 조합은 그대로입니다. 작업 표시줄 버튼과 Ctrl+Esc는 일반 시작 메뉴를 엽니다.
 
 < Abrir con Alt + Espacio
-> Alt + 스페이스로 열기
+> Alt + Space로 열기
 
 < Columnas
 > 열 개수
@@ -1035,10 +1035,10 @@
 > Fn을 누르지 않고 음량, 음악, 밝기를 조절합니다. Ctrl, Alt, Shift와 함께 누르면 평소의 F 키로 작동합니다(Alt+F4, Ctrl+F5).
 
 < Programas donde no cambian
-> 바꾸지 않을 프로그램
+> F 키를 바꾸지 않을 프로그램
 
 < Ahí las F funcionan normal, para no romper atajos como F3 y F8 en AutoCAD.
-> 여기서는 F 키가 평소대로 작동해 AutoCAD의 F3, F8 같은 단축키에 영향이 없습니다.
+> 이 프로그램들에서는 F 키가 평소대로 작동해 AutoCAD의 F3, F8 같은 단축키에 영향이 없습니다.
 
 < Probar ahora
 > 지금 해 보기
@@ -1236,7 +1236,7 @@
 > 바꾸면 Nítido가 닫혔다가 다시 열립니다.
 
 < Reportar una falla o proponer una idea
-> 오류 신고 또는 아이디어 제안
+> 오류 보고 또는 아이디어 제안
 
 < Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
 > 무슨 일이 있었는지 쓰고, 어떤 데이터가 포함되는지 정확히 볼 수 있습니다. Nítido는 스스로 아무것도 보내지 않습니다.
@@ -1404,7 +1404,7 @@
 > 직접 판단
 
 < Tu usuario
-> 내 사용자
+> 현재 사용자
 
 < Todo el equipo
 > PC 전체
@@ -2568,7 +2568,7 @@
 > 바로 보입니다. 오래된 프로그램은 이 값을 읽지 않아 밝은 그대로입니다.
 
 < El menú nuevo de Windows 11 es una pieza con un código propio, el que ves en la ruta. Al registrar ese mismo código vacío en tu usuario, Windows intenta cargar el menú nuevo, no encuentra nada y muestra el clásico, que nunca se fue.
-> Windows 11의 새 메뉴는 경로에 보이는 고유 코드를 가진 구성 요소입니다. 같은 코드를 내 사용자에 빈 값으로 등록하면, Windows는 새 메뉴를 불러오려다 아무것도 찾지 못하고 늘 남아 있던 기존 메뉴를 보여 줍니다.
+> Windows 11의 새 메뉴는 경로에 보이는 고유 코드를 가진 구성 요소입니다. 같은 코드를 현재 사용자에 빈 값으로 등록하면, Windows는 새 메뉴를 불러오려다 아무것도 찾지 못하고 늘 남아 있던 기존 메뉴를 보여 줍니다.
 
 < El clic derecho trae todo de una vez, igual que en Windows 10. Es un truco no oficial: una actualización podría dejarlo sin efecto, pero no rompe nada.
 > Windows 10처럼 오른쪽 클릭에 모든 항목이 한 번에 나옵니다. 비공식 방법이라 업데이트로 효과가 없어질 수 있지만, 아무것도 망가지지 않습니다.
@@ -2610,7 +2610,7 @@
 > 화면에 더 많은 파일이 들어갑니다.
 
 < Inicio y Galería no son carpetas reales, sino accesos con un código propio anclados al panel izquierdo. El valor en 0 los desancla para tu usuario.
-> 홈과 갤러리는 진짜 폴더가 아니라 왼쪽 창에 고정된, 고유 코드를 가진 바로 가기입니다. 0이면 내 사용자에서 고정을 해제합니다.
+> 홈과 갤러리는 진짜 폴더가 아니라 왼쪽 창에 고정된, 고유 코드를 가진 바로 가기입니다. 0이면 현재 사용자 계정에서 고정을 해제합니다.
 
 < Panel izquierdo más corto. Tus fotos siguen en Imágenes.
 > 왼쪽 창이 짧아집니다. 사진은 '사진' 폴더에 그대로 있습니다.
@@ -2640,7 +2640,7 @@
 > 부드러운 그러데이션이나 세부가 많은 사진에서만 차이가 보입니다. 사본을 다시 만들도록 배경을 다시 지정하세요.
 
 < Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
-> Windows는 Num Lock 상태를 두 곳에 기억합니다. 내 사용자와 비밀번호 화면이 쓰는 프로필입니다. 2는 켜짐을 뜻하며, 두 곳에 모두 씁니다.
+> Windows는 Num Lock 상태를 두 곳에 기억합니다. 현재 사용자와 비밀번호 화면이 쓰는 프로필입니다. 2는 켜짐을 뜻하며, 두 곳에 모두 씁니다.
 
 < Puedes escribir un PIN con el teclado numérico en cuanto enciendes. Con Inicio rápido activo a veces no se respeta.
 > 켜자마자 숫자 키패드로 PIN을 입력할 수 있습니다. 빠른 시작이 켜져 있으면 적용되지 않을 때도 있습니다.
@@ -2772,7 +2772,7 @@
 > 켤 때 경쟁하는 프로그램이 줄고 여유 RAM이 늘어납니다. 8GB PC에서 가장 체감되는 것 중 하나입니다.
 
 < Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
-> 이 앱들은 내 사용자에 기본으로 설치되어 있습니다. Nítido는 하나하나 오른쪽 클릭 > 제거를 하는 것과 똑같이 Windows에 제거를 요청합니다.
+> 이 앱들은 현재 사용자에 기본으로 설치되어 있습니다. Nítido는 하나하나 오른쪽 클릭 > 제거를 하는 것과 똑같이 Windows에 제거를 요청합니다.
 
 < winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
 > winget은 Microsoft의 공식 명령줄 설치 도구입니다. 프로그램마다 내려받을 주소와 파일 지문이 적힌 공개 목록이 있고, 내려받은 것이 지문과 맞지 않으면 설치하지 않습니다. Nítido는 무엇을 원하는지 알려 줄 뿐입니다.
@@ -3519,7 +3519,7 @@
 > 프로세서를 일부러 제한합니다. 배터리를 쓸 때는 유용하지만, 전원에 연결했다면 '균형 조정'이 좋습니다.
 
 < Cambiar el plan
-> 계획 바꾸기
+> 전원 관리 옵션 바꾸기
 
 < disco SSD
 > SSD
@@ -3714,7 +3714,7 @@
 > 제대로 비교하려면 다시 시작하고, 아무것도 열지 않은 채 5분 기다린 뒤 두 번 모두 똑같이 측정하세요. 작은 변화는 '눈에 띄는 변화 없음'으로 나옵니다. 같은 PC라도 측정값이 완전히 같을 수는 없기 때문입니다.
 
 < Lee datos que Windows ya tiene: tipo y salud del disco, espacio, memoria, programas de inicio, reinicios pendientes, plan de energía, antivirus y pantalla. Los compara con límites simples. No cambia nada ni envía nada.
-> Windows가 이미 가진 데이터를 읽습니다: 디스크 종류와 상태, 공간, 메모리, 시작 프로그램, 대기 중인 다시 시작, 전원 계획, 백신, 화면. 간단한 기준과 비교할 뿐 아무것도 바꾸거나 보내지 않습니다.
+> Windows가 이미 가진 데이터를 읽습니다: 디스크 종류와 상태, 공간, 메모리, 시작 프로그램, 대기 중인 다시 시작, 전원 관리 옵션, 백신, 화면. 간단한 기준과 비교할 뿐 아무것도 바꾸거나 보내지 않습니다.
 
 < No puede ver la temperatura, el polvo, una memoria dañada ni un mal cable. Si todo sale bien y el PC sigue lento, revisa eso primero.
 > 온도, 먼지, 고장 난 메모리, 불량 케이블은 볼 수 없습니다. 모두 정상인데 PC가 계속 느리다면 그것부터 확인하세요.
