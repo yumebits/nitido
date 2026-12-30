@@ -2811,7 +2811,7 @@
 > 数値は下がりますが、しばらくするとまた上がります。空き RAM があっても PC は速くなりません。Windows はわざと埋めています。
 
 < Windows guarda una copia de referencia de sus propios archivos. Primero, DISM compara esa copia con la de Microsoft y descarga lo que esté dañado. Después, SFC revisa cada archivo de Windows contra la referencia y reemplaza los malos. Por eso el orden importa.
-> Windows は自分のファイルの基準となるコピーを持っています。まず DISM がそのコピーを Microsoft のものと比べ、壊れた部分をダウンロードします。次に SFC が各ファイルを基準と照らし合わせ、問題のあるものを置き換えます。だから順番が大切です。
+> Windows は自分のファイルの基準となるコピーを持っています。まず DISM がそのコピーを Microsoft のものと比べ、壊れた部分を直すために正しいファイルをダウンロードします。次に SFC が各ファイルを基準と照らし合わせ、問題のあるものを置き換えます。だから順番が大切です。
 
 < Arregla errores extraños, cierres y actualizaciones que fallan. No toca tus archivos ni tus programas.
 > 原因不明のエラー、異常終了、失敗する更新を直します。あなたのファイルやプログラムには触れません。

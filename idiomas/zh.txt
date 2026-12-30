@@ -2103,7 +2103,7 @@
 > 推荐项，外加关闭后台录制，并让显卡自行调度任务。
 
 < Máxima privacidad
-> 最大隐私
+> 最高隐私保护
 
 < Todo lo que limita telemetría, anuncios, IA y rastreo. No toca apariencia ni rendimiento.
 > 所有限制遥测、广告、AI 和跟踪的项目。不改变外观和性能。
@@ -2286,13 +2286,13 @@
 > 少一个进程，磁盘和网络占用也略少。不要期待速度大幅提升。
 
 < Son tareas que Windows ejecuta por su cuenta cuando el PC está quieto. Una recorre tus programas y drivers para ver si sirven en la próxima versión de Windows y otra envía estadísticas de uso. Apagarlas es como quitar esas citas del calendario: el programa sigue ahí, pero nadie lo llama.
-> 这些是电脑空闲时 Windows 自行执行的任务。其中一个会检查你的程序和驱动是否适用于下一版 Windows，另一个发送使用统计。关闭它们就像从日历上取消约会：程序还在，但没人叫它。
+> 这些是电脑空闲时 Windows 自行执行的任务。其中一个会检查你的程序和驱动是否适用于下一版 Windows，另一个发送使用统计。关闭它们就像从日历上取消日程：程序还在，但没人去调用它。
 
 < En un disco mecánico se puede notar, porque leían muchos archivos. En un SSD, casi nada. Windows podría tardar más en ofrecerte la próxima versión.
 > 在机械硬盘上可能会有感觉，因为它们会读取很多文件。在固态硬盘上几乎没有差别。Windows 可能会更晚向你提供下一个版本。
 
 < Windows crea un código único para tu usuario. Si dos apps lo leen, sus redes de publicidad saben que eres la misma persona y juntan lo que hiciste en ambas. Con el valor en 0, Windows no les entrega ese código.
-> Windows 会为你的账户创建一个唯一代码。如果两个应用读取它，它们的广告网络就知道你是同一个人，并把你在两边的行为合并起来。设为 0 后，Windows 不再提供这个代码。
+> Windows 会为当前用户创建一个唯一代码。如果两个应用读取它，它们的广告网络就知道你是同一个人，并把你在两边的行为合并起来。设为 0 后，Windows 不再提供这个代码。
 
 < Verás la misma cantidad de anuncios, pero menos personalizados. No afecta a los anuncios del navegador, que usan otros métodos.
 > 广告数量不变，只是个性化程度降低。不影响浏览器中的广告，它们用的是其他方法。
@@ -2322,10 +2322,10 @@
 > 屏幕键盘的建议会不那么个性化。使用实体键盘时没有任何感觉。
 
 < Windows revisa cuántas veces puede pedirte opinión en un período. Al dejar esa cuota en 0, nunca le toca preguntar.
-> Windows 会检查在一段时间内可以询问你意见的次数。把配额设为 0，就永远轮不到它询问。
+> Windows 会检查在一段时间内可以询问你意见的次数。把次数上限设为 0，它就不会再询问了。
 
 < Desaparecen avisos del tipo "¿qué tan probable es que recomiendes Windows?".
-> 不再出现“你有多大可能推荐 Windows?”之类的提示。
+> 不再出现“你有多大可能推荐 Windows？”之类的提示。
 
 < Cada letra que escribes en la búsqueda de Inicio se envía a Bing para traer resultados web, y el panel espera esa respuesta. Los dos valores le dicen al buscador que se quede solo con lo que hay en tu PC.
 > 你在“开始”搜索中输入的每个字母都会发送给必应以获取网页结果，面板还要等待回应。这两个值让搜索只使用你电脑上的内容。
@@ -2466,7 +2466,7 @@
 > 应用商店的应用即使关闭后也可以继续运行，以便更新和通知你。这个总开关一次性取消它们的权限。
 
 < Se libera algo de RAM y batería. Pueden dejar de llegar avisos de apps de la Store cerradas. No afecta a programas normales como Chrome o Steam.
-> 节省一些内存和电量。已关闭的应用商店应用可能不再发送通知。不影响 Chrome 或 Steam 等普通程序。
+> 释放一些内存并节省电量。已关闭的应用商店应用可能不再发送通知。不影响 Chrome 或 Steam 等普通程序。
 
 < El efecto de vidrio de la barra y los menús obliga a la gráfica a desenfocar lo que hay detrás cada vez que algo se mueve. En 0, Windows pinta un color sólido.
 > 任务栏和菜单的玻璃效果要求显卡在每次移动时模糊后面的内容。设为 0 后，Windows 使用纯色。
@@ -2499,7 +2499,7 @@
 > 开机多花几秒（固态硬盘上不多）。好处是关机能解决与重启相同的问题。
 
 < MapsBroker es un servicio que mantiene al día los mapas descargados para verlos sin internet. De fábrica se inicia solo; en manual (3), Windows lo abre únicamente si una app lo pide.
-> MapsBroker 是让已下载地图保持最新、以便离线查看的服务。默认自动启动；设为手动（3）后，只有应用请求时 Windows 才会打开它。
+> MapsBroker 是让已下载地图保持最新、以便离线查看的服务。默认自动启动；设为手动（3）后，只有应用请求时 Windows 才会启动它。
 
 < Un servicio menos en segundo plano. Google Maps y otros mapas en el navegador no lo usan.
 > 少一个后台服务。浏览器中的 Google 地图等不使用它。
@@ -2565,7 +2565,7 @@
 > 共两个值：一个用于应用，另一个用于任务栏、“开始”和菜单。0 表示“不使用浅色主题”。与在“设置”中选择深色完全相同。
 
 < Se ve al momento. Los programas antiguos siguen claros porque no consultan este valor.
-> 立即可见。旧程序仍为浅色，因为它们不读取这个值。
+> 立即生效。旧程序仍为浅色，因为它们不读取这个值。
 
 < El menú nuevo de Windows 11 es una pieza con un código propio, el que ves en la ruta. Al registrar ese mismo código vacío en tu usuario, Windows intenta cargar el menú nuevo, no encuentra nada y muestra el clásico, que nunca se fue.
 > Windows 11 的新菜单是一个有自己代码的组件，就是路径中看到的那个。把同样的代码以空值注册到当前用户下，Windows 尝试加载新菜单却什么也找不到，就会显示从未离开的经典菜单。
@@ -2754,7 +2754,7 @@
 > 释放空间，但无法再恢复这些文件。
 
 < Recorre tu carpeta de usuario, mide cada archivo y ordena los más grandes. Por la carpeta y el tipo deduce de qué programa es. No abre ni modifica ninguno.
-> 扫描你的用户文件夹，测量每个文件并列出最大的。根据文件夹和类型推断属于哪个程序。不会打开或修改任何文件。
+> 扫描你的用户文件夹，统计每个文件的大小并列出最大的。根据文件夹和类型推断属于哪个程序。不会打开或修改任何文件。
 
 < Suele ser la forma más efectiva de ganar espacio. "Puedes borrarlo" es seguro, "No a mano" significa que hay que desinstalar el programa dueño, y "Tú decides" son archivos tuyos.
 > 这通常是腾出空间最有效的方法。“可以删除”是安全的；“不要手动删除”表示应卸载所属程序；“由你决定”是你自己的文件。
@@ -2811,13 +2811,13 @@
 > 数字会下降，不久又会回升。空闲内存不会让电脑更快：Windows 是有意填满它的。
 
 < Windows guarda una copia de referencia de sus propios archivos. Primero, DISM compara esa copia con la de Microsoft y descarga lo que esté dañado. Después, SFC revisa cada archivo de Windows contra la referencia y reemplaza los malos. Por eso el orden importa.
-> Windows 保存着自身文件的参考副本。首先，DISM 把该副本与 Microsoft 的进行比较，并下载损坏的部分。然后 SFC 对照参考副本检查每个 Windows 文件，替换有问题的。所以顺序很重要。
+> Windows 保存着自身文件的参考副本。首先，DISM 把该副本与 Microsoft 的进行比较，并下载完好的文件来替换损坏的部分。然后 SFC 对照参考副本检查每个 Windows 文件，替换有问题的。所以顺序很重要。
 
 < Arregla errores extraños, cierres y actualizaciones que fallan. No toca tus archivos ni tus programas.
 > 可修复奇怪的错误、崩溃和失败的更新。不会触碰你的文件和程序。
 
 < A veces una descarga queda a medias y Windows Update insiste con el archivo dañado. Se detienen sus servicios, se cambia de nombre su carpeta de trabajo y se vuelven a encender: empieza con una carpeta limpia.
-> 有时下载中断，而 Windows 更新会一直使用损坏的文件。此操作停止相关服务，重命名工作文件夹，再重新启动：从干净的文件夹开始。
+> 有时下载中断，而 Windows 更新会一直使用损坏的文件。此操作停止相关服务，重命名工作文件夹，再重新启动这些服务：从干净的文件夹开始。
 
 < Se vacía el historial visible de actualizaciones, pero siguen instaladas. La próxima búsqueda tarda más.
 > 可见的更新历史会清空，但更新仍然已安装。下一次检查会更久。
