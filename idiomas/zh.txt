@@ -2859,7 +2859,7 @@
 > 这是 Nítido“历史记录”之外的第二重保障。不会备份你的文档。
 
 < Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
-> 要响应键盘，就必须有程序在监听。它就是没有窗口运行的 Nitido.exe。它检查每个按键，只为判断是否是你配置过的；不会保存或发送你输入的内容。通过“启动”文件夹中的快捷方式随 Windows 启动。
+> 要响应键盘，就必须有一个程序在等待按键。它就是没有窗口运行的 Nitido.exe。它检查每个按键，只为判断是否是你配置过的；不会保存或发送你输入的内容。通过“启动”文件夹中的快捷方式随 Windows 启动。
 
 < Usa algo de RAM mientras está activo. Si lo apagas, se cierra y se borra ese acceso directo.
 > 运行时会占用一些内存。关闭后程序退出，快捷方式也会删除。

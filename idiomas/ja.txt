@@ -2529,7 +2529,7 @@
 > HDD の負担は減りますが、ファイルやメールの検索が数秒から数分になります。SSD ではおすすめしません。
 
 < El Explorador esconde el final del nombre de los archivos conocidos. Un virus puede llamarse "factura.pdf.exe" y tú verías "factura.pdf". En 0, muestra el nombre completo.
-> エクスプローラーは、既知のファイルの名前の末尾を隠します。ウイルスが「invoice.pdf.exe」という名前でも「invoice.pdf」としか見えません。0 にすると完全な名前を表示します。
+> エクスプローラーは、既知の種類のファイルでは名前の末尾を隠します。ウイルスが「invoice.pdf.exe」という名前でも「invoice.pdf」としか見えません。0 にすると完全な名前を表示します。
 
 < Verás .docx, .pdf o .exe siempre. Al renombrar, cuida no borrar esa parte.
 > .docx、.pdf、.exe が常に見えます。名前を変えるときは、この部分を消さないよう注意してください。
@@ -2670,7 +2670,7 @@
 > マウスをつないでも、専用ソフトがインストールされません。機器は基本ドライバーで動きます。
 
 < Algunos fabricantes graban un pequeño programa en la BIOS y Windows lo ejecuta en cada arranque, incluso después de formatear. Por ahí se reinstalan solos los asistentes de la marca. Con 1, Windows no lo ejecuta.
-> BIOS に小さなプログラムを入れているメーカーがあり、Windows は再インストール後も含めて起動のたびに実行します。メーカーのソフトが勝手に戻ってくるのはこのためです。1 にすると、Windows は実行しません。
+> BIOS に小さなプログラムを入れているメーカーがあり、Windows は再インストール後も含めて起動のたびに実行します。メーカーのソフトが勝手に戻ってくるのはこのためです。1 にすると、Windows はこのプログラムを実行しません。
 
 < Los programas del fabricante no vuelven a aparecer. En un PC armado normalmente no hay diferencia. En algunas laptops, el rastreo antirrobo depende de esto.
 > メーカーのソフトが戻ってこなくなります。自作 PC では普通は違いがありません。一部のノート PC では、盗難対策の追跡がこれに依存しています。
