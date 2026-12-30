@@ -689,7 +689,7 @@ finally { if($null -eq $old){Remove-ItemProperty $k SystemRestorePointCreationFr
         public static Config Load()
         {
             var c = Json.Load<Config>(Paths.Config);
-            if (c.Theme == "auto") { c.Theme = "verde-claro"; c.FollowWindows = true; }      // nombres de la versión 1.0
+            if (c.Theme == "auto") { c.Theme = "xazul-noche"; c.FollowWindows = false; }     // la primera vez que se abre
             else if (c.Theme == "claro") c.Theme = "verde-claro"; else if (c.Theme == "oscuro") c.Theme = "verde-noche";
             return c;
         }
