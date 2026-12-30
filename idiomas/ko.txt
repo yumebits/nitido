@@ -969,7 +969,7 @@
 > 전체 보고서 보기
 
 < Carpeta de descargas renovada.
-> 다운로드 폴더를 새로 만들었습니다.
+> Windows 업데이트의 다운로드 폴더를 새로 만들었습니다.
 
 < Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
 > 완료했습니다. 열린 창에서 '업데이트 확인'을 누르세요.

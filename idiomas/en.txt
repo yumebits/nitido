@@ -970,7 +970,7 @@
 > Open full report
 
 < Carpeta de descargas renovada.
-> Download folder renewed.
+> The Windows Update download folder was reset.
 
 < Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
 > Done. In the window that opened, press "Check for updates".

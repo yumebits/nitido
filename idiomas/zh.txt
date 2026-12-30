@@ -117,13 +117,13 @@
 > 移除
 
 < Hay cambios que se verán al reiniciar el Explorador.
-> 部分更改将在重启资源管理器后显示。
+> 部分更改将在重启资源管理器后生效。
 
 < Hay cambios que se verán al cerrar sesión y volver a entrar.
-> 部分更改将在注销并重新登录后显示。
+> 部分更改将在注销并重新登录后生效。
 
 < Hay cambios que se verán al reiniciar el equipo.
-> 部分更改将在重启电脑后显示。
+> 部分更改将在重启电脑后生效。
 
 < Reiniciar Explorador
 > 重启资源管理器
@@ -144,7 +144,7 @@
 >  需要重启。
 
 <  Se ve al volver a iniciar sesión.
->  重新登录后可见。
+>  重新登录后生效。
 
 < no existe, manda el de fábrica
 > 未设置，使用 Windows 默认值
@@ -465,13 +465,13 @@
 > 已选择删除
 
 < Ver cuánto ganaría
-> 看看能省多少
+> 看看能释放多少空间
 
 < Calcular cuánto se puede compactar
 > 计算可压缩的空间
 
 < Preguntándole a Windows. Tarda un par de minutos.
-> 正在询问 Windows，需要几分钟。
+> 正在向 Windows 查询，需要几分钟。
 
 < DISM no entregó el cálculo (código 
 > DISM 未返回计算结果（代码 
@@ -495,19 +495,19 @@
 > 压缩 Windows 组件
 
 < Borra versiones viejas de archivos del sistema. Primero te dice cuánto ganarías, y ahí decides.
-> 删除系统文件的旧版本。先告诉你能省多少，再由你决定。
+> 删除系统文件的旧版本。先告诉你能释放多少空间，再由你决定。
 
 < Más espacio
 > 更多空间
 
 < Vale la pena.
-> 值得做。
+> 值得执行。
 
 <  Windows también lo recomienda.
 >  Windows 也建议这样做。
 
 < Es poco: probablemente no vale la pena.
-> 空间很小：可能不值得。
+> 可回收的空间很少：可能不值得。
 
 < Respaldos de versiones viejas: 
 > 旧版本备份： 
@@ -600,7 +600,7 @@
 > 缺少 Microsoft 官方安装工具 winget。
 
 < Se instala desde la Microsoft Store con el nombre "Instalador de aplicación".
-> 可在 Microsoft Store 中以“应用安装程序”为名安装。
+> 可在 Microsoft Store 中搜索“应用安装程序”进行安装。
 
 < Abrir la Store
 > 打开应用商店
@@ -675,7 +675,7 @@
 > 正在查找预装应用…
 
 < No queda ninguna app preinstalada de la lista. Ya está limpio.
-> 列表中的预装应用都已不在，已经很干净了。
+> 列表中没有剩余的预装应用了，已经很干净了。
 
 < Quitar
 > 移除
@@ -687,7 +687,7 @@
 > 非必需
 
 < Se quitan de tu usuario junto con sus datos locales. Puedes reinstalarlas gratis desde la Microsoft Store.
-> 将从你的用户中移除，并删除其本地数据。可以从 Microsoft Store 免费重新安装。
+> 将从当前用户账户中移除，并删除其本地数据。可以从 Microsoft Store 免费重新安装。
 
 < Quitando apps
 > 正在移除应用
@@ -870,7 +870,7 @@
 > 能耗报告
 
 < Observa 60 segundos y te resume qué gasta procesador y qué impide suspender.
-> 观察 60 秒，总结哪些程序占用处理器、哪些阻止睡眠。
+> 监测 60 秒，总结哪些程序占用处理器、哪些阻止睡眠。
 
 < Revisar el disco
 > 检查磁盘
@@ -930,7 +930,7 @@
 > 经典面板
 
 < Observando 60 segundos…
-> 正在观察 60 秒…
+> 正在监测 60 秒…
 
 < Generando…
 > 正在生成…
@@ -969,7 +969,7 @@
 > 查看完整报告
 
 < Carpeta de descargas renovada.
-> 下载文件夹已更新。
+> Windows 更新的下载文件夹已重置。
 
 < Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
 > 完成。在打开的窗口中点击“检查更新”。
@@ -2760,7 +2760,7 @@
 > 这通常是腾出空间最有效的方法。“可以删除”是安全的；“不要手动删除”表示应卸载所属程序；“由你决定”是你自己的文件。
 
 < Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
-> Windows 更新时会保留每个文件的旧版本，以便需要时退回。Nítido 先向 Microsoft 的工具 DISM 询问这些备份占用多少并告诉你。只有你同意后，才会删除已被替换的版本。
+> Windows 更新时会保留每个文件的旧版本，以便需要时退回。Nítido 先向 Microsoft 的工具 DISM 查询这些备份占用多少空间，并告诉你。只有你同意后，才会删除已被替换的版本。
 
 < Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
 > 通常从几乎没有到几 GB 不等。完成后会告诉你实际回收了多少。之后将无法卸载某些旧更新。
@@ -2841,7 +2841,7 @@
 > 如果“Full charge”低于“Design capacity”的一半，建议更换电池。
 
 < Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
-> Windows 用 60 秒观察哪些程序在工作、哪些要求电脑不要睡眠。结束后由 Nítido 总结。完整报告保存为网页，使用你的 Windows 语言。
+> Windows 用 60 秒监测哪些程序在工作、哪些要求电脑不要睡眠。结束后由 Nítido 总结。完整报告保存为网页，使用你的 Windows 语言。
 
 < Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
 > 有助于发现哪些程序在不知不觉中占用处理器，或电脑为什么无法睡眠。报告中的“错误”指的是耗电，不是故障。
@@ -3789,7 +3789,7 @@
 > 完成。请重启电脑让 Windows 生效。
 
 < Windows protege algunos de sus servicios incluso del administrador. Reinicia y vuelve a buscar: varios se arreglan solos cuando Windows Update revive.
-> Windows 会保护部分服务，连管理员也无法更改。请重启后再搜索一次：Windows Update 恢复后，有几项会自行修复。
+> Windows 会保护部分服务，连管理员也无法更改。请重启后再搜索一次：Windows 更新恢复后，有几项会自行修复。
 
 < Se repararon {0} de {1}
 > 已修复 {0} / {1}
@@ -3798,7 +3798,7 @@
 > 正在搜索更新
 
 < Preguntando a Windows Update…
-> 正在询问 Windows Update…
+> 正在向 Windows 更新查询…
 
 < No hay actualizaciones pendientes.
 > 没有待安装的更新。
@@ -3834,7 +3834,7 @@
 > 阻止某一个 Windows 更新
 
 < Abrir Windows Update
-> 打开 Windows Update
+> 打开 Windows 更新
 
 < No cambiaste nada.
 > 你没有更改任何内容。
@@ -3861,7 +3861,7 @@
 > Windows 不允许更改：{0}
 
 < Windows Update no respondió. 
-> Windows Update 没有响应。 
+> Windows 更新没有响应。 
 
 < Actualización bloqueada: 
 > 已阻止更新： 
@@ -3879,10 +3879,10 @@
 > 其他已有的账户不受影响。
 
 < Destrabar una descarga de Windows Update
-> 解决 Windows Update 下载卡住
+> 解决 Windows 更新下载卡住
 
 < Reinicia sus servicios y su carpeta de descargas cuando una actualización se queda a medias.
-> 更新卡在一半时，重启其服务并重置下载文件夹。
+> 更新卡在一半时，重启其服务并重置其下载文件夹。
 
 < Destrabar
 > 解决
@@ -3891,7 +3891,7 @@
 > 清除其他优化工具留下的限制
 
 < Busca bloqueos que quedaron puestos: Windows Update apagado, opciones en gris, servicios desactivados. Tú eliges cuáles quitar.
-> 查找仍然存在的限制：Windows Update 被关闭、选项变灰、服务被禁用。由你选择移除哪些。
+> 查找仍然存在的限制：Windows 更新被关闭、选项变灰、服务被禁用。由你选择移除哪些。
 
 < Solo la que te da problemas; las demás siguen llegando. Buscar puede tardar un par de minutos.
 > 只阻止有问题的那一个，其他更新照常。搜索可能需要几分钟。
@@ -3939,7 +3939,7 @@
 > 其他程序留下了 {0} 项限制
 
 < Afectan a Windows Update, la protección u otras partes importantes de Windows. Puedes ver cuáles son y quitarlos.
-> 它们影响 Windows Update、安全防护或 Windows 的其他重要部分。你可以查看并移除。
+> 它们影响 Windows 更新、安全防护或 Windows 的其他重要部分。你可以查看并移除。
 
 < Ver cuáles
 > 查看详情
@@ -4005,10 +4005,10 @@
 > 许多优化工具会写入策略，也就是企业用来锁定选项的规则。卸载这些工具后，规则仍会留下。Nítido 将一份已知的规则、服务和任务清单与 Windows 的默认状态比较，并显示多出来的部分。你在 Nítido 中开启的内容不会出现：请用它们各自的开关关闭。
 
 < Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
-> 变灰的选项会恢复，“由你的组织管理”会消失，Windows Update 也会恢复工作。如果移除隐私规则，Windows 会恢复默认的数据发送。它不能恢复已删除的应用或系统文件：那请使用“修复 Windows 文件”。
+> 变灰的选项会恢复，“由你的组织管理”会消失，Windows 更新也会恢复工作。如果移除隐私规则，Windows 会恢复默认的数据发送。它不能恢复已删除的应用或系统文件；如需恢复，请使用“修复 Windows 文件”。
 
 < Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
-> Windows Update 为每个更新保存一个“隐藏”标记。Nítido 询问有哪些待安装的更新，并给你选择的更新加上该标记，与 Microsoft 官方的隐藏更新工具相同。
+> Windows 更新会为每个更新保存一个“隐藏”标记。Nítido 查询有哪些待安装的更新，并给你选择的更新加上该标记，与 Microsoft 官方的隐藏更新工具相同。
 
 < Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
 > 该更新不再自动安装，其他更新照常。当 Microsoft 发布替代它的更新时，新的更新仍会到来。
@@ -4032,7 +4032,7 @@
 > 橙色
 
 < Windows Update está bloqueado
-> Windows Update 被阻止
+> Windows 更新被阻止
 
 < Sin él no llegan los parches de seguridad. Al quitar esto, Windows vuelve a buscar actualizaciones.
 > 没有它就收不到安全补丁。移除此限制后，Windows 会重新检查更新。
@@ -4179,4 +4179,4 @@
 > 金色
 
 < Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
-> 这台电脑上的 Windows Update 已关闭，因此没有可阻止的更新。如果是其他程序关闭的，可以在该程序中或在“修复”中重新开启。
+> 这台电脑上的 Windows 更新已关闭，因此没有可阻止的更新。如果是其他程序关闭的，可以在该程序中或在“修复”中重新开启。

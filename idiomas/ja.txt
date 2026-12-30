@@ -969,7 +969,7 @@
 > レポート全体を表示
 
 < Carpeta de descargas renovada.
-> ダウンロード フォルダーを新しくしました。
+> Windows Update のダウンロード用フォルダーを新しくしました。
 
 < Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
 > 完了しました。開いた画面で「更新プログラムのチェック」を押してください。
