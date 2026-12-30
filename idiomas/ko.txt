@@ -432,7 +432,7 @@
 > 사용
 
 < Plan de energía cambiado.
-> 전원 계획을 바꿨습니다.
+> 전원 관리 옵션을 바꿨습니다.
 
 < Calculando…
 > 계산 중…
@@ -1740,7 +1740,7 @@
 > '팁' 알림과 설정 안의 제안을 끕니다.
 
 < Sin "termina de configurar tu equipo"
-> '기기 설정 완료' 화면 없음
+> '장치 설정 완료' 화면 없음
 
 < Quita la pantalla que insiste con Microsoft 365, OneDrive y Edge después de actualizar.
 > 업데이트 뒤에 Microsoft 365, OneDrive, Edge를 권하는 화면을 없앱니다.
@@ -1920,7 +1920,7 @@
 > 탐색기를 '내 PC'로 열기
 
 < En vez de Inicio o Acceso rápido.
-> 홈이나 빠른 실행 대신.
+> 홈이나 즐겨찾기 대신.
 
 < Clic derecho en una app bloqueada y la cierras ahí mismo, sin Administrador de tareas.
 > 멈춘 앱을 오른쪽 버튼으로 눌러 그 자리에서 닫습니다. 작업 관리자가 필요 없습니다.
@@ -3513,7 +3513,7 @@
 > 종료로는 부족할 때가 있습니다. 빠른 시작을 쓰면 Windows가 상태를 저장하기 때문입니다. '다시 시작'을 쓰면 깨끗하게 시작합니다.
 
 < Está activo el plan de ahorro de energía
-> 절전 전원 계획이 켜져 있습니다
+> 절전 전원 관리 옵션이 켜져 있습니다
 
 < Limita el procesador a propósito. Sirve con batería; enchufado, conviene Equilibrado.
 > 프로세서를 일부러 제한합니다. 배터리를 쓸 때는 유용하지만, 전원에 연결했다면 '균형 조정'이 좋습니다.

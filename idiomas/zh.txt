@@ -828,7 +828,7 @@
 > 已完成，但有警告（DISM 
 
 < , SFC 
-> ,SFC 
+> ，SFC 
 
 < ). Revisa el detalle.
 > ）。请查看详情。
@@ -1569,7 +1569,7 @@
 > 用 XDM 下载的文件。
 
 < Está en OneDrive: si lo borras aquí, también se borra en la nube.
-> 位于 OneDrive:在这里删除，云端也会删除。
+> 位于 OneDrive：在这里删除，云端也会删除。
 
 < Disco virtual que usa 
 > 虚拟磁盘，使用者： 
@@ -1638,16 +1638,16 @@
 > Vanguard（Riot 反作弊）
 
 < Windows: dibujo de ventanas
-> Windows:窗口绘制
+> Windows：窗口绘制
 
 < Windows: núcleo y drivers
-> Windows:内核和驱动
+> Windows：内核和驱动
 
 < Windows: escritorio y barra
-> Windows:桌面和任务栏
+> Windows：桌面和任务栏
 
 < Windows: indexado de búsqueda
-> Windows:搜索索引
+> Windows：搜索索引
 
 < Ventana web de otra app (WebView2)
 > 其他应用的网页窗口（WebView2）
@@ -1692,7 +1692,7 @@
 > Windows 不记录也不上传你打开的应用和文档。
 
 < Sin reconocimiento de voz en la nube
-> 关闭联机语音识别
+> 关闭在线语音识别
 
 < Tu voz no se envía a Microsoft. El dictado con Win+H deja de funcionar.
 > 你的声音不会发送给 Microsoft。Win+H 听写将无法使用。
@@ -1791,7 +1791,7 @@
 > 精简 Edge
 
 < Quita compras, recompensas, noticias, recomendaciones y diagnóstico de Edge. Edge mostrará "administrado por tu organización": es normal.
-> 移除 Edge 的购物、奖励、新闻、推荐和诊断。Edge 会显示“由你的组织管理”:这是正常的。
+> 移除 Edge 的购物、奖励、新闻、推荐和诊断。Edge 会显示“由你的组织管理”：这是正常的。
 
 < Bloc de notas sin IA
 > 记事本不带 AI
@@ -2451,7 +2451,7 @@
 > 启动程序会更早出现。代价是全部同时打开：内存少或使用机械硬盘时，最初几秒可能更慢。Microsoft 没有公开说明这些值，某次更新可能会让它们失效。
 
 < Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
-> 当你把鼠标移到带箭头的选项上（例如桌面的“新建”）,Windows 不会立刻打开子菜单，而是等一下，以防你只是路过。这个等待是一个以毫秒保存的数字，默认 400，接近半秒。Nítido 把它改为 100。电脑并没有变快，只是不再等待。
+> 当你把鼠标移到带箭头的选项上（例如桌面的“新建”），Windows 不会立刻打开子菜单，而是等一下，以防你只是路过。这个等待是一个以毫秒保存的数字，默认 400，接近半秒。Nítido 把它改为 100。电脑并没有变快，只是不再等待。
 
 < Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
 > 经典子菜单出现得更快。Windows 11 的新菜单和现代应用有自己的时间，不会改变。没有设为 0，是因为那样会误开子菜单。
@@ -2646,7 +2646,7 @@
 > 开机后就能用数字键盘输入 PIN。开启快速启动时有时不起作用。
 
 < Windows Update tiene varios modos. El 3 significa "descarga, avisa y espera": no instala hasta que tú lo digas, y como no instala solo, tampoco llega al punto de reiniciar por su cuenta.
-> Windows 更新有多种模式。3 表示“下载、通知并等待”:在你同意之前不会安装，因此也不会自行重启。
+> Windows 更新有多种模式。3 表示“下载、通知并等待”：在你同意之前不会安装，因此也不会自行重启。
 
 < Verás el aviso de que hay actualizaciones listas. Si eliges instalarlas, ahí sí puede pedirte reiniciar. Hazlo al menos una vez al mes: traen parches de seguridad.
 > 你会看到更新已就绪的通知。如果选择安装，之后可能会要求重启。请至少每月安装一次：更新包含安全补丁。
@@ -2943,7 +2943,7 @@
 > 合并、拆分、压缩和转换 PDF，无需上传到网上。
 
 < Edita PDF gratis: texto, firmas y conversiones.
-> 免费编辑 PDF:文字、签名和转换。
+> 免费编辑 PDF：文字、签名和转换。
 
 < Notas sincronizadas y cifradas. Alternativa a Evernote.
 > 同步且加密的笔记。Evernote 的替代品。
@@ -3213,10 +3213,10 @@
 > 播放/暂停
 
 < Windows: servicios
-> Windows:服务
+> Windows：服务
 
 < Windows: audio
-> Windows:音频
+> Windows：音频
 
 < Verde claro
 > 浅绿
@@ -3732,7 +3732,7 @@
 > 没有发现其他程序留下的限制。
 
 < Servicio {0}: desactivado
-> 服务 {0}:已禁用
+> 服务 {0}：已禁用
 
 < automático
 > 自动
@@ -3741,7 +3741,7 @@
 > 需要时启动
 
 < Tarea {0}: apagada
-> 任务 {0}:已关闭
+> 任务 {0}：已关闭
 
 < se borra
 > 删除
@@ -3963,13 +3963,13 @@
 > 无 AI 的 Edge
 
 < Quita Copilot, la barra lateral, la redacción con IA y el modelo que Edge descarga a tu disco. Edge mostrará "administrado por tu organización": es normal.
-> 移除 Copilot、侧边栏、AI 写作，以及 Edge 下载到磁盘的模型。Edge 会显示“由你的组织管理”:这是正常的。
+> 移除 Copilot、侧边栏、AI 写作，以及 Edge 下载到磁盘的模型。Edge 会显示“由你的组织管理”：这是正常的。
 
 < Chrome sin IA
 > 无 AI 的 Chrome
 
 < Quita Gemini, el modo IA de la barra de direcciones, la ayuda para escribir y el modelo que Chrome descarga a tu disco. Chrome mostrará "administrado por tu organización": es normal.
-> 移除 Gemini、地址栏的 AI 模式、写作帮助，以及 Chrome 下载到磁盘的模型。Chrome 会显示“由你的组织管理”:这是正常的。
+> 移除 Gemini、地址栏的 AI 模式、写作帮助，以及 Chrome 下载到磁盘的模型。Chrome 会显示“由你的组织管理”：这是正常的。
 
 < Quitar la app la borra de tu usuario, pero Windows puede volver a ofrecerla. Una directiva le prohíbe traer desde internet los íconos y apps que Microsoft elige para Inicio y la barra. Dos marcas le dicen al instalador automático que Copilot ya pasó por aquí. El resto apaga sus avisos y su opción del clic derecho.
 > 移除应用会将它从你的账户中删除，但 Windows 可能会再次推荐它。一条策略禁止 Windows 从网上获取 Microsoft 为开始菜单和任务栏挑选的图标和应用。两个标记告诉自动安装程序 Copilot 已经装过。其余的关闭它的提示和右键选项。

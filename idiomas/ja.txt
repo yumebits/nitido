@@ -1812,7 +1812,7 @@
 > 位置情報をブロック
 
 < Ninguna app podrá ubicarte. Deja de funcionar "Encontrar mi dispositivo": piénsalo bien si es una laptop.
-> どのアプリも位置を取得できなくなります。「デバイスを探す」も使えなくなるので、ノート PC ではよく考えてください。
+> どのアプリも位置を取得できなくなります。「デバイスの検索」も使えなくなるので、ノート PC ではよく考えてください。
 
 < No contar qué apps abres
 > 開いたアプリを数えない
@@ -2109,7 +2109,7 @@
 > テレメトリ、広告、AI、追跡を制限するものすべて。外観と性能は変えません。
 
 < Pierdes la ubicación, Encontrar mi dispositivo y la lista de apps más usadas.
-> 位置情報、「デバイスを探す」、よく使うアプリの一覧が使えなくなります。
+> 位置情報、「デバイスの検索」、よく使うアプリの一覧が使えなくなります。
 
 < Sin IA
 > AI なし
