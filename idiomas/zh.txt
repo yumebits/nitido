@@ -3354,7 +3354,7 @@
 > 一次是刚开机时测的，另一次是使用几小时后测的。为了公平比较，请都在重启几分钟后测量。
 
 < El procesador estaba trabajando durante la medición. Cierra tus programas y repite.
-> 测量期间处理器正忙。请关闭程序后重新测量。
+> 测量期间处理器负载较高。请关闭程序后重新测量。
 
 < Windows se actualizó entre las dos mediciones, así que parte del cambio puede venir de ahí.
 > 两次测量之间 Windows 更新过，部分变化可能由此产生。
@@ -3363,13 +3363,13 @@
 > 先测量电脑状态，以便之后比较（30 秒）
 
 < Volver a medir el antes (30 segundos); reemplaza tus mediciones guardadas
-> 重新测量“之前”（30 秒）；会替换已保存的测量
+> 重新测量“之前”（30 秒）；会替换已保存的测量结果
 
 < No marcaste nada, así que no se cambió nada.
 > 你没有勾选任何项目，因此没有更改。
 
 < Medición guardada.
-> 测量已保存。
+> 测量结果已保存。
 
 < Windows no aceptó el cambio, así que quedó como estaba.
 > Windows 没有接受此更改，已保持原样。
@@ -3420,7 +3420,7 @@
 > Windows 安装在机械硬盘上
 
 < Suele ser lo que más frena a un PC: todo espera a que el disco gire y busque. Cambiarlo por un SSD se nota mucho más que cualquier ajuste.
-> 这通常是最拖慢电脑的原因：一切都要等磁盘转动和寻找。换成 SSD 的效果远比任何调整都明显。
+> 这通常是最拖慢电脑的原因：一切都要等磁盘旋转并查找数据。换成 SSD 的效果远比任何调整都明显。
 
 < Queda poco espacio: {0} libres
 > 空间不足：剩余 {0}
@@ -3453,7 +3453,7 @@
 > 内存用完后，Windows 会改用磁盘，而磁盘慢得多。
 
 < El procesador está ocupado: {0} %
-> 处理器正忙：{0}%
+> 处理器负载较高：{0}%
 
 < El que más lo usa ahora es {0}.
 > 目前占用最多的是 {0}。
@@ -3660,7 +3660,7 @@
 > 立即测量（30 秒）
 
 < Ya tienes la medición de antes
-> 已有“之前”的测量
+> 已有“之前”的测量结果
 
 < Del {0}: {1} de memoria en uso y {2} procesos.
 > {0}：已用内存 {1}，{2} 个进程。
@@ -3699,7 +3699,7 @@
 > 重新开始？
 
 < Se borran las dos mediciones y se toma una nueva de antes.
-> 将删除两次测量，并重新测量“之前”。
+> 将删除两次测量结果，并重新测量“之前”。
 
 < Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
 > 每次开启一项调整，Nítido 都会记下它留下的值。打开时会重新读取这些值并进行比较，如有不同就告诉你。它无法知道是谁改的：可能是 Windows 更新、其他程序，或你在设置中改的。
@@ -3714,7 +3714,7 @@
 > 为了公平比较，请重启，等 5 分钟且不打开任何东西，然后再测量，两次都一样。小的变化会显示为“无明显变化”，因为同一台电脑的两次测量不可能完全相同。
 
 < Lee datos que Windows ya tiene: tipo y salud del disco, espacio, memoria, programas de inicio, reinicios pendientes, plan de energía, antivirus y pantalla. Los compara con límites simples. No cambia nada ni envía nada.
-> 它读取 Windows 已有的数据：磁盘类型和健康状况、空间、内存、启动程序、待重启、电源计划、杀毒软件和屏幕，并与简单的界限比较。不会更改或发送任何内容。
+> 它读取 Windows 已有的数据：磁盘类型和健康状况、空间、内存、启动程序、待重启、电源计划、杀毒软件和屏幕，并与简单的标准比较。不会更改或发送任何内容。
 
 < No puede ver la temperatura, el polvo, una memoria dañada ni un mal cable. Si todo sale bien y el PC sigue lento, revisa eso primero.
 > 它看不到温度、灰尘、损坏的内存或有问题的线缆。如果一切正常但电脑仍然很慢，请先检查这些。
@@ -3723,7 +3723,7 @@
 > Windows 可以利用处理器的虚拟化功能，在恶意程序无法触及的独立区域检查驱动。这就是内存完整性。每次检查都会占用一点处理器时间。
 
 < En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
-> 在 2021 至 2023 年发布的测试中，游戏损失从几乎没有到约 15% 不等，在一款高端显卡上平均接近 5%。一些网络游戏的反作弊要求开启它。Nítido 会显示其状态，但不会关闭它：这是真正的保护，由你决定。
+> 在 2021 至 2023 年发布的测试中，游戏性能损失从几乎没有到约 15% 不等，在一款高端显卡上平均接近 5%。一些网络游戏的反作弊要求开启它。Nítido 会显示其状态，但不会关闭它：这是真正的保护，由你决定。
 
 < Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
 > 这台电脑由 {0} 管理。这些限制由其 IT 部门设置，因此 Nítido 不会更改。
@@ -3786,7 +3786,7 @@
 >  项限制已移除。
 
 < Listo. Reinicia el equipo para que Windows lo note.
-> 完成。请重启电脑让 Windows 生效。
+> 完成。请重启电脑以使更改生效。
 
 < Windows protege algunos de sus servicios incluso del administrador. Reinicia y vuelve a buscar: varios se arreglan solos cuando Windows Update revive.
 > Windows 会保护部分服务，连管理员也无法更改。请重启后再搜索一次：Windows 更新恢复后，有几项会自行修复。
@@ -3921,13 +3921,13 @@
 > 背景
 
 < Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> “带颜色”会给背景加一点淡淡的颜色。“纯黑白”使用纯白或纯黑。
+> “带颜色”会给背景加上淡淡的颜色。“纯黑白”使用纯白或纯黑。
 
 < Color
 > 颜色
 
 < Solo apaga la IA: Copilot, Recall, Click to Do, el servicio de IA, y la de Edge, Chrome, el Bloc de notas y Paint.
-> 只关闭 AI:Copilot、Recall、Click to Do、AI 服务，以及 Edge、Chrome、记事本和画图中的 AI。
+> 只关闭 AI：Copilot、Recall、Click to Do、AI 服务，以及 Edge、Chrome、记事本和画图中的 AI。
 
 < Pierdes la barra lateral de Edge. La app Copilot se desinstala aparte: Apps > Quitar apps de Windows.
 > 你会失去 Edge 侧边栏。Copilot 应用需另外卸载：应用 > 移除 Windows 应用。
