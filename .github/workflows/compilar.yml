@@ -21,7 +21,6 @@ jobs:
         run: call Compilar.cmd /s pruebas
       # Las pruebas cambian el registro de la máquina de GitHub, que se borra al terminar.
       - name: Pruebas
-        continue-on-error: true
         timeout-minutes: 8
         shell: pwsh
         env: { NITIDO_PRUEBAS: "1" }

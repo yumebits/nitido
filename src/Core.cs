@@ -192,6 +192,13 @@ namespace Nitido
         {
             using (var b = Root(root)) b.DeleteSubKeyTree(path, false);
         }
+        // Borra una clave que creó Nítido y también las de arriba que hayan quedado vacías, hasta la que ya existía antes.
+        public static void DropBack(string root, string key, RegState before)
+        {
+            DeleteTree(root, key);
+            string a = before == null ? null : before.Anchor; int i = key.LastIndexOf('\\');
+            if (i > 0 && !string.IsNullOrEmpty(a) && key.StartsWith(a + "\\", StringComparison.OrdinalIgnoreCase)) PruneEmpty(root, key.Substring(0, i), a);
+        }
         static string Anchor(string root, string path)
         {
             while (path.Length > 0 && !KeyExists(root, path)) { int i = path.LastIndexOf('\\'); path = i < 0 ? "" : path.Substring(0, i); }
@@ -564,7 +571,7 @@ namespace Nitido
                 try
                 {
                     if (!trusted && !Safe(e, c)) { Log.Write("Bloqueado al deshacer " + e.Id + ": " + c.Type + " " + c.Path + " " + c.Name); throw new InvalidOperationException(L.T("el historial contiene un cambio que Nítido no reconoce, así que no se aplicó")); }
-                    if (c.Type == "reg") { if (c.DropKey != null) Reg.DeleteTree(c.Root, c.DropKey); else Reg.Restore(c.Root, c.Path, c.Name, c.Before); }
+                    if (c.Type == "reg") { if (c.DropKey != null) Reg.DropBack(c.Root, c.DropKey, c.Before); else Reg.Restore(c.Root, c.Path, c.Name, c.Before); }
                     else if (c.Type == "svc") { if (Svc.Start(c.Name) != c.Start) Svc.SetStart(c.Name, c.Start); }
                     else if (c.Type == "task") SchTask.Set(c.Name, c.Enabled);
                     else if (c.Type == "wu") Parches.Back(c);

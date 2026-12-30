@@ -14,7 +14,7 @@ namespace Nitido{public static class Tests{
    foreach(var s in new[]{"DiagTrack","WSearch"}){Reg.Set("HKLM",@"SYSTEM\CurrentControlSet\Services\"+s,"Start",2,RegistryValueKind.DWord);}
    foreach(var t in all){ if(t.CmdOn!=null||t.Tasks.Count>0||t.Svcs.Count>0)continue;
      for(int mode=0;mode<3;mode++){ // 0: sin valor previo  1: con valor propio previo  2: ya estaba activo por otra app
-      foreach(var r in t.Regs){ if(r.DropKey!=null)Reg.DeleteTree(r.Root,r.DropKey);else{Reg.Delete(r.Root,r.Path,r.Name);}
+      foreach(var r in t.Regs){ if(r.DropKey!=null){Reg.DeleteTree(r.Root,r.DropKey);Reg.PruneEmpty(r.Root,r.DropKey.Substring(0,r.DropKey.LastIndexOf('\\')),"Software\\Classes");}else{Reg.Delete(r.Root,r.Path,r.Name);}
         if(mode==1&&r.DropKey==null)Reg.Set(r.Root,r.Path,r.Name,r.On is int?(object)7:"7",r.Kind); if(mode==2)Reg.Set(r.Root,r.Path,r.Name,r.On,r.Kind);}
       string before=Snap(t);
       try{ if(mode<2){Ok(!t.IsOn(),t.Id+" aparece activo antes");Engine.Apply(t);Ok(t.IsOn(),t.Id+" no quedó activo (modo "+mode+")");Engine.Revert(t);string af=Snap(t);Ok(before==af,t.Id+" no volvió igual (modo "+mode+")\n  "+before+"\n  "+af);}
