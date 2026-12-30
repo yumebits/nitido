@@ -3354,7 +3354,7 @@
 > 하나는 켠 직후에, 다른 하나는 몇 시간 쓴 뒤에 측정했습니다. 제대로 비교하려면 둘 다 다시 시작하고 몇 분 뒤에 측정하세요.
 
 < El procesador estaba trabajando durante la medición. Cierra tus programas y repite.
-> 측정하는 동안 프로세서가 일하고 있었습니다. 프로그램을 닫고 다시 측정하세요.
+> 측정하는 동안 프로세서 사용량이 높았습니다. 프로그램을 닫고 다시 측정하세요.
 
 < Windows se actualizó entre las dos mediciones, así que parte del cambio puede venir de ahí.
 > 두 측정 사이에 Windows가 업데이트되어 변화의 일부는 그 때문일 수 있습니다.
@@ -3453,7 +3453,7 @@
 > 메모리가 모자라면 Windows는 훨씬 느린 디스크를 대신 씁니다.
 
 < El procesador está ocupado: {0} %
-> 프로세서가 바쁩니다: {0}%
+> 프로세서 사용량이 높습니다: {0}%
 
 < El que más lo usa ahora es {0}.
 > 지금 가장 많이 쓰는 것은 {0}입니다.
@@ -3909,7 +3909,7 @@
 > Windows와 같게
 
 < Puro
-> 순색
+> 단색
 
 < Modo
 > 모드
@@ -3921,7 +3921,7 @@
 > 배경
 
 < Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> 색상 있음은 배경을 살짝 물들입니다. 순색은 완전한 흰색이나 검은색을 씁니다.
+> 색상 있음은 배경을 살짝 물들입니다. 단색은 완전한 흰색이나 검은색을 씁니다.
 
 < Color
 > 색상

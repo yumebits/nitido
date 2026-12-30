@@ -3354,7 +3354,7 @@
 > 片方は起動直後、もう片方は数時間使った後の測定です。正しく比べるには、どちらも再起動の数分後に測定してください。
 
 < El procesador estaba trabajando durante la medición. Cierra tus programas y repite.
-> 測定中にプロセッサが動いていました。プログラムを閉じてやり直してください。
+> 測定中にプロセッサの負荷が高い状態でした。プログラムを閉じてやり直してください。
 
 < Windows se actualizó entre las dos mediciones, así que parte del cambio puede venir de ahí.
 > 2 回の測定の間に Windows が更新されたため、変化の一部はその影響かもしれません。
@@ -3453,7 +3453,7 @@
 > 足りなくなると、Windows は代わりにずっと遅いディスクを使います。
 
 < El procesador está ocupado: {0} %
-> プロセッサが忙しい状態です：{0}%
+> プロセッサの負荷が高い状態です：{0}%
 
 < El que más lo usa ahora es {0}.
 > 今いちばん使っているのは {0} です。
@@ -3474,7 +3474,7 @@
 > 変更する
 
 < Falta el driver de la gráfica
-> グラフィックのドライバーがありません
+> グラフィックス ドライバーがありません
 
 < Windows está usando uno básico, sin aceleración. Descarga el correcto desde la página de NVIDIA, AMD, Intel o de la marca de tu equipo.
 > Windows は高速化のない基本ドライバーを使っています。NVIDIA、AMD、Intel、または PC メーカーのサイトから正しいものをダウンロードしてください。
@@ -3516,7 +3516,7 @@
 > 省電力の電源プランが有効です
 
 < Limita el procesador a propósito. Sirve con batería; enchufado, conviene Equilibrado.
-> プロセッサをわざと制限します。バッテリー使用時には便利ですが、電源接続時は「バランス」が適しています。
+> プロセッサを意図的に制限します。バッテリー使用時には便利ですが、電源接続時は「バランス」が適しています。
 
 < Cambiar el plan
 > プランを変更
@@ -3723,7 +3723,7 @@
 > Windows はプロセッサの仮想化を使い、悪意のあるプログラムが届かない別の場所でドライバーを調べられます。これがメモリ整合性です。調べるたびにプロセッサの時間を少し使います。
 
 < En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
-> 2021 年から 2023 年に公開されたテストでは、ゲームへの影響はほぼゼロから約 15% までで、ハイエンドのグラフィックでの平均は 5% 前後でした。不正対策のためにオンを必須とするオンライン ゲームもあります。Nítido は状態を表示しますが、オフにはしません。本物の保護であり、決めるのはあなたです。
+> 2021 年から 2023 年に公開されたテストでは、ゲームへの影響はほぼゼロから約 15% までで、ハイエンド GPU での平均は 5% 前後でした。不正対策のためにオンを必須とするオンライン ゲームもあります。Nítido は状態を表示しますが、オフにはしません。本物の保護であり、決めるのはあなたです。
 
 < Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
 > この PC は {0} が管理しています。制限は管理部門が設定したものなので、Nítido は変更しません。
@@ -3753,7 +3753,7 @@
 > 外したほうがよいもの
 
 < Pueden estar así a propósito
-> わざと設定した可能性があるもの
+> 意図的に設定した可能性があるもの
 
 < Qué va a cambiar
 > 変更される内容
@@ -3762,7 +3762,7 @@
 > ほか {0} 件
 
 < Este equipo también tiene reglas en el Editor de directivas de grupo. Las que vengan de ahí van a volver: hay que quitarlas en gpedit.msc.
-> この PC にはグループ ポリシー エディターの規則もあります。そこから来るものは元に戻るため、gpedit.msc で外す必要があります。
+> この PC にはグループ ポリシー エディターの規則もあります。グループ ポリシーによる制限は再び適用されるため、gpedit.msc で解除する必要があります。
 
 < Encontré 1 bloqueo
 > 制限が 1 件見つかりました
@@ -3828,7 +3828,7 @@
 > 毎月の更新にはセキュリティ修正が含まれます。Microsoft が不具合を直すまでの間だけブロックしてください。翌月分は同じ内容を含み、新しい更新として届きます。
 
 < ¿No aparece la que buscas? Puede que ya esté descargada o instalada. En ese caso, pausa las actualizaciones unos días desde Configuración.
-> 探している更新がありませんか？すでにダウンロードまたはインストール済みかもしれません。その場合は、設定で更新を数日間停止してください。
+> 探している更新がありませんか？すでにダウンロードまたはインストール済みかもしれません。その場合は、設定で更新を数日間一時停止してください。
 
 < Bloquear una actualización de Windows
 > Windows の更新を 1 つだけブロック
@@ -3843,7 +3843,7 @@
 > 更新のブロックを保存中
 
 < Desbloqueada: 
-> ブロックを解除： 
+> ブロックを解除しました： 
 
 < Bloqueada: 
 > ブロックしました： 
@@ -3891,7 +3891,7 @@
 > 別の最適化ツールが残した制限を外す
 
 < Busca bloqueos que quedaron puestos: Windows Update apagado, opciones en gris, servicios desactivados. Tú eliges cuáles quitar.
-> 残っている制限を探します：止められた Windows Update、灰色の設定、無効なサービス。どれを外すかはあなたが選びます。
+> 残っている制限を探します：止められた Windows Update、グレーアウトされた設定、無効なサービス。どれを外すかはあなたが選びます。
 
 < Solo la que te da problemas; las demás siguen llegando. Buscar puede tardar un par de minutos.
 > 問題のある 1 つだけです。ほかの更新は届きます。検索には数分かかることがあります。
@@ -3909,7 +3909,7 @@
 > Windows と同じ
 
 < Puro
-> 純色
+> ピュア
 
 < Modo
 > モード
@@ -3921,7 +3921,7 @@
 > 背景
 
 < Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> 色付きは背景をうっすら染めます。純色は真っ白か真っ黒です。
+> 色付きは背景をうっすら染めます。ピュアは真っ白か真っ黒です。
 
 < Color
 > 色
@@ -3975,7 +3975,7 @@
 > アプリを削除するとあなたのアカウントからは消えますが、Windows がまた勧めてくることがあります。1 つのポリシーが、Microsoft が選んだスタートやタスク バー用のアイコンとアプリをネットから取り込むのを禁止します。2 つの印が、Copilot は導入済みだと自動インストーラーに伝えます。残りは通知と右クリックの項目をオフにします。
 
 < Copilot deja de aparecer por su cuenta. Las cuentas nuevas parten con una barra más vacía. Si lo quieres de vuelta, igual puedes instalarlo desde la Store.
-> Copilot が勝手に現れなくなります。新しいアカウントのタスク バーはすっきりします。また使いたくなったら、Store からインストールできます。
+> Copilot が勝手に現れなくなります。新しいアカウントのタスク バーはすっきりします。また使いたくなったら、Microsoft Store からインストールできます。
 
 < WSAIFabricSvc es el servicio que reparte las funciones de IA de Windows. De fábrica arranca con el equipo. Con el valor 3, queda en espera y solo se enciende si algo lo llama.
 > WSAIFabricSvc は Windows の AI 機能を提供するサービスです。初期状態では PC と一緒に起動します。値を 3 にすると待機し、呼び出されたときだけ起動します。
@@ -4005,7 +4005,7 @@
 > 多くの最適化ツールは、企業が設定を固定するために使う規則「ポリシー」を書き込みます。ツールを削除しても、その規則は残ります。Nítido は既知の規則、サービス、タスクの一覧を Windows の初期状態と比べ、余分なものを表示します。Nítido でオンにしたものは表示されません。それぞれのスイッチでオフにできます。
 
 < Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
-> 灰色だった設定が戻り、「組織によって管理されています」が消え、Windows Update が復活します。プライバシーの規則を外すと、Windows は初期状態のデータ送信に戻ります。削除したアプリやシステム ファイルは戻せません。その場合は「Windows のファイルを修復」を使ってください。
+> グレーアウトされていた設定が戻り、「組織によって管理されています」が消え、Windows Update が復活します。プライバシーの規則を外すと、Windows は初期状態のデータ送信に戻ります。削除したアプリやシステム ファイルは戻せません。その場合は「Windows のファイルを修復」を使ってください。
 
 < Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
 > Windows Update は更新ごとに「非表示」の印を持っています。Nítido は保留中の更新を確認し、選んだものにその印を付けます。更新を隠す Microsoft の公式ツールと同じしくみです。
@@ -4038,10 +4038,10 @@
 > これがないとセキュリティ修正が届きません。外すと、Windows は再び更新を確認します。
 
 < Actualizaciones en pausa por más de 2 meses
-> 更新が 2 か月以上停止されています
+> 更新が 2 か月以上一時停止されています
 
 < Algún programa puso una fecha muy lejana. Windows solo permite 35 días por vez, y puedes volver a pausar desde Configuración.
-> 何かのプログラムがかなり先の日付を設定しました。Windows で一度に停止できるのは 35 日までで、設定からまた停止できます。
+> 何かのプログラムがかなり先の日付を設定しました。Windows で一度に一時停止できるのは 35 日までで、設定からまた一時停止できます。
 
 < Windows está fijado en una versión
 > Windows が 1 つのバージョンに固定されています
@@ -4083,19 +4083,19 @@
 > 更新が延期または制限されています
 
 < Parches que llegan más tarde, drivers excluidos o reinicios limitados. Muchas personas lo dejan así a propósito.
-> 修正が遅れて届く、ドライバーを除外する、再起動を制限するなどの設定です。わざとこうしている人も多くいます。
+> 修正が遅れて届く、ドライバーを除外する、再起動を制限するなどの設定です。意図的にこうしている人も多くいます。
 
 < Directivas de privacidad
 > プライバシーのポリシー
 
 < Telemetría, ubicación, permisos de apps y sugerencias. Suelen estar puestas a propósito: quítalas solo si alguna opción de Configuración te aparece bloqueada y la necesitas.
-> テレメトリ、位置情報、アプリの権限、おすすめです。多くはわざと設定したものです。設定の項目がロックされていて、それが必要な場合だけ外してください。
+> テレメトリ、位置情報、アプリの権限、おすすめです。多くは意図的に設定されたものです。設定の項目がロックされていて、それが必要な場合だけ外してください。
 
 < Directivas contra la IA de Windows
 > Windows の AI を止めるポリシー
 
 < Copilot, Recall y Click to Do. Suelen estar puestas a propósito.
-> Copilot、Recall、Click to Do です。多くはわざと設定したものです。
+> Copilot、Recall、Click to Do です。多くは意図的に設定されたものです。
 
 < Directivas de Inicio, la búsqueda y la barra de juegos
 > スタート、検索、ゲーム バーのポリシー
@@ -4173,7 +4173,7 @@
 > 位置情報サービスが無効になっています
 
 < Mapas y el clima no pueden ubicarte. Puede ser a propósito.
-> 地図や天気が現在地を取得できません。わざとかもしれません。
+> 地図や天気が現在地を取得できません。意図的な設定かもしれません。
 
 < Dorado
 > ゴールド
