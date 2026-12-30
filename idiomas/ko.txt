@@ -2634,10 +2634,10 @@
 > 켤 때 조용합니다. 다른 소리는 그대로입니다.
 
 < Cuando pones una foto JPG de fondo, Windows guarda una copia comprimida al 85 % de calidad y muestra esa. Con 100, la copia casi no pierde detalle.
-> JPG 사진을 배경으로 지정하면 Windows는 화질 85%로 압축한 사본을 저장해 보여 줍니다. 100이면 사본의 디테일가 거의 손실되지 않습니다.
+> JPG 사진을 배경으로 지정하면 Windows는 화질 85%로 압축한 사본을 저장해 보여 줍니다. 100이면 사본의 디테일이 거의 손실되지 않습니다.
 
 < Solo se nota en fotos con degradados suaves o mucho detalle. Vuelve a poner el fondo para que se rehaga la copia.
-> 부드러운 그러데이션이나 디테일가 많은 사진에서만 차이가 보입니다. 사본을 다시 만들도록 배경을 다시 지정하세요.
+> 부드러운 그러데이션이나 디테일이 많은 사진에서만 차이가 보입니다. 사본을 다시 만들도록 배경을 다시 지정하세요.
 
 < Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
 > Windows는 Num Lock 상태를 두 곳에 기억합니다. 현재 사용자와 비밀번호 화면이 쓰는 프로필입니다. 2는 켜짐을 뜻하며, 두 곳에 모두 씁니다.
