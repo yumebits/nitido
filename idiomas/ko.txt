@@ -2280,7 +2280,7 @@
 > 평소에는 차이가 없습니다. 보내는 데이터가 줄고, 설정에서 그 항목이 관리 중으로 표시됩니다.
 
 < DiagTrack es el programa de fondo que junta los datos de diagnóstico, los empaqueta y los envía a Microsoft. Cada servicio tiene un número que dice cómo arranca: 2 es automático y 4 es desactivado. Al ponerlo en 4, Windows ya no lo inicia.
-> DiagTrack은 진단 데이터를 모아 묶어서 Microsoft로 보내는 백그라운드 프로그램입니다. 서비스마다 시작 방식을 나타내는 숫자가 있는데, 2는 자동, 4는 사용 안 함입니다. 4로 두면 Windows가 시작하지 않습니다.
+> DiagTrack은 진단 데이터를 모아 묶어서 Microsoft로 보내는 백그라운드 프로그램입니다. 서비스마다 시작 방식을 나타내는 숫자가 있는데, 2는 자동, 4는 사용 안 함입니다. 4로 두면 Windows가 이 서비스를 시작하지 않습니다.
 
 < Un proceso menos y algo menos de uso de disco y red. No esperes un salto de velocidad.
 > 프로세스가 하나 줄고 디스크와 네트워크 사용도 조금 줄어듭니다. 큰 속도 향상은 기대하지 마세요.
@@ -2499,7 +2499,7 @@
 > 켜는 데 몇 초 더 걸립니다(SSD에서는 조금). 대신 종료가 다시 시작과 같은 문제를 해결합니다.
 
 < MapsBroker es un servicio que mantiene al día los mapas descargados para verlos sin internet. De fábrica se inicia solo; en manual (3), Windows lo abre únicamente si una app lo pide.
-> MapsBroker는 오프라인으로 보려고 내려받은 지도를 최신으로 유지하는 서비스입니다. 기본값은 자동 시작이며, 수동(3)으로 두면 앱이 요청할 때만 Windows가 엽니다.
+> MapsBroker는 오프라인으로 보려고 내려받은 지도를 최신으로 유지하는 서비스입니다. 기본값은 자동 시작이며, 수동(3)으로 두면 앱이 요청할 때만 Windows가 이 서비스를 시작합니다.
 
 < Un servicio menos en segundo plano. Google Maps y otros mapas en el navegador no lo usan.
 > 백그라운드 서비스가 하나 줄어듭니다. 브라우저에서 쓰는 Google 지도 등은 이 서비스를 쓰지 않습니다.
@@ -2511,7 +2511,7 @@
 > 작업 관리자의 줄이 훨씬 줄고 RAM이 조금 돌아옵니다. 대신 한 서비스가 멈추면 같은 묶음의 다른 서비스도 함께 멈출 수 있고, 무엇이 자원을 쓰는지 알기 어려워집니다. 프로세스가 적다고 PC가 빨라지지는 않습니다.
 
 < Spooler es el servicio que recibe lo que mandas a imprimir y lo pone en fila. En 4, Windows no lo inicia.
-> Spooler는 인쇄할 내용을 받아 줄을 세우는 서비스입니다. 4면 Windows가 시작하지 않습니다.
+> Spooler는 인쇄할 내용을 받아 줄을 세우는 서비스입니다. 4로 두면 Windows가 이 서비스를 시작하지 않습니다.
 
 < Un proceso menos y una puerta menos: este servicio ha tenido fallas de seguridad graves. No podrás imprimir, ni en papel ni en PDF, hasta encenderlo de nuevo.
 > 프로세스 하나와 통로 하나가 줄어듭니다. 이 서비스에는 심각한 보안 문제가 있었던 적이 있습니다. 다시 켤 때까지 종이로도 PDF로도 인쇄할 수 없습니다.

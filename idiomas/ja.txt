@@ -2202,7 +2202,7 @@
 > 繰り返しの作業を自動化します。
 
 < Películas y TV
-> 映画とテレビ
+> 映画 & テレビ
 
 < Reproductor de video antiguo.
 > 古い動画プレーヤー。
@@ -2271,7 +2271,7 @@
 > Windows は何千もの設定を、レジストリという内部のデータベースに保存しています。巨大なノートのようなもので、各行に場所、名前、値があります。Windows やプログラムはその行を読み、書かれているとおりに動きます。「設定」にボタンがないものも多いのですが、確かに存在します。\n\nNítido は今の値を記録し、新しい値を書き込むだけです。何もインストールせず、Windows のファイルも変更しません。だから元に戻せます。前の内容を書き戻せばよいのです。
 
 < Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
-> 変更には 3 種類あります。レジストリの値は設定項目です。サービスは、Windows がバックグラウンドで動かし続ける、画面のないプログラムです。スケジュール タスクは、Windows が一定の間隔で自動実行するものです。パスに 「Policies」 とあればポリシーで、企業が PC を管理するのと同じしくみであり、「設定」の内容より優先されます。
+> 変更には 3 種類あります。レジストリの値は設定項目です。サービスは、Windows がバックグラウンドで動かし続ける、画面のないプログラムです。スケジュール タスクは、Windows が一定の間隔で自動実行するものです。パスに「Policies」とあればポリシーで、企業が PC を管理するのと同じしくみであり、「設定」の内容より優先されます。
 
 < Las partes de Windows que reportan datos consultan primero este valor para saber cuánto pueden enviar. El 0 pide el nivel más bajo. Windows Home y Pro no aceptan el cero total y lo tratan como "solo lo requerido": datos del equipo, versión y errores básicos.
 > データを報告する Windows の各部分は、まずこの値を見て、どこまで送ってよいかを確認します。0 は最も低いレベルです。Home と Pro は完全なゼロを受け付けず、「必須のみ」として扱います。デバイスの情報、バージョン、基本的なエラーです。
@@ -2280,7 +2280,7 @@
 > 日常では変化ありません。送信されるデータが減り、「設定」ではその項目が管理対象と表示されます。
 
 < DiagTrack es el programa de fondo que junta los datos de diagnóstico, los empaqueta y los envía a Microsoft. Cada servicio tiene un número que dice cómo arranca: 2 es automático y 4 es desactivado. Al ponerlo en 4, Windows ya no lo inicia.
-> DiagTrack は、診断データを集めてまとめ、Microsoft に送るバックグラウンド プログラムです。各サービスには起動方法を示す数字があり、2 は自動、4 は無効です。4 にすると、Windows は起動しなくなります。
+> DiagTrack は、診断データを集めてまとめ、Microsoft に送るバックグラウンド プログラムです。各サービスには起動方法を示す数字があり、2 は自動、4 は無効です。4 にすると、Windows はこのサービスを起動しなくなります。
 
 < Un proceso menos y algo menos de uso de disco y red. No esperes un salto de velocidad.
 > プロセスが 1 つ減り、ディスクと通信の使用も少し減ります。大きな速度向上は期待しないでください。
@@ -2316,13 +2316,13 @@
 > Win+H の音声入力が使えなくなります。マイクは Zoom、Discord、ゲームで通常どおり使えます。
 
 < Windows arma un diccionario personal mirando lo que escribes y tus contactos, para adivinar la próxima palabra. Los valores "Restrict" en 1 le prohíben juntar texto y trazos nuevos, y "HarvestContacts" en 0 le impide leer tus contactos.
-> Windows は入力内容と連絡先から個人用の辞書を作り、次の言葉を予測します。「Restrict」 の値を 1 にすると新しい文字や筆跡の収集を禁止し、「HarvestContacts」 を 0 にすると連絡先の読み取りを止めます。
+> Windows は入力内容と連絡先から個人用の辞書を作り、次の言葉を予測します。「Restrict」の値を 1 にすると新しい文字や筆跡の収集を禁止し、「HarvestContacts」を 0 にすると連絡先の読み取りを止めます。
 
 < Las sugerencias del teclado en pantalla serán menos personales. Con teclado físico no notas nada.
-> 画面キーボードの候補が個人向けではなくなります。普通のキーボードでは何も変わりません。
+> スクリーン キーボードの候補が個人向けではなくなります。普通のキーボードでは何も変わりません。
 
 < Windows revisa cuántas veces puede pedirte opinión en un período. Al dejar esa cuota en 0, nunca le toca preguntar.
-> Windows は、一定期間に何回意見を求めてよいかを確認します。その回数を 0 にすると、尋ねる番が来ません。
+> Windows は、一定期間に何回意見を求めてよいかを確認します。その回数を 0 にすると、尋ねられることはなくなります。
 
 < Desaparecen avisos del tipo "¿qué tan probable es que recomiendes Windows?".
 > 「Windows をすすめる可能性はどのくらいですか？」のような表示がなくなります。
@@ -2373,7 +2373,7 @@
 > OneDrive などのクラウド サービスはエクスプローラー内にお知らせを表示でき、Microsoft はその場所で定期購入をすすめます。0 にするとその場所を閉じます。
 
 < Sin franjas de publicidad en tus carpetas. También se ocultan avisos de sincronización legítimos, pero OneDrive sigue funcionando.
-> フォルダーに広告の帯が出なくなります。正当な同期のお知らせも隠れますが、OneDrive は動き続けます。
+> フォルダーに広告バナーが出なくなります。通常の同期のお知らせも隠れますが、OneDrive は動き続けます。
 
 < El menú Inicio reserva espacio para apps recomendadas de la Store y avisos de tu cuenta Microsoft. Son dos permisos separados, y se apagan ambos.
 > スタート メニューには、おすすめのストア アプリと Microsoft アカウントのお知らせの場所があります。許可は 2 つに分かれていて、両方をオフにします。
@@ -2427,13 +2427,13 @@
 > 異常終了後、プログラムがより早く閉じます。その代わり、同じ問題が続いたときの手がかりは減ります。
 
 < Cada permiso (cámara, micrófono, ubicación) se guarda como "Allow" o "Deny". Este es el permiso general de ubicación para todo el equipo: en "Deny", ninguna app recibe tu posición por Windows.
-> カメラ、マイク、位置情報などの許可は 「Allow」 か 「Deny」 で保存されます。これは PC 全体の位置情報の許可で、「Deny」 にすると、どのアプリも Windows から位置を受け取れません。
+> カメラ、マイク、位置情報などの許可は「Allow」か「Deny」で保存されます。これは PC 全体の位置情報の許可で、「Deny」にすると、どのアプリも Windows から位置を受け取れません。
 
 < Mapas y clima te pedirán escribir la ciudad. No podrás encontrar el equipo si se pierde.
 > 地図や天気のアプリでは都市名の入力が必要になります。紛失した端末を探すことはできなくなります。
 
 < El Explorador lleva la cuenta de cada programa que abres para ordenar tus "más usadas". En 0, deja de contar.
-> エクスプローラーは「よく使うもの」を並べるため、開いたプログラムを数えています。0 にすると数えなくなります。
+> エクスプローラーは「よく使うアプリ」を並べるため、開いたプログラムを数えています。0 にすると数えなくなります。
 
 < Inicio deja de sugerir tus apps frecuentes y Win+R no recuerda lo que escribiste.
 > スタートがよく使うアプリをすすめなくなり、Win+R も入力した内容を覚えません。
@@ -2478,7 +2478,7 @@
 > ウィンドウを最小化したり開いたりすると、Windows は 0.数秒の動きを描きます。これらの値で、最終結果を直接表示させます。
 
 < Todo se siente más seco e inmediato. No libera recursos importantes: ahorra la espera de ver la animación.
-> すべてが機敏で直接的に感じられます。資源はほとんど節約されず、動きを待つ時間がなくなるだけです。
+> すべてが機敏で直接的に感じられます。リソースはほとんど節約されず、動きを待つ時間がなくなるだけです。
 
 < Normalmente el procesador ordena la fila de trabajos que hará la gráfica. Con esto, la gráfica administra su propia fila con un componente dedicado. El valor 2 es encendido y 1 apagado.
 > 通常は、GPU の作業の順番をプロセッサが管理します。これをオンにすると、GPU が専用の部品で自分の順番を管理します。2 がオン、1 がオフです。
@@ -2499,7 +2499,7 @@
 > 起動に数秒余計にかかります（SSD ではわずか）。その代わり、シャットダウンで再起動と同じ問題が解決します。
 
 < MapsBroker es un servicio que mantiene al día los mapas descargados para verlos sin internet. De fábrica se inicia solo; en manual (3), Windows lo abre únicamente si una app lo pide.
-> MapsBroker は、オフラインで見るためにダウンロードしたマップを最新に保つサービスです。通常は自動で起動します。手動（3）にすると、アプリが求めたときだけ Windows が開きます。
+> MapsBroker は、オフラインで見るためにダウンロードしたマップを最新に保つサービスです。通常は自動で起動します。手動（3）にすると、アプリが求めたときだけ Windows がこのサービスを起動します。
 
 < Un servicio menos en segundo plano. Google Maps y otros mapas en el navegador no lo usan.
 > バックグラウンドのサービスが 1 つ減ります。ブラウザーの Google マップなどは使っていません。
@@ -2508,16 +2508,16 @@
 > Windows はサービスを svchost というプロセスの中で動かします。RAM が約 3.5 GB を超えると、1 つの障害が他を巻き込まないよう、ほぼすべてのサービスに専用プロセスを割り当てます。この数値はその境目です。RAM より大きくすると、Windows は再びまとめます。
 
 < El Administrador de tareas muestra muchas líneas menos y se recupera algo de RAM. A cambio, si un servicio falla puede arrastrar a los de su grupo, y es más difícil saber cuál consume. Tener menos procesos no hace más rápido al PC por sí solo.
-> タスク マネージャーの行が大幅に減り、RAM が少し戻ります。その代わり、1 つのサービスが落ちると同じグループの他のサービスも巻き込まれることがあり、どれが資源を使っているかもわかりにくくなります。プロセスが減っただけで PC が速くなるわけではありません。
+> タスク マネージャーの行が大幅に減り、RAM が少し戻ります。その代わり、1 つのサービスが落ちると同じグループの他のサービスも巻き込まれることがあり、どれがリソースを使っているかもわかりにくくなります。プロセスが減っただけで PC が速くなるわけではありません。
 
 < Spooler es el servicio que recibe lo que mandas a imprimir y lo pone en fila. En 4, Windows no lo inicia.
-> Spooler は、印刷する内容を受け取り、順番に並べるサービスです。4 にすると、Windows は起動しません。
+> Spooler は、印刷する内容を受け取り、順番に並べるサービスです。4 にすると、Windows はこのサービスを起動しません。
 
 < Un proceso menos y una puerta menos: este servicio ha tenido fallas de seguridad graves. No podrás imprimir, ni en papel ni en PDF, hasta encenderlo de nuevo.
 > プロセスが 1 つ減り、入口も 1 つ減ります。このサービスでは深刻な脆弱性が見つかったことがあります。オンに戻すまで、紙にも PDF にも印刷できません。
 
 < Hibernar guarda toda la memoria en el archivo hiberfil.sys, que ocupa espacio en C: aunque no lo uses. El comando de Windows "powercfg /hibernate off" apaga la función y borra ese archivo.
-> 休止状態では、メモリの内容をすべて hiberfil.sys に保存します。使わなくても C: の容量を占めます。Windows のコマンド 「powercfg /hibernate off」 で機能をオフにし、そのファイルを削除します。
+> 休止状態では、メモリの内容をすべて hiberfil.sys に保存します。使わなくても C: の容量を占めます。Windows のコマンド「powercfg /hibernate off」で機能をオフにし、そのファイルを削除します。
 
 < Recuperas varios GB, según cuánta RAM tengas. Desaparecen la opción Hibernar y el Inicio rápido.
 > RAM の量に応じて数 GB が戻ります。休止状態と高速スタートアップは使えなくなります。
@@ -2529,7 +2529,7 @@
 > HDD の負担は減りますが、ファイルやメールの検索が数秒から数分になります。SSD ではおすすめしません。
 
 < El Explorador esconde el final del nombre de los archivos conocidos. Un virus puede llamarse "factura.pdf.exe" y tú verías "factura.pdf". En 0, muestra el nombre completo.
-> エクスプローラーは、既知のファイルの名前の末尾を隠します。ウイルスが 「invoice.pdf.exe」 という名前でも 「invoice.pdf」 としか見えません。0 にすると完全な名前を表示します。
+> エクスプローラーは、既知のファイルの名前の末尾を隠します。ウイルスが「invoice.pdf.exe」という名前でも「invoice.pdf」としか見えません。0 にすると完全な名前を表示します。
 
 < Verás .docx, .pdf o .exe siempre. Al renombrar, cuida no borrar esa parte.
 > .docx、.pdf、.exe が常に見えます。名前を変えるときは、この部分を消さないよう注意してください。
@@ -2799,7 +2799,7 @@
 > 接続に問題があるときだけ役立ちます。VPN の再インストールが必要になることがあります。
 
 < Ejecuta "ipconfig /all", que lista tus adaptadores de red. Solo lee; no cambia nada.
-> ネットワーク アダプターを一覧表示する 「ipconfig /all」 を実行します。読み取るだけで、何も変更しません。
+> ネットワーク アダプターを一覧表示する「ipconfig /all」を実行します。読み取るだけで、何も変更しません。
 
 < Útil para saber tu IP o cuando soporte técnico te la pide.
 > 自分の IP を知りたいときや、サポート窓口に求められたときに便利です。
@@ -2838,7 +2838,7 @@
 > Windows は充電と放電を毎回記録しています。レポートはそのデータをまとめ、出荷時の容量と現在の容量を比べます。
 
 < Si "Full charge" está bajo la mitad de "Design capacity", conviene cambiarla.
-> 「Full charge」 が 「Design capacity」 の半分を下回っていたら、交換をおすすめします。
+> 「Full charge」が「Design capacity」の半分を下回っていたら、交換をおすすめします。
 
 < Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
 > Windows は 60 秒間、どのプログラムが動き、どれが PC のスリープを止めているかを監視します。終わると Nítido がまとめます。レポート全体は、Windows の言語でウェブ ページとして保存されます。
@@ -2850,7 +2850,7 @@
 > ドライブは自分の健康状態を記録していて、Windows がそれをここで読み取ります。その後 chkdsk が、C: のファイル索引に誤りがないかを再起動なしで確認します。
 
 < Si no dice "Healthy", respalda tus cosas cuanto antes.
-> 「Healthy」 と表示されない場合は、できるだけ早くバックアップしてください。
+> 「Healthy」と表示されない場合は、できるだけ早くバックアップしてください。
 
 < Windows guarda una copia de sus archivos importantes y del registro completo en un momento dado. Si algo sale mal, "Restaurar sistema" devuelve todo a ese punto.
 > Windows は、ある時点の重要なファイルとレジストリ全体のコピーを保存します。問題が起きたら、「システムの復元」でその時点に戻せます。
@@ -2874,7 +2874,7 @@
 > 設定した F キーを押すと、Nítido はプログラムに届く前に止め、代わりに「音量を上げる」などのメディア キーを送ります。Ctrl、Alt、Shift を押している場合や、例外の一覧にあるプログラムでは、そのまま通します。
 
 < En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
-> ノート PC では、BIOS に独自の設定があることが多いです（HP では 「Action Keys Mode」）。それを使う場合、この機能は不要です。
+> ノート PC では、BIOS に独自の設定があることが多いです（HP では「Action Keys Mode」）。それを使う場合、この機能は不要です。
 
 < El navegador de Google. El más compatible, pero consume mucha RAM.
 > Google のブラウザーです。互換性は最高ですが、RAM を多く使います。
@@ -2889,7 +2889,7 @@
 > タブ、パネル、ショートカットまで何でもカスタマイズできるブラウザーです。
 
 < Basado en Firefox, con pestañas al costado y diseño minimalista.
-> Firefox ベース。横に並ぶタブとミニマルなデザイン。
+> Firefox ベース。サイドに配置されたタブとミニマルなデザイン。
 
 < Firefox sin telemetría y con la privacidad al máximo. Algunos sitios pueden fallar.
 > テレメトリなし、プライバシー最優先の Firefox です。一部のサイトが動かないことがあります。
@@ -3054,7 +3054,7 @@
 > NVIDIA の PC を使ってオンラインで遊べます。専用 GPU のないノート PC に便利で、GPU が十分なら不要です。
 
 < Abre y crea .zip, .rar y .7z. Imprescindible.
-> .zip、.rar、.7z を開いて作成できます。必須です。
+> .zip、.rar、.7z を開いたり作成したりできます。必須です。
 
 < 7-Zip adaptado al clic derecho de Windows 11. Elige uno de los dos.
 > Windows 11 の右クリックに対応した 7-Zip。どちらか一方で十分です。
