@@ -113,7 +113,6 @@ namespace Nitido
     {
         public static readonly FontFamily Text = new FontFamily("Segoe UI Variable Text, Segoe UI, Inter" + L.Fonts);
         public static readonly FontFamily Display = new FontFamily("Segoe UI Variable Display, Segoe UI, Inter" + L.Fonts);
-        public static readonly FontFamily Mono = new FontFamily("Cascadia Mono, Consolas, DejaVu Sans Mono" + L.Fonts);
 
         public static Thickness Th(double l, double t, double r, double b) { return new Thickness(l, t, r, b); }
         public static TextBlock T(string text, double size = 13.5, string brush = "Ink", bool bold = false)

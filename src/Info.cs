@@ -3,7 +3,7 @@
 [assembly: AssemblyProduct("Nitido")]
 [assembly: AssemblyCompany("Yumebits")]
 [assembly: AssemblyCopyright("© 2026 Yumebits. GPL-3.0")]
-[assembly: AssemblyVersion("1.5.0.0")]
+[assembly: AssemblyVersion("1.0.0.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8", FrameworkDisplayName = ".NET Framework 4.8")]
 
 namespace Nitido

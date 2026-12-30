@@ -61,7 +61,7 @@ namespace Nitido
         }
         static TextBox Mono(string text)
         {
-            var t = new TextBox { Text = text, IsReadOnly = true, FontFamily = Ui.Mono, FontSize = 11.5, BorderThickness = new Thickness(0), Background = System.Windows.Media.Brushes.Transparent, TextWrapping = TextWrapping.Wrap, Margin = Ui.Th(-2, 4, 0, 0), MaxHeight = 220, VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
+            var t = new TextBox { Text = text, IsReadOnly = true, FontFamily = Ui.Text, FontSize = 12.5, BorderThickness = new Thickness(0), Background = System.Windows.Media.Brushes.Transparent, TextWrapping = TextWrapping.Wrap, Margin = Ui.Th(-2, 4, 0, 0), MaxHeight = 220, VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
             t.SetResourceReference(ForegroundProperty, "Ink2"); return t;
         }
 

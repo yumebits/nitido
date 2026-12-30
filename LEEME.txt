@@ -1,4 +1,4 @@
-﻿NITIDO 1.5 (beta)
+﻿NITIDO 1.0 (beta)
 =================
 
 SI YA TENIAS UNA VERSION ANTERIOR

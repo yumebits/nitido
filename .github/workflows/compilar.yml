@@ -42,7 +42,7 @@ jobs:
       - if: github.event_name == 'push'
         uses: actions/attest-build-provenance@v2
         with: { subject-path: Nitido.zip }
-      # Solo en una versión (etiqueta v1.5, v1.6…): sube los archivos y las notas a la que ya se publicó, o deja un borrador si no hay ninguna.
+      # Solo en una versión (etiqueta v1.0, v1.1…): sube los archivos y las notas a la que ya se publicó, o deja un borrador si no hay ninguna.
       - name: Versión
         if: startsWith(github.ref, 'refs/tags/v')
         shell: pwsh

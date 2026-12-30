@@ -79,7 +79,7 @@ namespace Nitido
             Cap(cap, "minus", L.T("Minimizar"), delegate { WindowState = WindowState.Minimized; }); Cap(cap, "square", L.T("Maximizar"), delegate { WindowState = WindowState == WindowState.Maximized ? WindowState.Normal : WindowState.Maximized; }); Cap(cap, "x", L.T("Cerrar"), Close);
             var top = new Grid { Height = 52 }; search.HorizontalAlignment = HorizontalAlignment.Left; search.VerticalAlignment = VerticalAlignment.Bottom; search.Margin = Ui.Th(28, 0, 0, 0); top.Children.Add(search); top.Children.Add(cap);
 
-            logBox = new TextBox { IsReadOnly = true, FontFamily = Ui.Mono, FontSize = 12, BorderThickness = new Thickness(0), Background = Brushes.Transparent, TextWrapping = TextWrapping.Wrap, VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Height = 190 }; logBox.SetResourceReference(ForegroundProperty, "Ink2");
+            logBox = new TextBox { IsReadOnly = true, FontFamily = Ui.Text, FontSize = 12.5, BorderThickness = new Thickness(0), Background = Brushes.Transparent, TextWrapping = TextWrapping.Wrap, VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Height = 190 }; logBox.SetResourceReference(ForegroundProperty, "Ink2");
             jobTitle = Ui.T("", 13.5, "Ink", true); jobLine = Ui.T("", 12.5, "Ink2"); jobLine.TextWrapping = TextWrapping.NoWrap; jobLine.TextTrimming = TextTrimming.CharacterEllipsis; jobLine.Margin = Ui.Th(12, 1, 12, 0);
             logWrap = new Border { Child = logBox, Padding = Ui.Th(0, 10, 0, 0), Visibility = Visibility.Collapsed };
             jobClose = Ui.B(L.T("Cerrar"), "BtnPlain", delegate { if (!busy) job.Visibility = Visibility.Collapsed; });
@@ -249,7 +249,7 @@ namespace Nitido
             {
                 var r = x; string root = r.Root == "HKCU" ? "HKEY_CURRENT_USER" : r.Root == "HKLM" ? "HKEY_LOCAL_MACHINE" : "HKEY_USERS"; string full = root + "\\" + r.Path, back = Val(r.Off);
                 if (e != null) { var c = e.Changes.FirstOrDefault(k => k.Type == "reg" && k.Root == r.Root && k.Path == r.Path && k.Name == r.Name); if (c != null) back = c.Before.Existed ? Val(c.Before.Text) : Val(null); }
-                var p = Ui.T(full, 11.5, "Ink2"); p.FontFamily = Ui.Mono;
+                var p = Ui.T(full, 12.5, "Ink2");
                 var box = Ui.V(p, Fact(L.T("Valor"), r.Name.Length == 0 ? L.T("(Predeterminado)") : r.Name), Fact(L.T("Ahora dice"), Val(Reg.Get(r.Root, r.Path, r.Name))), on ? Fact(L.T("Si lo apagas, vuelve a"), back) : Fact(L.T("Si lo activas, dirá"), Val(r.On)));
                 var b = Ui.H(Small(L.T("Ver en el Editor del registro"), delegate { OpenReg(r, root); }), Small(L.T("Copiar ruta"), delegate { try { Clipboard.SetText(full); Notice(L.T("Ruta copiada.")); } catch { } })); b.Margin = Ui.Th(-6, 3, 0, 0); box.Children.Add(b); s.Children.Add(box.At(0, 8, 0, 0));
             }
@@ -677,7 +677,7 @@ namespace Nitido
             string tech = null; bool git = Info.Repo.Length > 0;
             var text = Ui.Input(L.T("Tu mensaje"), 0); text.AcceptsReturn = true; text.TextWrapping = TextWrapping.Wrap; text.Height = 110; text.VerticalContentAlignment = VerticalAlignment.Top; text.VerticalScrollBarVisibility = ScrollBarVisibility.Auto;
             var ask = Ui.T("", 13, "Ink2"); string[] q = { L.T("¿Qué hiciste, qué esperabas y qué pasó?"), L.T("¿Qué te gustaría que hiciera Nítido y para qué lo usarías?"), L.T("¿Qué texto está mal y cómo debería decir?") }; ask.Text = q[kind];
-            var view = new TextBox { IsReadOnly = true, FontFamily = Ui.Mono, FontSize = 11.5, BorderThickness = new Thickness(0), Background = Brushes.Transparent, TextWrapping = TextWrapping.Wrap, VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Height = 130, Text = L.T("Reuniendo datos…") }; view.SetResourceReference(ForegroundProperty, "Ink2"); System.Windows.Automation.AutomationProperties.SetName(view, L.T("Datos técnicos incluidos"));
+            var view = new TextBox { IsReadOnly = true, FontFamily = Ui.Text, FontSize = 12.5, BorderThickness = new Thickness(0), Background = Brushes.Transparent, TextWrapping = TextWrapping.Wrap, VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Height = 130, Text = L.T("Reuniendo datos…") }; view.SetResourceReference(ForegroundProperty, "Ink2"); System.Windows.Automation.AutomationProperties.SetName(view, L.T("Datos técnicos incluidos"));
             var box = new Border { Child = view, CornerRadius = new CornerRadius(8), Padding = Ui.Th(12, 8, 8, 8), BorderThickness = new Thickness(1) }; box.SetResourceReference(Border.BackgroundProperty, "Card2"); box.SetResourceReference(Border.BorderBrushProperty, "Line");
             var inc = Ui.Check(L.T("Incluir estos datos técnicos (sin tu nombre, correo ni IP)"), kind == 0); inc.Click += delegate { box.Opacity = inc.IsChecked == true ? 1 : .45; }; box.Opacity = kind == 0 ? 1 : .45;
             var seg = Ui.Segments(new[] { L.T("Falla"), L.T("Idea"), L.T("Traducción") }, kind, i => { kind = i; ask.Text = q[i]; inc.IsChecked = i == 0; box.Opacity = i == 0 ? 1 : .45; });
