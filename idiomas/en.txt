@@ -1,0 +1,4183 @@
+# Nítido - English
+# < texto original en español (no lo cambies)   |   < original Spanish text (don't change it)
+# > traducción                                    |   > translation
+# \n = salto de línea / line break. Conserva los espacios al principio y al final. / Keep leading and trailing spaces.
+
+< Algo falló: 
+> Something went wrong: 
+
+< Reportar
+> Report
+
+< Inicio
+> Home
+
+< Ajustes de Windows
+> Windows tweaks
+
+< Limpieza
+> Cleanup
+
+< Arranque
+> Startup
+
+< Red
+> Network
+
+< Reparar
+> Repair
+
+< Inicio y teclas
+> Launcher & keys
+
+< Historial
+> History
+
+< Opciones
+> Options
+
+< Buscar un ajuste
+> Search for a tweak
+
+< Minimizar
+> Minimize
+
+< Maximizar
+> Maximize
+
+< Cerrar
+> Close
+
+< Ver detalle
+> Show details
+
+< Abierto sin permisos de administrador: solo puedes cambiar lo de tu usuario.
+> Opened without administrator rights: you can only change settings for your own user.
+
+< Reabrir como administrador
+> Reopen as administrator
+
+< Todavía está en curso: 
+> Still running: 
+
+< Si cierras ahora, ese trabajo puede quedar a medias
+> If you close now, that job may be left half done
+
+<  y el que está en espera no se hará.
+>  and the one waiting won't run.
+
+<  y los 
+>  and the 
+
+<  que están en espera no se harán.
+>  jobs still waiting won't run.
+
+< Cerrar igual
+> Close anyway
+
+< Qué puede saber Microsoft de ti y cuánta publicidad te muestra Windows.
+> What Microsoft can learn about you and how much advertising Windows shows you.
+
+< Cada interruptor se aplica al momento. Apagarlo devuelve lo que tenías antes.
+> Each switch takes effect right away. Turning it off restores what you had before.
+
+< Cancelar
+> Cancel
+
+< Todo listo
+> All done
+
+< Terminado, con 1 falla
+> Finished, 1 failed
+
+< Terminado, con 
+> Finished, 
+
+<  fallas
+>  failed
+
+<  trabajos
+>  jobs
+
+< Trabajando…
+> Working…
+
+< Falló: 
+> Failed: 
+
+< Listo.
+> Done.
+
+< En espera
+> Waiting
+
+< En curso
+> Running
+
+< Sacar
+> Remove
+
+< Hay cambios que se verán al reiniciar el Explorador.
+> Some changes will show after restarting Explorer.
+
+< Hay cambios que se verán al cerrar sesión y volver a entrar.
+> Some changes will show after you sign out and back in.
+
+< Hay cambios que se verán al reiniciar el equipo.
+> Some changes will show after restarting your PC.
+
+< Reiniciar Explorador
+> Restart Explorer
+
+< Avanzado
+> Advanced
+
+< Recomendado
+> Recommended
+
+< Windows no dejó cambiar "
+> Windows refused to change "
+
+< Necesita permisos de administrador
+> Needs administrator rights
+
+<  Requiere reiniciar.
+>  Requires a restart.
+
+<  Se ve al volver a iniciar sesión.
+>  Shows after you sign in again.
+
+< no existe, manda el de fábrica
+> not set, Windows uses its default
+
+< vacío
+> empty
+
+< Qué cambia exactamente
+> What exactly changes
+
+< Valor
+> Value
+
+< (Predeterminado)
+> (Default)
+
+< Ahora dice
+> Current value
+
+< Si lo apagas, vuelve a
+> If you turn it off, back to
+
+< Si lo activas, dirá
+> If you turn it on, becomes
+
+< Ver en el Editor del registro
+> Open in Registry Editor
+
+< Copiar ruta
+> Copy path
+
+< Ruta copiada.
+> Path copied.
+
+< 2 (automático)
+> 2 (automatic)
+
+< no está en este equipo
+> not on this PC
+
+< Servicio
+> Service
+
+< Inicio ahora
+> Startup type now
+
+< Si lo activas, quedará
+> If you turn it on, becomes
+
+< Ver en Servicios
+> Open in Services
+
+< Tarea programada
+> Scheduled task
+
+< Ahora está
+> Right now it is
+
+< Comando al activar
+> Command when turned on
+
+< Comando al apagar
+> Command when turned off
+
+< Se ve 
+> Takes effect 
+
+< al momento o al abrir de nuevo el programa.
+> right away, or the next time you open the program.
+
+< al reiniciar el Explorador.
+> after restarting Explorer.
+
+< al cerrar sesión y volver a entrar, porque Windows lee este valor una sola vez, al iniciar.
+> after you sign out and back in, because Windows reads this value only once, at sign-in.
+
+< al reiniciar el equipo, porque Windows lee este valor una sola vez, al encender.
+> after restarting your PC, because Windows reads this value only once, at startup.
+
+< Carpeta\nAcceso directo
+> Folder\nShortcut
+
+< Nuevo  (
+> New  (
+
+< Pruébalo aquí
+> Try it here
+
+< Pasa el mouse por cada uno y compara la espera.
+> Hover over each one and compare the wait.
+
+< ¿Qué es lo que cambia Nítido?
+> What does Nítido actually change?
+
+< Casi siempre, un número en el registro de Windows. Léelo una vez y el resto se entiende solo.
+> Almost always, a number in the Windows registry. Read this once and the rest will make sense.
+
+<  de 
+>  of 
+
+<  recomendados activos
+>  recommended tweaks on
+
+< Según tu gusto
+> Up to you
+
+< Avanzado: lee antes de activar
+> Advanced: read before turning on
+
+< Activar recomendados
+> Turn on recommended
+
+< Sin resultados
+> No results
+
+<  ajustes
+>  tweaks
+
+< Ningún ajuste menciona "
+> No tweak mentions "
+
+< Que mencionan "
+> Mentioning "
+
+< Ya está todo activo: no hay nada que cambiar.
+> Everything here is already on: nothing to change.
+
+< Desmarca lo que no quieras. Todo se puede deshacer después desde Historial.
+> Uncheck anything you don't want. You can undo it all later from History.
+
+< Crear antes un punto de restauración (tarda un minuto)
+> Create a restore point first (takes about a minute)
+
+< Si la Protección del sistema está apagada, se enciende para la unidad de Windows.
+> If System Protection is off, it will be turned on for the Windows drive.
+
+< Aplicar
+> Apply
+
+< Creando punto de restauración…
+> Creating restore point…
+
+< Continúo de todos modos: cada cambio queda guardado en Historial y se puede deshacer.
+> Continuing anyway: every change is saved in History and can be undone.
+
+< Aplicado: 
+> Applied: 
+
+< Windows no lo permitió: 
+> Windows didn't allow it: 
+
+< No se pudo: 
+> Couldn't apply: 
+
+<  ajustes aplicados.
+>  tweaks applied.
+
+< Todos los ajustes recomendados están activos.
+> All recommended tweaks are on.
+
+< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
+> recommended tweaks on. Each line is one: hover to see which.
+
+< Sugerido para tu PC
+> Suggested for your PC
+
+< Procesador
+> Processor
+
+< Memoria
+> Memory
+
+< Disco C:
+> Drive C:
+
+<  libres de 
+>  free of 
+
+<  % en uso
+>  % in use
+
+< Liberar espacio
+> Free up space
+
+< Crear punto de restauración
+> Create restore point
+
+< Punto de restauración
+> Restore point
+
+< Creando…
+> Creating…
+
+< revisa el detalle
+> check the details
+
+< Deshacer todo
+> Undo everything
+
+< Elige según lo que buscas
+> Choose what you're after
+
+< Antes de cambiar algo verás la lista completa y podrás desmarcar lo que no quieras.
+> You'll see the full list before anything changes, and you can uncheck what you don't want.
+
+< Ahora mismo
+> Right now
+
+< encendido hace 
+> on for 
+
+<  min
+>  min
+
+< Gráfica
+> Graphics
+
+< Disco
+> Disk
+
+< Finalizar
+> End task
+
+< ¿Finalizar 
+> End 
+
+< Se cierran 
+> This closes 
+
+< su proceso
+> its process
+
+< sus 
+> its 
+
+<  procesos
+>  processes
+
+<  y perderás lo que no hayas guardado en ese programa.
+>  and you'll lose anything not saved in that program.
+
+<  finalizado.
+>  ended.
+
+< Windows no dejó finalizar 
+> Windows refused to end 
+
+< Proceso esencial de Windows: no se puede finalizar desde aquí.
+> Essential Windows process: it can't be ended from here.
+
+< de 
+> of 
+
+< Subida: 
+> Upload: 
+
+< Más memoria
+> Most memory
+
+< Más procesador
+> Most processor
+
+< Soltar memoria
+> Release memory
+
+< Se soltaron 
+> Released 
+
+< . Es un alivio momentáneo: Windows la volverá a llenar para ir más rápido, y está bien que así sea.
+> . It's only temporary relief: Windows will fill it again to run faster, and that's how it should be.
+
+< Útil solo si tienes poca RAM. No acelera el equipo por sí mismo.
+> Only useful if you're short on RAM. It doesn't speed up the PC by itself.
+
+< Plan de energía
+> Power plan
+
+< En un PC de escritorio moderno, Equilibrado (Balanced) rinde casi igual en juegos y consume menos electricidad. Los planes Ultimate con otro nombre suelen ser copias del mismo.
+> On a modern desktop, Balanced performs almost the same in games and uses less electricity. "Ultimate" plans with other names are usually copies of the same one.
+
+< Este equipo solo ofrece un plan. Es normal en laptops modernas: el modo de energía se elige en Configuración > Sistema > Energía.
+> This PC only offers one plan. That's normal on modern laptops: the power mode is chosen in Settings > System > Power.
+
+< Usar
+> Use
+
+< Plan de energía cambiado.
+> Power plan changed.
+
+< Calculando…
+> Calculating…
+
+< Vacío
+> Empty
+
+< Limpiar
+> Clean
+
+< ¿Borrar 
+> Delete 
+
+< Esto no se puede deshacer.
+> This can't be undone.
+
+<  Incluye todo lo que hay en la Papelera.
+>  It includes everything in the Recycle Bin.
+
+<  Los archivos en uso se saltan solos.
+>  Files in use are skipped automatically.
+
+< Se liberaron 
+> Freed 
+
+<  archivos estaban en uso y se saltaron.
+>  files were in use and were skipped.
+
+< seleccionados para borrar
+> selected for deletion
+
+< Ver cuánto ganaría
+> See how much I'd gain
+
+< Calcular cuánto se puede compactar
+> Calculate how much can be compacted
+
+< Preguntándole a Windows. Tarda un par de minutos.
+> Asking Windows. This takes a couple of minutes.
+
+< DISM no entregó el cálculo (código 
+> DISM didn't return the calculation (code 
+
+< Podrías recuperar hasta 
+> You could recover up to 
+
+< Buscar
+> Search
+
+< Recorriendo tu carpeta de usuario…
+> Scanning your user folder…
+
+< Archivos más pesados
+> Largest files
+
+< Lista los más grandes de tu carpeta de usuario. Solo los muestra; tú decides qué borrar.
+> Lists the biggest files in your user folder. It only shows them; you decide what to delete.
+
+< Compactar componentes de Windows
+> Compact Windows components
+
+< Borra versiones viejas de archivos del sistema. Primero te dice cuánto ganarías, y ahí decides.
+> Deletes old versions of system files. It first tells you how much you'd gain, then you decide.
+
+< Más espacio
+> More space
+
+< Vale la pena.
+> It's worth it.
+
+<  Windows también lo recomienda.
+>  Windows recommends it too.
+
+< Es poco: probablemente no vale la pena.
+> It's very little: probably not worth it.
+
+< Respaldos de versiones viejas: 
+> Backups of old versions: 
+
+< Es un máximo; lo real suele ser algo menos. Tarda 10 minutos o más y después no podrás desinstalar algunas actualizaciones antiguas.
+> That's a maximum; the real figure is usually a bit lower. It takes 10 minutes or more, and afterwards you won't be able to uninstall some older updates.
+
+< Compactar
+> Compact
+
+< Compactar Windows
+> Compact Windows
+
+< Puede tardar 10 minutos o más.
+> This may take 10 minutes or more.
+
+< DISM devolvió 
+> DISM returned 
+
+< Listo. Se recuperaron 
+> Done. Recovered 
+
+< Listo. No quedaba casi nada por recuperar.
+> Done. There was almost nothing left to recover.
+
+< No hay archivos de más de 50 MB
+> There are no files larger than 50 MB
+
+< Abrir ubicación
+> Open location
+
+< Leyendo…
+> Reading…
+
+<  programa se abre
+>  program opens
+
+<  programas se abren
+>  programs open
+
+<  con Windows. Apagar uno no lo desinstala: solo deja de abrirse solo.
+>  with Windows. Turning one off doesn't uninstall it: it just stops opening by itself.
+
+< No se pudo cambiar: 
+> Couldn't change it: 
+
+< Borrar
+> Delete
+
+< ¿Borrar "
+> Remove "
+
+< Windows intenta abrir un programa que ya no está en tu PC:
+> Windows is trying to open a program that is no longer on your PC:
+
+< Se borra solo esa línea. Si te equivocas, la recuperas en Historial.
+> Only that entry is removed. If it was a mistake, you can bring it back from History.
+
+< Borrado del arranque: 
+> Removed from startup: 
+
+< No se pudo borrar: 
+> Couldn't delete it: 
+
+< El programa ya no existe: solo quedó la línea.  ·  
+> The program is gone: only the entry is left.  ·  
+
+< Huérfano
+> Orphan
+
+< Seguridad: mejor dejarlo
+> Security: better leave it on
+
+< Ningún programa se abre con Windows.
+> No programs open with Windows.
+
+< Ver apps de la Store que se abren con Windows
+> See Store apps that open with Windows
+
+< Instalar
+> Install
+
+< Quitar apps de Windows
+> Remove Windows apps
+
+< Programas instalados
+> Installed programs
+
+< Falta winget, el instalador oficial de Microsoft.
+> winget, Microsoft's official installer, is missing.
+
+< Se instala desde la Microsoft Store con el nombre "Instalador de aplicación".
+> You can get it from the Microsoft Store under the name "App Installer".
+
+< Abrir la Store
+> Open the Store
+
+< ID de winget
+> winget ID
+
+< Buscar: PDF, contraseñas…
+> Search: PDF, passwords…
+
+< Instalar 
+> Install 
+
+< Ya instalada
+> Already installed
+
+< Agregar
+> Add
+
+< Un ID de winget se ve así: Mozilla.Firefox
+> A winget ID looks like this: Mozilla.Firefox
+
+<  agregado a la lista.
+>  added to the list.
+
+< Actualizar todo
+> Update all
+
+< ¿Actualizar todos los programas?
+> Update all programs?
+
+< winget descarga e instala la última versión de todo lo que reconozca, y acepta las licencias de esos programas por ti. Cierra lo que estés usando antes.
+> winget downloads and installs the latest version of everything it recognizes, and accepts those programs' licenses for you. Close what you're using first.
+
+< Actualizar
+> Update
+
+< Actualizando programas
+> Updating programs
+
+< Actualización: 
+> Update: 
+
+< ¿No está en la lista?
+> Not on the list?
+
+< Escribe su ID de winget (se ve así: Mozilla.Firefox) y presiona Agregar.
+> Type its winget ID (it looks like this: Mozilla.Firefox) and press Add.
+
+< ¿Instalar 1 programa?
+> Install 1 program?
+
+< ¿Instalar 
+> Install 
+
+<  programas?
+>  programs?
+
+< Se descargan con winget desde el sitio de cada editor, y se aceptan sus licencias por ti.
+> They're downloaded with winget from each publisher's site, and their licenses are accepted for you.
+
+< Instalando
+> Installing
+
+< Instalación terminada.
+> Installation finished.
+
+< Con problemas: 
+> With problems: 
+
+< Buscando apps preinstaladas…
+> Looking for preinstalled apps…
+
+< No queda ninguna app preinstalada de la lista. Ya está limpio.
+> None of the preinstalled apps on the list are left. It's already clean.
+
+< Quitar
+> Remove
+
+< Quitar 
+> Remove 
+
+< Prescindible
+> Not essential
+
+< Se quitan de tu usuario junto con sus datos locales. Puedes reinstalarlas gratis desde la Microsoft Store.
+> They're removed for your user along with their local data. You can reinstall them for free from the Microsoft Store.
+
+< Quitando apps
+> Removing apps
+
+< Quitada: 
+> Removed: 
+
+< No se pudo quitar: 
+> Couldn't remove: 
+
+<  apps quitadas.
+>  apps removed.
+
+< Marcar prescindibles
+> Select non-essentials
+
+< Apps que Windows trae de fábrica y tienes instaladas.
+> Apps that come with Windows and are installed on your PC.
+
+< Desinstalar
+> Uninstall
+
+< Filtrar
+> Filter
+
+<  programas
+>  programs
+
+< ¿Desinstalar 
+> Uninstall 
+
+< Se abre el desinstalador del propio programa; ahí confirmas o cancelas.
+> This opens the program's own uninstaller; you confirm or cancel there.
+
+< Abrir desinstalador
+> Open uninstaller
+
+< Por nombre
+> By name
+
+< Por tamaño
+> By size
+
+< En uso
+> In use
+
+< Cambiando DNS a 
+> Changing DNS to 
+
+< . Si alguna página no abre, vuelve a Automático.
+> . If a page won't open, go back to Automatic.
+
+< Medir velocidad
+> Test speed
+
+< sin respuesta
+> no response
+
+< El más rápido desde tu conexión es 
+> The fastest from your connection is 
+
+< . Diferencias de menos de 10 ms no se notan.
+> . You won't notice differences under 10 ms.
+
+< Vaciar caché de DNS
+> Flush DNS cache
+
+< Cuando un sitio cambió de dirección y a ti no te abre.
+> For when a site changed address and won't open for you.
+
+< Vaciar
+> Flush
+
+< Caché de DNS
+> DNS cache
+
+< Restablecer la red
+> Reset the network
+
+< Para cuando nada conecta. Reinicia Winsock y TCP/IP; borra IP fijas y proxies. Requiere reiniciar.
+> For when nothing connects. Restarts Winsock and TCP/IP; clears static IPs and proxies. Requires a restart.
+
+< Restablecer
+> Reset
+
+< ¿Restablecer la red?
+> Reset the network?
+
+< Perderás configuraciones manuales como IP fija o VPN mal instaladas. Las claves de Wi-Fi se mantienen.
+> You'll lose manual settings such as a static IP or badly installed VPNs. Wi-Fi passwords are kept.
+
+< Restableciendo la red
+> Resetting the network
+
+< Listo. Reinicia el equipo.
+> Done. Restart your PC.
+
+< Ver tu configuración de red
+> View your network settings
+
+< Dirección IP, puerta de enlace y adaptadores.
+> IP address, gateway and adapters.
+
+< Ver
+> View
+
+< Configuración de red
+> Network settings
+
+< El DNS traduce nombres de sitios a direcciones. Cambiarlo puede acelerar el primer clic y bloquear sitios, pero no aumenta tu velocidad de descarga.
+> DNS turns site names into addresses. Changing it can speed up the first click and block sites, but it doesn't increase your download speed.
+
+< Servidor DNS
+> DNS server
+
+< Herramientas
+> Tools
+
+< Reparar archivos de Windows
+> Repair Windows files
+
+< Corre DISM y luego SFC, en el orden que recomienda Microsoft. Entre 10 y 30 minutos.
+> Runs DISM and then SFC, in the order Microsoft recommends. Takes 10 to 30 minutes.
+
+< Reparando Windows
+> Repairing Windows
+
+< DISM terminó con código 
+> DISM finished with code 
+
+< . Paso 2 de 2: SFC
+> . Step 2 of 2: SFC
+
+< Revisión terminada. Si reparó algo, reinicia.
+> Check finished. If it repaired anything, restart.
+
+< Terminó con avisos (DISM 
+> Finished with warnings (DISM 
+
+< , SFC 
+> , SFC 
+
+< ). Revisa el detalle.
+> ). Check the details.
+
+< Reparar winget
+> Repair winget
+
+< Vuelve a registrar el instalador de Microsoft cuando no responde.
+> Re-registers Microsoft's installer when it stops responding.
+
+< abre la Store y actualiza "Instalador de aplicación"
+> open the Store and update "App Installer"
+
+< Reconstruir caché de íconos
+> Rebuild icon cache
+
+< Si ves íconos en blanco o equivocados. La pantalla parpadea un segundo.
+> If you see blank or wrong icons. The screen flickers for a second.
+
+< Reconstruir
+> Rebuild
+
+< Caché de íconos
+> Icon cache
+
+<  archivos de caché borrados; Windows los rehace solo.
+>  cache files deleted; Windows rebuilds them by itself.
+
+< Informe de batería
+> Battery report
+
+< Capacidad original contra la actual. Solo en laptops.
+> Original capacity versus current. Laptops only.
+
+< Generar
+> Create
+
+< Informe de energía
+> Energy report
+
+< Observa 60 segundos y te resume qué gasta procesador y qué impide suspender.
+> Watches for 60 seconds and sums up what uses the processor and what prevents sleep.
+
+< Revisar el disco
+> Check the disk
+
+< Estado de salud de tus unidades y revisión de errores en C:, sin reiniciar.
+> Health of your drives and an error check on C:, without restarting.
+
+< Revisar
+> Check
+
+< Sin errores en C:.
+> No errors on C:.
+
+< chkdsk terminó con código 
+> chkdsk finished with code 
+
+< . Revisa el detalle.
+> . Check the details.
+
+< Panel de control
+> Control Panel
+
+< Programas y características
+> Programs and Features
+
+< Conexiones de red
+> Network connections
+
+< Sonido clásico
+> Classic sound settings
+
+< Propiedades del sistema
+> System properties
+
+< Administrar discos
+> Disk Management
+
+< Visor de eventos
+> Event Viewer
+
+< Características de Windows
+> Windows features
+
+< Restaurar sistema
+> System Restore
+
+< Editor del registro
+> Registry Editor
+
+< Herramientas oficiales de Windows, con el resultado a la vista.
+> Official Windows tools, with the results in plain sight.
+
+< Diagnóstico
+> Diagnostics
+
+< Paneles clásicos
+> Classic panels
+
+< Observando 60 segundos…
+> Watching for 60 seconds…
+
+< Generando…
+> Creating…
+
+< Windows no generó el informe (código 
+> Windows didn't create the report (code 
+
+< Informe listo.
+> Report ready.
+
+< Lo que más usó el procesador en ese minuto
+> What used the processor most in that minute
+
+< Ningún programa gastó lo suficiente como para aparecer. Excelente.
+> No program used enough to show up. Excellent.
+
+< Programas que no dejan dormir al PC
+> Programs keeping your PC awake
+
+< Ninguno.
+> None.
+
+< . Es normal en juegos, videollamadas y videos abiertos. Si aparece algo que no usas, ciérralo.
+> . That's normal with games, video calls and open videos. If something you don't use shows up, close it.
+
+< El informe completo habla de ahorro de energía. Que diga "errores" no significa que algo esté dañado.
+> The full report is about saving energy. When it says "errors", it doesn't mean something is broken.
+
+< Mostrar el archivo en su carpeta
+> Show the file in its folder
+
+< Tu informe de energía
+> Your energy report
+
+< Ver informe completo
+> Open full report
+
+< Carpeta de descargas renovada.
+> Download folder renewed.
+
+< Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
+> Done. In the window that opened, press "Check for updates".
+
+< Pequeño
+> Small
+
+< Mediano
+> Medium
+
+< Grande
+> Large
+
+< Ninguna
+> None
+
+< Volver a mostrar 
+> Show again 
+
+< Todas las apps vuelven a verse en el inicio.
+> All apps are visible in the launcher again.
+
+< Inicio a pantalla completa
+> Full-screen launcher
+
+< Todas tus apps en una grilla, con buscador, calculadora y anclados. Clic derecho en una app para anclarla u ocultarla.
+> All your apps in a grid, with search, a calculator and pinned apps. Right-click an app to pin or hide it.
+
+< Abrir con la tecla Windows
+> Open with the Windows key
+
+< Las combinaciones como Win+E siguen igual. El botón de la barra y Ctrl+Esc abren el menú Inicio normal.
+> Shortcuts like Win+E still work. The taskbar button and Ctrl+Esc open the normal Start menu.
+
+< Abrir con Alt + Espacio
+> Open with Alt + Space
+
+< Columnas
+> Columns
+
+< Tamaño de los íconos
+> Icon size
+
+< Mostrar nombres
+> Show names
+
+< Ordenar por uso
+> Sort by use
+
+< Primero las que más abres. Este conteo se queda en tu equipo.
+> The ones you open most come first. This count stays on your PC.
+
+< Apps ocultas
+> Hidden apps
+
+< Usar un esquema típico
+> Use a typical layout
+
+< Dar otra función a las teclas F
+> Give the F keys another function
+
+< Volumen, música o brillo sin mantener Fn. Con Ctrl, Alt o Shift siguen siendo las F de siempre (Alt+F4, Ctrl+F5).
+> Volume, music or brightness without holding Fn. With Ctrl, Alt or Shift they're still the usual F keys (Alt+F4, Ctrl+F5).
+
+< Programas donde no cambian
+> Programs where they don't change
+
+< Ahí las F funcionan normal, para no romper atajos como F3 y F8 en AutoCAD.
+> The F keys work normally there, so shortcuts like F3 and F8 in AutoCAD don't break.
+
+< Probar ahora
+> Try it now
+
+< Actívalo primero con el interruptor de arriba.
+> Turn it on first with the switch above.
+
+< Teclas F
+> F keys
+
+< Mantener activo
+> Keep running
+
+< Un proceso ligero se inicia con Windows, sin permisos de administrador. Queda un ícono junto al reloj para pausarlo o salir.
+> A lightweight process starts with Windows, without administrator rights. An icon next to the clock lets you pause or exit it.
+
+< No hay cambios que deshacer.
+> There are no changes to undo.
+
+< ¿Deshacer 
+> Undo 
+
+< el cambio
+> the change
+
+< los 
+> all 
+
+<  cambios
+>  changes
+
+< Cada valor vuelve exactamente a como estaba antes de usar Nítido. No recupera archivos borrados ni apps quitadas.
+> Every value goes back exactly to what it was before Nítido. It doesn't recover deleted files or removed apps.
+
+< Deshaciendo
+> Undoing
+
+<  cambios deshechos.
+>  changes undone.
+
+< Deshecho
+> Undone
+
+< Deshacer
+> Undo
+
+< Deshecho: 
+> Undone: 
+
+<   ·  1 valor
+>   ·  1 value
+
+<  valores
+>  values
+
+< Qué cambió Nítido y qué había antes.
+> What Nítido changed and what was there before.
+
+< Todavía no has cambiado nada.
+> You haven't changed anything yet.
+
+< Tema 
+> Theme 
+
+< , en uso
+> , in use
+
+< Idioma
+> Language
+
+< Espera a que termine el trabajo en curso.
+> Wait for the current job to finish.
+
+< No se pudo consultar la última versión. 
+> Couldn't check the latest version. 
+
+< Hay una versión nueva: {0}. Tú tienes la {1}.
+> There's a new version: {0}. You have {1}.
+
+< Ver qué trae
+> See what's new
+
+< Ya tienes la última versión.
+> You already have the latest version.
+
+< Tu mensaje
+> Your message
+
+< ¿Qué hiciste, qué esperabas y qué pasó?
+> What did you do, what did you expect and what happened?
+
+< ¿Qué te gustaría que hiciera Nítido y para qué lo usarías?
+> What would you like Nítido to do, and what would you use it for?
+
+< ¿Qué texto está mal y cómo debería decir?
+> Which text is wrong and what should it say?
+
+< Reuniendo datos…
+> Gathering data…
+
+< Datos técnicos incluidos
+> Technical details included
+
+< Incluir estos datos técnicos (sin tu nombre, correo ni IP)
+> Include these technical details (without your name, email or IP)
+
+< Falla
+> Bug
+
+< Idea
+> Idea
+
+< Traducción
+> Translation
+
+< Se copia el texto y se abre la página del proyecto en GitHub: pégalo ahí con Ctrl+V. Necesitas una cuenta gratis, y lo que publiques lo verá cualquiera.
+> The text is copied and the project's GitHub page opens: paste it there with Ctrl+V. You need a free account, and anyone can see what you post.
+
+< Se copia el texto para que lo pegues en un correo o un chat.
+> The text is copied so you can paste it into an email or chat.
+
+< El reporte está vacío.
+> The report is empty.
+
+< Otro programa está usando el portapapeles. Inténtalo de nuevo.
+> Another program is using the clipboard. Try again.
+
+< Reporte copiado. Pégalo en la página que se abrió.
+> Report copied. Paste it into the page that just opened.
+
+< Reporte copiado. Pégalo donde quieras enviarlo.
+> Report copied. Paste it wherever you want to send it.
+
+< Cuéntanos qué pasó
+> Tell us what happened
+
+< Copiar y abrir GitHub
+> Copy and open GitHub
+
+< Copiar reporte
+> Copy report
+
+< Con color
+> With color
+
+< Guardar
+> Save
+
+< Perfil de Nítido (*.json)|*.json
+> Nítido profile (*.json)|*.json
+
+< Abrir
+> Open
+
+< Ese archivo no es un perfil de Nítido.
+> That file isn't a Nítido profile.
+
+< Aplicar perfil
+> Apply profile
+
+< Guardar mi configuración
+> Save my setup
+
+< Un archivo con tus ajustes activos y tus apps, para dejar otro equipo igual.
+> A file with your active tweaks and your apps, to set up another PC the same way.
+
+< Aplicar una configuración guardada
+> Apply a saved setup
+
+< Primero ves la lista de cambios; tú confirmas.
+> You see the list of changes first; then you confirm.
+
+< Registro de la app
+> App log
+
+< Todo lo que Nítido hizo, línea por línea.
+> Everything Nítido did, line by line.
+
+< Aún no hay registro.
+> There's no log yet.
+
+< Lo que no vas a encontrar aquí
+> What you won't find here
+
+< Nada que apague Windows Defender, el firewall o Windows Update para siempre: el equipo queda expuesto y no corre más rápido. Tampoco "limpiadores" del registro ni trucos de FPS sin evidencia.
+> Nothing that turns off Windows Defender, the firewall or Windows Update for good: it leaves the PC exposed and doesn't make it faster. No registry "cleaners" or FPS tricks without evidence either.
+
+< Sobre Nítido
+> About Nítido
+
+< Versión {0}. Sin cuentas, sin publicidad, sin telemetría. Solo usa internet cuando instalas programas, mides el DNS o buscas una versión nueva. Es de código abierto: cualquiera puede revisar qué hace.
+> Version {0}. No accounts, no ads, no telemetry. It only goes online when you install programs, test DNS or check for a new version. It's open source: anyone can check what it does.
+
+< Nítido se cierra y se vuelve a abrir para cambiarlo.
+> Nítido closes and reopens to change it.
+
+< Reportar una falla o proponer una idea
+> Report a bug or suggest an idea
+
+< Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
+> You write what happened and see exactly what data is included. Nítido never sends anything on its own.
+
+< Escribir
+> Write
+
+< Buscar versión nueva
+> Check for a new version
+
+< Pregunta a GitHub cuál es la última. Si hay una, tú la descargas.
+> Asks GitHub which one is the latest. If there is one, you download it yourself.
+
+< Avisarme de versiones nuevas al abrir
+> Tell me about new versions on launch
+
+< Apagado de fábrica. GitHub verá tu dirección IP, como al visitar cualquier página.
+> Off by default. GitHub will see your IP address, as when you visit any website.
+
+< Página del proyecto
+> Project page
+
+< Código fuente, versiones y problemas conocidos.
+> Source code, versions and known issues.
+
+< Comentarios y versiones
+> Feedback and versions
+
+< Tema
+> Theme
+
+< Tu configuración
+> Your setup
+
+< Inicio a pantalla completa y teclas de Nítido
+> Nítido full-screen launcher and keys
+
+< Silenciar
+> Mute
+
+< Bajar volumen
+> Volume down
+
+< Subir volumen
+> Volume up
+
+< Canción anterior
+> Previous track
+
+< Canción siguiente
+> Next track
+
+< Bajar brillo
+> Brightness down
+
+< Subir brillo
+> Brightness up
+
+< Recorte de pantalla
+> Screen snip
+
+< Calculadora
+> Calculator
+
+< Abrir el inicio
+> Open the launcher
+
+< Nítido · Inicio
+> Nítido · Launcher
+
+< Busca una app o escribe una cuenta
+> Find an app or type a calculation
+
+< Cargando tus apps…
+> Loading your apps…
+
+< No tienes ninguna app con ese nombre.\nEnter busca "
+> You don't have an app with that name.\nEnter searches "
+
+<    (copiado)
+>    (copied)
+
+< Desanclar
+> Unpin
+
+< Anclar arriba
+> Pin to top
+
+< Volver a mostrar
+> Show again
+
+< Ocultar
+> Hide
+
+< Abrir Nítido
+> Open Nítido
+
+< Pausar teclas y atajos
+> Pause keys and shortcuts
+
+< Salir
+> Exit
+
+< Temporales de tus programas
+> Temporary files from your programs
+
+< Solo lo que lleva más de un día sin tocarse.
+> Only what hasn't been touched for more than a day.
+
+< Temporales de Windows
+> Windows temporary files
+
+< Restos de instaladores y actualizaciones, de más de un día.
+> Leftovers from installers and updates, more than a day old.
+
+< Informes de errores y volcados
+> Error reports and dumps
+
+< Reportes de fallas que ya no sirven.
+> Crash reports that are no longer useful.
+
+< Registros antiguos de Windows
+> Old Windows logs
+
+< Archivos de registro de más de 30 días.
+> Log files more than 30 days old.
+
+< Miniaturas
+> Thumbnails
+
+< Windows las vuelve a crear al abrir cada carpeta.
+> Windows creates them again when you open each folder.
+
+< Caché de navegadores
+> Browser cache
+
+< No borra contraseñas, historial ni sesiones. Cierra el navegador antes; la primera visita a cada sitio será más lenta.
+> Doesn't delete passwords, history or sign-ins. Close the browser first; the first visit to each site will be slower.
+
+< Caché de sombreadores
+> Shader cache
+
+< Útil si un juego se ve corrupto tras cambiar de driver. Los juegos darán tirones mientras se regenera.
+> Useful if a game looks corrupted after changing drivers. Games will stutter while it's rebuilt.
+
+< Descargas de Windows Update
+> Windows Update downloads
+
+< Instaladores ya usados. Si hay una actualización pendiente, se vuelve a descargar.
+> Installers already used. If an update is pending, it will be downloaded again.
+
+< Papelera de reciclaje
+> Recycle Bin
+
+< Revísala antes: esto no tiene vuelta atrás.
+> Check it first: there's no going back.
+
+< Puedes borrarlo
+> Safe to delete
+
+< No a mano
+> Not by hand
+
+< Tú decides
+> You decide
+
+< Tu usuario
+> Your user
+
+< Todo el equipo
+> Whole PC
+
+< El programa ya no existe
+> The program no longer exists
+
+< Editor desconocido
+> Unknown publisher
+
+< Arranque: 
+> Startup: 
+
+< Arranque huérfano borrado: 
+> Orphan startup entry removed: 
+
+< ID no válido: 
+> Invalid ID: 
+
+< ya estaba al día
+> already up to date
+
+< ya estaba instalado
+> already installed
+
+< no se encontró en winget
+> not found in winget
+
+< la descarga no coincide con la firma esperada; no se instaló
+> the download doesn't match the expected signature; it wasn't installed
+
+< instalado, falta reiniciar
+> installed, restart needed
+
+< falló (código 0x
+> failed (code 0x
+
+< Automático
+> Automatic
+
+< El que entrega tu router o compañía de internet.
+> The one your router or internet provider gives you.
+
+< Rápido y con buena política de privacidad.
+> Fast, with a good privacy policy.
+
+< Muy estable. Google ve tus consultas.
+> Very stable. Google sees your queries.
+
+< Bloquea dominios maliciosos.
+> Blocks malicious domains.
+
+< Bloquea publicidad y rastreadores en todo el equipo.
+> Blocks ads and trackers on the whole PC.
+
+< Cloudflare más bloqueo de sitios peligrosos.
+> Cloudflare plus blocking of dangerous sites.
+
+< No hay una conexión activa.
+> There's no active connection.
+
+< Adaptador no válido
+> Invalid adapter
+
+< DNS no válido: 
+> Invalid DNS: 
+
+< No se pudo abrir 
+> Couldn't open 
+
+< Servicio 
+> Service 
+
+<  devolvió 
+>  returned 
+
+< el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
+> the history contains a change Nítido doesn't recognize, so it wasn't applied
+
+< Apagado: 
+> Turned off: 
+
+< No se pudo deshacer 
+> Couldn't undo 
+
+< Punto de restauración creado.
+> Restore point created.
+
+< No se pudo crear el punto de restauración: 
+> Couldn't create the restore point: 
+
+< ¿Cómo funciona?
+> How does it work?
+
+< Cerrar explicación
+> Close explanation
+
+< Qué pasa por dentro
+> What happens inside
+
+< Tipos de cambio
+> Types of change
+
+< Qué vas a notar
+> What you'll notice
+
+<  — activo
+>  — on
+
+<  — pendiente
+>  — not on yet
+
+< Disco virtual de Google Play Games: ahí viven tus juegos de Android. Se recupera desinstalando el juego o Play Games.
+> Google Play Games virtual disk: your Android games live there. You get the space back by uninstalling the game or Play Games.
+
+< Disco virtual de Docker. Se limpia desde Docker.
+> Docker virtual disk. Clean it up from Docker.
+
+< Archivos de un juego de Riot. Se va al desinstalarlo.
+> Files from a Riot game. They go away when you uninstall it.
+
+< Archivos de un juego de Steam. Desinstálalo desde Steam.
+> Files from a Steam game. Uninstall it from Steam.
+
+< Archivos de un juego de Epic. Desinstálalo desde Epic.
+> Files from an Epic game. Uninstall it from Epic.
+
+< Archivos de Minecraft. Cuidado: tus mundos están en esa carpeta.
+> Minecraft files. Careful: your worlds are in that folder.
+
+< Parte de Anaconda (Python). Se va al desinstalar Anaconda.
+> Part of Anaconda (Python). It goes away when you uninstall Anaconda.
+
+< Parte de Miniconda (Python). Se va al desinstalarlo.
+> Part of Miniconda (Python). It goes away when you uninstall it.
+
+< Entornos y paquetes de Conda (Python).
+> Conda (Python) environments and packages.
+
+< Modelo de IA descargado con Ollama. Bórralo desde Ollama.
+> AI model downloaded with Ollama. Delete it from Ollama.
+
+< Modelo de IA descargado. Si lo borras, se vuelve a descargar cuando un programa lo necesite.
+> Downloaded AI model. If you delete it, it's downloaded again when a program needs it.
+
+< Temporal de un programa. Se va con Limpieza.
+> Temporary file from a program. Cleanup removes it.
+
+< Caché de sombreadores. Se regenera al jugar.
+> Shader cache. It's rebuilt as you play.
+
+< Caché o datos de NVIDIA. La caché se limpia en Limpieza.
+> NVIDIA cache or data. The cache can be cleared in Cleanup.
+
+< Datos de un navegador. Usa la limpieza de caché; a mano podrías perder sesiones.
+> Browser data. Use the cache cleanup; by hand you could lose your sign-ins.
+
+< Archivos de Autodesk (AutoCAD, Revit). No los borres a mano.
+> Autodesk files (AutoCAD, Revit). Don't delete them by hand.
+
+< Descarga hecha con XDM.
+> Download made with XDM.
+
+< Está en OneDrive: si lo borras aquí, también se borra en la nube.
+> It's in OneDrive: if you delete it here, it's also deleted from the cloud.
+
+< Disco virtual que usa 
+> Virtual disk used by 
+
+< Datos que usa 
+> Data used by 
+
+< . Si no usas ese programa, desinstálalo; no lo borres a mano.
+> . If you don't use that program, uninstall it; don't delete this by hand.
+
+< Instalador descargado. Si ya instalaste el programa, sobra.
+> Downloaded installer. If you've already installed the program, you don't need it.
+
+< Programa o instalador.
+> Program or installer.
+
+< Imagen de disco (instalador de Windows, Linux o un juego). Si ya la usaste, sobra.
+> Disk image (Windows, Linux or game installer). If you've already used it, you don't need it.
+
+< Archivo comprimido. Si ya lo extrajiste, sobra.
+> Compressed file. If you've already extracted it, you don't need it.
+
+< Datos de un juego o programa. Bórralo solo si es la carpeta de un instalador que ya usaste.
+> Data from a game or program. Delete it only if it's in the folder of an installer you've already used.
+
+< Video.
+> Video.
+
+< Proyecto de Revit. Los que terminan en .0001, .0002 son respaldos automáticos.
+> Revit project. Files ending in .0001, .0002 are automatic backups.
+
+< Plano o modelo 3D.
+> Drawing or 3D model.
+
+< Imagen en alta calidad.
+> High-quality image.
+
+< Buzón de Outlook. No lo borres a mano.
+> Outlook mailbox. Don't delete it by hand.
+
+< Audio sin comprimir.
+> Uncompressed audio.
+
+< Disco de una máquina virtual.
+> Virtual machine disk.
+
+< Documento.
+> Document.
+
+< Descarga que quedó a medias.
+> Unfinished download.
+
+< Archivo 
+> Your 
+
+<  tuyo.
+>  file.
+
+< Archivo sin tipo conocido.
+> File of unknown type.
+
+< Cliente de League of Legends
+> League of Legends client
+
+< Vanguard (antitrampas de Riot)
+> Vanguard (Riot anti-cheat)
+
+< Windows: dibujo de ventanas
+> Windows: window drawing
+
+< Windows: núcleo y drivers
+> Windows: kernel and drivers
+
+< Windows: escritorio y barra
+> Windows: desktop and taskbar
+
+< Windows: indexado de búsqueda
+> Windows: search indexing
+
+< Ventana web de otra app (WebView2)
+> Another app's web window (WebView2)
+
+< GitHub no entregó un número de versión válido.
+> GitHub didn't return a valid version number.
+
+< Reducir telemetría al mínimo
+> Reduce telemetry to the minimum
+
+< Pide a Windows enviar lo menos posible. En Home y Pro Microsoft igual conserva los datos "requeridos"; cero absoluto solo existe en Enterprise.
+> Asks Windows to send as little as possible. On Home and Pro, Microsoft still keeps the "required" data; true zero only exists on Enterprise.
+
+< Apagar el servicio de telemetría
+> Turn off the telemetry service
+
+< Desactiva "Experiencias del usuario y telemetría asociadas" (DiagTrack).
+> Disables "Connected User Experiences and Telemetry" (DiagTrack).
+
+< Apagar tareas de recolección
+> Turn off data-collection tasks
+
+< Desactiva las tareas programadas que inventarían tu equipo y lo reportan. También suelen causar disco al 100 % en equipos lentos.
+> Disables the scheduled tasks that take inventory of your PC and report it. They're also a common cause of 100% disk use on slow PCs.
+
+< Quitar el ID de publicidad
+> Remove the advertising ID
+
+< Las apps ya no pueden usar un identificador único para seguirte.
+> Apps can no longer use a unique identifier to follow you.
+
+< Sin anuncios según tus datos de diagnóstico
+> No ads based on your diagnostic data
+
+< Windows deja de usar tu diagnóstico para sugerirte productos.
+> Windows stops using your diagnostics to suggest products.
+
+< No guardar historial de actividad
+> Don't save activity history
+
+< Windows no registra ni sube qué apps y documentos abres.
+> Windows doesn't record or upload which apps and documents you open.
+
+< Sin reconocimiento de voz en la nube
+> No online speech recognition
+
+< Tu voz no se envía a Microsoft. El dictado con Win+H deja de funcionar.
+> Your voice isn't sent to Microsoft. Win+H dictation stops working.
+
+< No aprender de lo que escribes
+> Don't learn from what you type
+
+< Desactiva la recolección de escritura, entrada de lápiz y contactos.
+> Turns off collection of typing, pen input and contacts.
+
+< No pedir tu opinión
+> Don't ask for feedback
+
+< Windows deja de mostrar encuestas y solicitudes de comentarios.
+> Windows stops showing surveys and feedback requests.
+
+< Búsqueda sin Bing
+> Search without Bing
+
+< Al buscar en Inicio aparecen solo tus cosas, no resultados web. Además se siente más rápido.
+> Searching in Start shows only your own things, not web results. It also feels faster.
+
+< Desactivar Copilot integrado
+> Turn off built-in Copilot
+
+< Quita el botón y la integración del sistema. La app Copilot se desinstala aparte, en Apps.
+> Removes the button and the system integration. The Copilot app is uninstalled separately, in Apps.
+
+< Bloquear Recall y Click to Do
+> Block Recall and Click to Do
+
+< Impide las capturas periódicas de pantalla con IA. Solo existe en equipos Copilot+, pero queda bloqueado por si llega.
+> Prevents periodic AI screenshots. It only exists on Copilot+ PCs, but this keeps it blocked in case it arrives.
+
+< Sin apps instaladas a escondidas
+> No apps installed behind your back
+
+< Evita que Windows instale juegos y apps promocionales por su cuenta.
+> Stops Windows from installing promotional games and apps on its own.
+
+< Sin consejos ni sugerencias
+> No tips or suggestions
+
+< Apaga las notificaciones de "consejos" y las sugerencias dentro de Configuración.
+> Turns off "tips" notifications and suggestions inside Settings.
+
+< Sin "termina de configurar tu equipo"
+> No "finish setting up your device"
+
+< Quita la pantalla que insiste con Microsoft 365, OneDrive y Edge después de actualizar.
+> Removes the screen that pushes Microsoft 365, OneDrive and Edge after updates.
+
+< Pantalla de bloqueo sin avisos
+> Lock screen without notices
+
+< Mantiene la foto, pero sin textos ni promociones encima.
+> Keeps the picture, without text or promotions on top.
+
+< Explorador sin publicidad
+> Explorer without ads
+
+< Quita los avisos de OneDrive y Microsoft 365 dentro del Explorador.
+> Removes OneDrive and Microsoft 365 notices inside File Explorer.
+
+< Menú Inicio sin recomendaciones promocionales
+> Start menu without promotional recommendations
+
+< Quita las apps sugeridas y los avisos de cuenta Microsoft.
+> Removes suggested apps and Microsoft account notices.
+
+< No mostrar tu lista de idiomas a sitios web
+> Don't show websites your language list
+
+< Un dato menos para identificarte en internet.
+> One less detail that can identify you online.
+
+< No compartir actualizaciones con otros equipos
+> Don't share updates with other PCs
+
+< Windows deja de usar tu conexión para repartir actualizaciones a otros PC.
+> Windows stops using your connection to hand out updates to other PCs.
+
+< Desactivar Asistencia remota
+> Turn off Remote Assistance
+
+< Cierra una puerta de acceso antigua que casi nadie usa. No afecta a AnyDesk ni a Escritorio remoto.
+> Closes an old way in that almost nobody uses. Doesn't affect AnyDesk or Remote Desktop.
+
+< Reducir telemetría de Office
+> Reduce Office telemetry
+
+< Office deja de enviar datos de diagnóstico opcionales y requeridos.
+> Office stops sending optional and required diagnostic data.
+
+< Edge sin extras
+> Edge without extras
+
+< Quita compras, recompensas, noticias, recomendaciones y diagnóstico de Edge. Edge mostrará "administrado por tu organización": es normal.
+> Removes shopping, rewards, news, recommendations and diagnostics from Edge. Edge will say it's "managed by your organization": that's normal.
+
+< Bloc de notas sin IA
+> Notepad without AI
+
+< Quita el botón de Copilot del Bloc de notas.
+> Removes the Copilot button from Notepad.
+
+< Paint sin IA
+> Paint without AI
+
+< No enviar informes de errores
+> Don't send error reports
+
+< Windows deja de reportar los programas que fallan. A Microsoft le será más difícil detectar y corregir esa falla.
+> Windows stops reporting programs that crash. Microsoft will find it harder to detect and fix that bug.
+
+< Bloquear la ubicación
+> Block location
+
+< Ninguna app podrá ubicarte. Deja de funcionar "Encontrar mi dispositivo": piénsalo bien si es una laptop.
+> No app can locate you. "Find my device" stops working: think twice if it's a laptop.
+
+< No contar qué apps abres
+> Don't count which apps you open
+
+< Se pierden las listas de "más usadas" y el historial de Ejecutar.
+> You lose the "most used" lists and the Run history.
+
+< Modo Juego activado
+> Game Mode on
+
+< Prioriza el juego en primer plano y frena tareas de fondo mientras juegas.
+> Gives priority to the game in front and holds back background tasks while you play.
+
+< Quitar la espera artificial al iniciar
+> Remove the artificial startup wait
+
+< Windows demora a propósito tus programas de inicio; esto elimina esa pausa. Mejor no, si tienes disco mecánico.
+> Windows delays your startup programs on purpose; this removes that pause. Better not if you have a hard disk drive.
+
+< Menús que abren más rápido
+> Menus that open faster
+
+< Windows espera casi medio segundo antes de abrir un submenú. Esto acorta esa espera de 400 a 100 milisegundos.
+> Windows waits almost half a second before opening a submenu. This cuts that wait from 400 to 100 milliseconds.
+
+< Apagar grabación de juegos en segundo plano
+> Turn off background game recording
+
+< Libera GPU y RAM. Pierdes los clips con Win+Alt+G de Xbox Game Bar.
+> Frees GPU and RAM. You lose Xbox Game Bar clips with Win+Alt+G.
+
+< Apps de la Store sin segundo plano
+> Store apps don't run in the background
+
+< Útil con 8 GB de RAM. Correo, WhatsApp y Alarmas pueden dejar de avisarte si están cerradas.
+> Useful with 8 GB of RAM. Mail, WhatsApp and Alarms may stop notifying you while closed.
+
+< Sin transparencias
+> No transparency
+
+< Alivia la gráfica integrada.
+> Eases the load on integrated graphics.
+
+< Sin animaciones de ventanas
+> No window animations
+
+< Todo aparece de golpe: se siente más rápido en equipos modestos.
+> Everything appears at once: it feels faster on modest PCs.
+
+< Programación de GPU por hardware
+> Hardware-accelerated GPU scheduling
+
+< Requisito para DLSS Frame Generation. En gráficas antiguas puede no cambiar nada o empeorar.
+> Required for DLSS Frame Generation. On older cards it may change nothing or make things worse.
+
+< Mouse sin aceleración
+> Mouse without acceleration
+
+< El puntero se mueve siempre igual para la misma distancia. Preferible para juegos de disparos.
+> The pointer always moves the same for the same distance. Preferred for shooters.
+
+< Apagado completo de verdad
+> A real full shutdown
+
+< Desactiva el Inicio rápido. Arregla equipos que se despiertan solos o periféricos que fallan; el encendido tarda un poco más.
+> Turns off Fast Startup. Fixes PCs that wake up by themselves or devices that fail; starting up takes a little longer.
+
+< Mapas sin conexión solo cuando los uses
+> Offline maps only when you use them
+
+< Deja en manual el servicio que actualiza mapas descargados. Casi nadie los usa en un PC.
+> Sets the service that updates downloaded maps to manual. Almost nobody uses them on a PC.
+
+< Agrupar los servicios de Windows
+> Group Windows services
+
+< Verás muchos menos procesos "svchost" y se libera algo de RAM. Es más orden que velocidad: no sube los FPS.
+> You'll see far fewer "svchost" processes and get some RAM back. It's more about tidiness than speed: it doesn't raise FPS.
+
+< Apagar el servicio de impresión
+> Turn off the print service
+
+< Solo si nunca imprimes desde este PC. También deja de funcionar "Imprimir en PDF".
+> Only if you never print from this PC. "Print to PDF" also stops working.
+
+< Eliminar la hibernación
+> Remove hibernation
+
+< Recupera varios GB en C:. No lo uses en una laptop: con batería agotada perderías lo que tenías abierto.
+> Recovers several GB on C:. Don't use it on a laptop: if the battery runs out, you'd lose whatever you had open.
+
+< Apagar el indexado de búsqueda
+> Turn off search indexing
+
+< Solo si tienes disco duro mecánico y siempre está al 100 %. Las búsquedas de archivos quedan mucho más lentas.
+> Only if you have a hard disk drive that is always at 100%. File searches become much slower.
+
+< Mostrar extensiones de archivo
+> Show file extensions
+
+< Ves si algo es .pdf o .pdf.exe. También es una medida de seguridad.
+> See whether something is .pdf or .pdf.exe. It's also a security measure.
+
+< Explorador abre en "Este equipo"
+> Explorer opens on "This PC"
+
+< En vez de Inicio o Acceso rápido.
+> Instead of Home or Quick access.
+
+< Clic derecho en una app bloqueada y la cierras ahí mismo, sin Administrador de tareas.
+> Right-click a frozen app and close it right there, without Task Manager.
+
+< Quitar Widgets
+> Remove Widgets
+
+< Quita el clima y las noticias de la barra, junto con sus procesos.
+> Removes weather and news from the taskbar, along with their processes.
+
+< Quitar Noticias e intereses
+> Remove News and interests
+
+< Quita el clima y las noticias de la barra.
+> Removes weather and news from the taskbar.
+
+< Sin aviso de Teclas especiales
+> No Sticky Keys prompt
+
+< Presionar Shift cinco veces ya no abre el cuadro que te saca del juego.
+> Pressing Shift five times no longer opens the box that kicks you out of your game.
+
+< Tema oscuro
+> Dark theme
+
+< Para Windows y las apps que lo respetan.
+> For Windows and the apps that respect it.
+
+< Menú contextual clásico
+> Classic context menu
+
+< El clic derecho muestra todo de una vez, sin "Mostrar más opciones".
+> Right-click shows everything at once, without "Show more options".
+
+< Barra de tareas a la izquierda
+> Taskbar on the left
+
+< Inicio vuelve a la esquina.
+> Start goes back to the corner.
+
+< Ocultar búsqueda de la barra
+> Hide search on the taskbar
+
+< Sigues buscando con la tecla Windows.
+> You can still search with the Windows key.
+
+< Ocultar Vista de tareas
+> Hide Task view
+
+< Win+Tab sigue funcionando.
+> Win+Tab still works.
+
+< Reloj con segundos
+> Clock with seconds
+
+< Gasta un poco más de batería.
+> Uses a little more battery.
+
+< Mostrar archivos ocultos
+> Show hidden files
+
+< Verás AppData, .git y similares.
+> You'll see AppData, .git and the like.
+
+< Explorador en vista compacta
+> Explorer in compact view
+
+< Menos espacio entre archivos.
+> Less space between files.
+
+< Ocultar Galería e Inicio del Explorador
+> Hide Gallery and Home in Explorer
+
+< Panel izquierdo más limpio.
+> A cleaner left panel.
+
+< Inicio con más anclados
+> Start with more pins
+
+< Reduce "Recomendaciones" y deja más espacio a tus apps.
+> Shrinks "Recommended" and leaves more room for your apps.
+
+< No bajar el volumen durante las llamadas
+> Don't lower the volume during calls
+
+< Windows baja la música y el juego cuando detecta una llamada. Esto lo evita.
+> Windows turns down music and games when it detects a call. This prevents it.
+
+< Sin sonido al encender
+> No startup sound
+
+< Windows deja de sonar cada vez que enciendes el PC.
+> Windows stops playing a sound every time you turn on the PC.
+
+< Fondo de pantalla sin compresión
+> Wallpaper without compression
+
+< Windows comprime los JPG al 85 %. Se nota al volver a poner el fondo.
+> Windows compresses JPGs to 85%. You'll notice after setting the wallpaper again.
+
+< Bloq Num encendido al iniciar
+> Num Lock on at startup
+
+< También en la pantalla de contraseña.
+> On the password screen too.
+
+< Avisar antes de instalar actualizaciones
+> Notify before installing updates
+
+< Windows descarga las actualizaciones y te avisa; tú decides cuándo instalarlas. No las dejes para siempre: traen parches de seguridad.
+> Windows downloads updates and tells you; you decide when to install them. Don't put them off forever: they bring security patches.
+
+< Actualizaciones con calma
+> Updates without the rush
+
+< Parches de seguridad 4 días después y versiones nuevas un año después: otros se topan antes con los errores. En Windows Home no tiene efecto.
+> Security patches 4 days later and new versions a year later: others run into the bugs first. Has no effect on Windows Home.
+
+< Drivers fuera de Windows Update
+> Drivers out of Windows Update
+
+< Evita que Windows reemplace tu driver de NVIDIA o AMD. Tendrás que actualizarlos tú.
+> Stops Windows from replacing your NVIDIA or AMD driver. You'll have to update them yourself.
+
+< Bloquear apps automáticas de fabricantes
+> Block automatic manufacturer apps
+
+< Windows no descarga por su cuenta los programas de tu mouse, impresora o teclado.
+> Windows doesn't download your mouse, printer or keyboard software on its own.
+
+< Bloquear software incrustado en la BIOS
+> Block software embedded in the BIOS
+
+< Impide que la placa o la laptop reinstale programas del fabricante después de formatear.
+> Stops the motherboard or laptop from reinstalling the manufacturer's programs after a clean install.
+
+< Permitir rutas de más de 260 caracteres
+> Allow paths longer than 260 characters
+
+< Útil con Python, Git o Node en carpetas profundas. Solo sirve en programas que lo soportan.
+> Useful with Python, Git or Node in deep folders. Only works in programs that support it.
+
+< Pantalla azul con detalles técnicos
+> Blue screen with technical details
+
+< Muestra los parámetros del error, no solo la carita triste.
+> Shows the error parameters, not just the sad face.
+
+< Mensajes detallados al encender y apagar
+> Detailed messages at startup and shutdown
+
+< Dice qué está haciendo en vez de "Espere…". Sirve para encontrar qué demora.
+> Says what it's doing instead of "Please wait…". Helps you find what's slow.
+
+< Preferir IPv4 sobre IPv6
+> Prefer IPv4 over IPv6
+
+< Solo si tu conexión tiene IPv6 defectuoso (páginas que tardan en empezar a cargar). No lo desactiva.
+> Only if your connection has faulty IPv6 (pages that take long to start loading). Doesn't turn it off.
+
+< Privacidad, menos ruido y mejoras que no rompen nada.
+> Privacy, less noise and improvements that don't break anything.
+
+< Pierdes el dictado por voz, los Widgets y los resultados web de Inicio.
+> You lose voice typing, Widgets and web results in Start.
+
+< PC modesto
+> Modest PC
+
+< Para 8 GB de RAM o menos: lo recomendado, con menos efectos y menos apps de fondo.
+> For 8 GB of RAM or less: the recommended set, with fewer effects and fewer background apps.
+
+< Pierdes también transparencias, animaciones y avisos de apps de la Store cerradas.
+> You also lose transparency, animations and notifications from closed Store apps.
+
+< Gamer
+> Gamer
+
+< Lo recomendado, sin grabación de fondo y con la GPU organizando su propio trabajo.
+> The recommended set, without background recording and with the GPU scheduling its own work.
+
+< Máxima privacidad
+> Maximum privacy
+
+< Todo lo que limita telemetría, anuncios, IA y rastreo. No toca apariencia ni rendimiento.
+> Everything that limits telemetry, ads, AI and tracking. Doesn't touch appearance or performance.
+
+< Pierdes la ubicación, Encontrar mi dispositivo y la lista de apps más usadas.
+> You lose location, Find my device and the list of most used apps.
+
+< Sin IA
+> No AI
+
+< Menos procesos
+> Fewer processes
+
+< Solo apaga lo que trabaja de fondo sin que lo pidas: telemetría, Widgets, Edge y apps de la Store.
+> Only turns off what runs in the background without you asking: telemetry, Widgets, Edge and Store apps.
+
+< Libera algo de RAM. No sube los FPS por sí solo.
+> Frees some RAM. It doesn't raise FPS by itself.
+
+< Navegadores
+> Browsers
+
+< Comunicación
+> Communication
+
+< Estudio y documentos
+> Study and documents
+
+< Desarrollo
+> Development
+
+< Multimedia
+> Multimedia
+
+< Juegos
+> Games
+
+< Utilidades
+> Utilities
+
+< Diagnóstico y hardware
+> Diagnostics and hardware
+
+< Componentes
+> Components
+
+< El asistente de IA de Microsoft.
+> Microsoft's AI assistant.
+
+< Centro de opiniones
+> Feedback Hub
+
+< Para enviar comentarios a Microsoft.
+> For sending feedback to Microsoft.
+
+< Obtener ayuda
+> Get Help
+
+< Ayuda oficial de Microsoft. Algunos solucionadores de problemas la abren.
+> Microsoft's official help. Some troubleshooters open it.
+
+< Noticias (Bing)
+> News (Bing)
+
+< Portal de noticias.
+> News portal.
+
+< El Tiempo (Bing)
+> Weather (Bing)
+
+< El pronóstico del tiempo.
+> The weather forecast.
+
+< Búsqueda de Bing
+> Bing Search
+
+< Agrega Bing a la búsqueda de Windows.
+> Adds Bing to Windows search.
+
+< Solitario
+> Solitaire
+
+< Juegos de cartas. Trae publicidad.
+> Card games. Contains ads.
+
+< Acceso a Office en la web. No borra Word ni Excel.
+> Web access to Office. Doesn't delete Word or Excel.
+
+< Editor de video simple.
+> Simple video editor.
+
+< Panel para programadores.
+> Dashboard for programmers.
+
+< Automatiza tareas repetitivas.
+> Automates repetitive tasks.
+
+< Películas y TV
+> Movies & TV
+
+< Reproductor de video antiguo.
+> Old video player.
+
+< Noticias para Widgets. Alimenta las noticias de Widgets.
+> News for Widgets. Feeds the news in Widgets.
+
+< Outlook nuevo
+> New Outlook
+
+< Correo y calendario.
+> Mail and calendar.
+
+< Reuniones y chat.
+> Meetings and chat.
+
+< Listas de tareas.
+> To-do lists.
+
+< Notas rápidas
+> Sticky Notes
+
+< Notas adhesivas en el escritorio. Respalda tus notas antes.
+> Notes on your desktop. Back up your notes first.
+
+< Enlace móvil
+> Phone Link
+
+< Conecta tu teléfono: mensajes, fotos y llamadas.
+> Connects your phone: messages, photos and calls.
+
+< Dispositivos móviles
+> Mobile devices
+
+< Complemento de Enlace móvil.
+> Add-on for Phone Link.
+
+< Asistencia rápida
+> Quick Assist
+
+< Deja que otra persona te ayude a distancia.
+> Lets someone else help you remotely.
+
+< Grabadora de sonidos
+> Sound Recorder
+
+< Graba con el micrófono.
+> Records with the microphone.
+
+< Alarmas, cronómetro y temporizador.
+> Alarms, stopwatch and timer.
+
+< Cámara
+> Camera
+
+< Usa la webcam.
+> Uses the webcam.
+
+< Tienda y juegos de Xbox. Necesaria para Game Pass.
+> Xbox store and games. Needed for Game Pass.
+
+< Panel de Win+G: grabar y ver rendimiento. Sin ella, Win+G muestra un aviso.
+> Win+G panel: record and view performance. Without it, Win+G shows a message.
+
+< Windows guarda miles de sus opciones en una base de datos interna llamada registro. Es como una libreta gigante: cada línea tiene una ubicación, un nombre y un valor. Windows y los programas leen esas líneas y actúan según lo que dicen. Muchas no tienen botón en Configuración, pero existen igual.\n\nNítido anota el valor que tienes, escribe uno nuevo y listo: no instala nada ni modifica archivos de Windows. Por eso se puede deshacer, basta con volver a escribir lo que decía antes.
+> Windows keeps thousands of its options in an internal database called the registry. It's like a giant notebook: each line has a location, a name and a value. Windows and programs read those lines and act on what they say. Many have no button in Settings, but they exist all the same.\n\nNítido notes the value you have, writes a new one, and that's it: it installs nothing and doesn't modify Windows files. That's why it can be undone: it only takes writing back what was there before.
+
+< Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
+> There are three types of change. A registry value is an option. A service is a program without a window that Windows keeps running in the background. A scheduled task is something Windows runs by itself every so often. If the path says "Policies", it's a policy: the same mechanism companies use to manage their PCs, and it takes priority over whatever Settings says.
+
+< Las partes de Windows que reportan datos consultan primero este valor para saber cuánto pueden enviar. El 0 pide el nivel más bajo. Windows Home y Pro no aceptan el cero total y lo tratan como "solo lo requerido": datos del equipo, versión y errores básicos.
+> The parts of Windows that report data first check this value to know how much they may send. 0 asks for the lowest level. Windows Home and Pro don't accept a full zero and treat it as "required only": device data, version and basic errors.
+
+< Nada en el día a día. Se envían menos datos y en Configuración esa opción aparecerá administrada.
+> Nothing day to day. Less data is sent, and in Settings that option will appear as managed.
+
+< DiagTrack es el programa de fondo que junta los datos de diagnóstico, los empaqueta y los envía a Microsoft. Cada servicio tiene un número que dice cómo arranca: 2 es automático y 4 es desactivado. Al ponerlo en 4, Windows ya no lo inicia.
+> DiagTrack is the background program that gathers diagnostic data, packs it and sends it to Microsoft. Every service has a number that says how it starts: 2 is automatic and 4 is disabled. Set to 4, Windows no longer starts it.
+
+< Un proceso menos y algo menos de uso de disco y red. No esperes un salto de velocidad.
+> One process fewer and a little less disk and network use. Don't expect a jump in speed.
+
+< Son tareas que Windows ejecuta por su cuenta cuando el PC está quieto. Una recorre tus programas y drivers para ver si sirven en la próxima versión de Windows y otra envía estadísticas de uso. Apagarlas es como quitar esas citas del calendario: el programa sigue ahí, pero nadie lo llama.
+> These are tasks Windows runs on its own when the PC is idle. One goes through your programs and drivers to see whether they'll work on the next version of Windows, and another sends usage statistics. Turning them off is like removing those appointments from the calendar: the program is still there, but nobody calls it.
+
+< En un disco mecánico se puede notar, porque leían muchos archivos. En un SSD, casi nada. Windows podría tardar más en ofrecerte la próxima versión.
+> You may notice it on a hard disk drive, because they read a lot of files. On an SSD, hardly anything. Windows may take longer to offer you the next version.
+
+< Windows crea un código único para tu usuario. Si dos apps lo leen, sus redes de publicidad saben que eres la misma persona y juntan lo que hiciste en ambas. Con el valor en 0, Windows no les entrega ese código.
+> Windows creates a unique code for your user. If two apps read it, their ad networks know you're the same person and combine what you did in both. With the value at 0, Windows doesn't hand them that code.
+
+< Verás la misma cantidad de anuncios, pero menos personalizados. No afecta a los anuncios del navegador, que usan otros métodos.
+> You'll see the same number of ads, just less personalized. It doesn't affect ads in the browser, which use other methods.
+
+< Microsoft puede usar tus datos de diagnóstico para decidir qué sugerirte. Este permiso conecta ambas cosas y aquí se corta: los datos dejan de usarse para eso.
+> Microsoft can use your diagnostic data to decide what to suggest to you. This permission links the two, and it's cut here: the data is no longer used for that.
+
+< Menos sugerencias a la medida. Nada más cambia.
+> Fewer tailored suggestions. Nothing else changes.
+
+< Windows puede llevar una lista de apps, archivos y sitios que abriste para mostrártela en tus otros equipos. Son dos permisos: uno para anotar y otro para subirlo a tu cuenta. Se apagan los dos.
+> Windows can keep a list of the apps, files and sites you opened, to show it on your other devices. There are two permissions: one to record it and one to upload it to your account. Both are turned off.
+
+< Nada si no usabas esa función, que Microsoft fue retirando. Los archivos recientes del Explorador siguen igual.
+> Nothing if you didn't use that feature, which Microsoft has been retiring. Recent files in Explorer stay the same.
+
+< Para reconocer mejor lo que dices, Windows graba el audio y lo procesa en servidores de Microsoft. Ese permiso queda en "no aceptado", así que el audio no sale por esta vía.
+> To better recognize what you say, Windows records the audio and processes it on Microsoft's servers. That permission is set to "not accepted", so the audio doesn't leave this way.
+
+< Deja de funcionar el dictado de Win+H. El micrófono sigue normal en Zoom, Discord y juegos.
+> Win+H dictation stops working. The microphone works as usual in Zoom, Discord and games.
+
+< Windows arma un diccionario personal mirando lo que escribes y tus contactos, para adivinar la próxima palabra. Los valores "Restrict" en 1 le prohíben juntar texto y trazos nuevos, y "HarvestContacts" en 0 le impide leer tus contactos.
+> Windows builds a personal dictionary by looking at what you type and your contacts, to guess the next word. The "Restrict" values at 1 forbid it from collecting new text and strokes, and "HarvestContacts" at 0 stops it from reading your contacts.
+
+< Las sugerencias del teclado en pantalla serán menos personales. Con teclado físico no notas nada.
+> On-screen keyboard suggestions will be less personal. With a physical keyboard you won't notice anything.
+
+< Windows revisa cuántas veces puede pedirte opinión en un período. Al dejar esa cuota en 0, nunca le toca preguntar.
+> Windows checks how many times it may ask for your opinion in a given period. With that quota at 0, it's never its turn to ask.
+
+< Desaparecen avisos del tipo "¿qué tan probable es que recomiendes Windows?".
+> Prompts like "how likely are you to recommend Windows?" disappear.
+
+< Cada letra que escribes en la búsqueda de Inicio se envía a Bing para traer resultados web, y el panel espera esa respuesta. Los dos valores le dicen al buscador que se quede solo con lo que hay en tu PC.
+> Every letter you type in Start search is sent to Bing to bring web results, and the panel waits for that answer. These two values tell search to stick to what's on your PC.
+
+< Este sí se nota: resultados más rápidos y sin páginas web que no pediste. Pierdes el clima y las cuentas rápidas que respondía Bing.
+> You will notice this one: faster results and no web pages you didn't ask for. You lose the weather and quick calculations Bing answered.
+
+< Una directiva le dice a Windows que no cargue su panel de Copilot, y el otro valor esconde el botón. En versiones nuevas Copilot pasó a ser una app común, y a esa la directiva no siempre le hace efecto.
+> A policy tells Windows not to load its Copilot panel, and the other value hides the button. In newer versions Copilot became a regular app, and the policy doesn't always affect it.
+
+< Se va el botón. Si la app sigue ahí, quítala en Apps > Quitar apps de Windows.
+> The button goes away. If the app is still there, remove it in Apps > Remove Windows apps.
+
+< Recall toma fotos de tu pantalla cada pocos segundos y las indexa con IA para que después busques lo que viste. Tres directivas lo bloquean: una impide guardar las capturas, otra no deja activar la función y la tercera apaga Click to Do, que analiza lo que hay en pantalla.
+> Recall takes pictures of your screen every few seconds and indexes them with AI so you can later search for what you saw. Three policies block it: one prevents saving the snapshots, another keeps the feature from being turned on, and the third turns off Click to Do, which analyzes what's on screen.
+
+< Hoy, nada: solo funciona en laptops Copilot+ con un chip especial. Es una precaución.
+> Today, nothing: it only works on Copilot+ laptops with a special chip. It's a precaution.
+
+< Windows tiene un "entregador de contenido" que descarga apps promocionales y pone sus íconos en Inicio. Estos valores son sus permisos, y en 0 deja de instalar cosas nuevas.
+> Windows has a "content delivery" component that downloads promotional apps and puts their icons in Start. These values are its permissions, and at 0 it stops installing new things.
+
+< No aparecerán juegos ni apps que no instalaste. Las que ya llegaron se quitan en Apps.
+> Games and apps you didn't install won't show up. The ones already there are removed in Apps.
+
+< El mismo entregador de contenido tiene canales numerados. Los que se apagan aquí son los de consejos en notificaciones y las sugerencias que aparecen dentro de Configuración.
+> The same content delivery component has numbered channels. The ones turned off here are the tips in notifications and the suggestions that appear inside Settings.
+
+< Menos notificaciones inútiles. Se nota a los pocos días.
+> Fewer useless notifications. You'll notice within a few days.
+
+< Después de algunas actualizaciones, Windows revisa dos permisos y, si están en 1, te muestra a pantalla completa la invitación a configurar OneDrive, Microsoft 365 y Edge. En 0, se salta ese paso.
+> After some updates, Windows checks two permissions and, if they're at 1, shows you a full-screen invitation to set up OneDrive, Microsoft 365 and Edge. At 0, it skips that step.
+
+< No más pantalla azul de "terminemos de configurar" justo cuando ibas a usar el PC.
+> No more "let's finish setting up" screen right when you were about to use the PC.
+
+< La pantalla de bloqueo carga una foto y, encima, una capa de texto con datos y promociones. Se apaga solo esa capa.
+> The lock screen loads a picture and, on top of it, a layer of text with facts and promotions. Only that layer is turned off.
+
+< La foto se mantiene, sin textos encima.
+> The picture stays, with no text on top.
+
+< OneDrive y otros servicios de nube pueden poner avisos dentro del Explorador, y Microsoft usa ese espacio para ofrecer suscripciones. El valor en 0 cierra ese espacio.
+> OneDrive and other cloud services can place notices inside File Explorer, and Microsoft uses that space to offer subscriptions. The value at 0 closes that space.
+
+< Sin franjas de publicidad en tus carpetas. También se ocultan avisos de sincronización legítimos, pero OneDrive sigue funcionando.
+> No ad banners in your folders. Legitimate sync notices are hidden too, but OneDrive keeps working.
+
+< El menú Inicio reserva espacio para apps recomendadas de la Store y avisos de tu cuenta Microsoft. Son dos permisos separados, y se apagan ambos.
+> The Start menu reserves space for recommended Store apps and notices about your Microsoft account. They're two separate permissions, and both are turned off.
+
+< Inicio muestra solo tus archivos y apps recientes.
+> Start shows only your recent files and apps.
+
+< Windows puede entregar a los sitios la lista de idiomas que tienes instalados. Sirve para mostrarte la página en tu idioma, pero sumado a otros datos ayuda a reconocer tu PC entre miles.
+> Windows can give websites the list of languages you have installed. It's meant to show you pages in your language, but combined with other details it helps pick out your PC among thousands.
+
+< Casi nada: tu navegador maneja su propia lista de idiomas.
+> Hardly anything: your browser keeps its own language list.
+
+< Para ahorrar ancho de banda, Windows puede descargar actualizaciones desde otros PC y también repartir las que ya tienes. Según tu versión, eso ocurre solo dentro de tu red o también con equipos de internet. El modo 0 significa descargar solo desde los servidores de Microsoft, sin compartir.
+> To save bandwidth, Windows can download updates from other PCs and also hand out the ones you already have. Depending on your version, that happens only within your network or also with computers on the internet. Mode 0 means downloading only from Microsoft's servers, without sharing.
+
+< Tu conexión no se usa para subir actualizaciones. Si tienes varios PC en casa, cada uno descarga lo suyo.
+> Your connection isn't used to upload updates. If you have several PCs at home, each one downloads its own.
+
+< Asistencia remota deja que otra persona vea y controle tu PC si la invitas. Al ponerlo en 0, Windows rechaza esas invitaciones.
+> Remote Assistance lets another person see and control your PC if you invite them. At 0, Windows rejects those invitations.
+
+< Nada, salvo que la uses. AnyDesk, Parsec y Escritorio remoto son otra cosa y siguen igual.
+> Nothing, unless you use it. AnyDesk, Parsec and Remote Desktop are something else and stay the same.
+
+< Word, Excel y las demás apps de Office leen esta directiva antes de enviar datos de uso. Hay tres niveles: 1 envía lo requerido, 2 agrega lo opcional y 3 no envía ninguno de los dos.
+> Word, Excel and the other Office apps read this policy before sending usage data. There are three levels: 1 sends what's required, 2 adds the optional data and 3 sends neither.
+
+< Nada en el uso diario. Office aún se conecta para validar tu licencia y usar OneDrive.
+> Nothing in daily use. Office still connects to validate your license and use OneDrive.
+
+< Edge revisa una carpeta de directivas al abrirse, la misma que usan las empresas. Cada valor apaga una función: compras, puntos, recomendaciones y diagnóstico. Además se apagan dos que lo mantienen vivo cuando está cerrado: el arranque anticipado y las tareas de fondo.
+> Edge checks a policy folder when it opens, the same one companies use. Each value turns off a feature: shopping, points, recommendations and diagnostics. Two more are turned off that keep it alive while closed: early startup and background tasks.
+
+< Edge más limpio y sin procesos cuando no lo usas, lo que ayuda con poca RAM. Tardará un poco más en abrir la primera vez y dirá que está administrado por una organización. Esa organización eres tú.
+> A cleaner Edge with no processes while you're not using it, which helps when RAM is short. It will take a little longer to open the first time and will say it's managed by an organization. That organization is you.
+
+< El Bloc de notas consulta esta directiva al abrirse. Si está en 1, no carga sus funciones de IA.
+> Notepad checks this policy when it opens. If it's at 1, it doesn't load its AI features.
+
+< Desaparece el botón de Copilot del Bloc de notas.
+> The Copilot button disappears from Notepad.
+
+< Desaparecen esos botones de Paint. Dibujar, recortar y editar sigue igual.
+> Those buttons disappear from Paint. Drawing, cropping and editing stay the same.
+
+< Cuando un programa se cae, Windows arma un informe con lo que estaba haciendo y lo envía a Microsoft para buscar una solución. En 1, ese informe no se envía.
+> When a program crashes, Windows builds a report of what it was doing and sends it to Microsoft to look for a solution. At 1, that report isn't sent.
+
+< Después de una falla el programa se cierra más rápido. A cambio, si algo falla seguido tendrás menos pistas.
+> After a crash the program closes faster. In exchange, if something keeps failing you'll have fewer clues.
+
+< Cada permiso (cámara, micrófono, ubicación) se guarda como "Allow" o "Deny". Este es el permiso general de ubicación para todo el equipo: en "Deny", ninguna app recibe tu posición por Windows.
+> Each permission (camera, microphone, location) is stored as "Allow" or "Deny". This is the general location permission for the whole PC: at "Deny", no app gets your position through Windows.
+
+< Mapas y clima te pedirán escribir la ciudad. No podrás encontrar el equipo si se pierde.
+> Maps and weather apps will ask you to type your city. You won't be able to find the device if it's lost.
+
+< El Explorador lleva la cuenta de cada programa que abres para ordenar tus "más usadas". En 0, deja de contar.
+> Explorer keeps count of every program you open to sort your "most used". At 0, it stops counting.
+
+< Inicio deja de sugerir tus apps frecuentes y Win+R no recuerda lo que escribiste.
+> Start stops suggesting your frequent apps, and Win+R doesn't remember what you typed.
+
+< Cuando Windows detecta un juego en pantalla, le da prioridad en el procesador y evita que Windows Update instale drivers o pida reiniciar en ese momento.
+> When Windows detects a game on screen, it gives it priority on the processor and prevents Windows Update from installing drivers or asking for a restart at that moment.
+
+< Lo más probable es que ya lo tuvieras activo, porque viene encendido. Ayuda a tener menos tirones si hay cosas corriendo de fondo; no sube los FPS por sí solo.
+> You most likely had it on already, because it comes turned on. It helps reduce stutter when things are running in the background; it doesn't raise FPS by itself.
+
+< Al entrar a tu sesión, Windows no abre tus programas de inicio de inmediato: espera un tiempo fijo y además que el equipo esté desocupado, para que el escritorio responda primero. Son dos valores, uno para cada espera, y en 0 se las salta.
+> When you sign in, Windows doesn't open your startup programs right away: it waits a fixed time and also for the PC to be idle, so the desktop responds first. There are two values, one for each wait, and at 0 it skips them.
+
+< Tus programas de inicio aparecen antes. El precio es que todo abre a la vez: con poca RAM o disco mecánico, los primeros segundos pueden sentirse más pesados. Microsoft no documenta estos valores, así que una actualización podría dejarlos sin efecto.
+> Your startup programs appear sooner. The price is that everything opens at once: with little RAM or a hard disk drive, the first seconds may feel heavier. Microsoft doesn't document these values, so an update could make them stop working.
+
+< Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
+> When you hover over an option with an arrow (like "New" on the desktop), Windows doesn't open the submenu right away: it waits in case you were just passing by. That wait is a number stored in milliseconds, 400 by default, almost half a second. Nítido changes it to 100. The PC doesn't work faster; it simply stops waiting.
+
+< Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
+> Classic submenus come up faster. The new Windows 11 menus and modern apps have their own timings and don't change. It isn't set to 0 because submenus would open by accident.
+
+< Xbox Game Bar puede grabar todo el tiempo los últimos segundos de tu partida, por si quieres guardarlos. Eso exige codificar video sin parar. Los dos valores apagan esa captura.
+> Xbox Game Bar can constantly record the last few seconds of your game in case you want to save them. That means encoding video nonstop. The two values turn off that capture.
+
+< Algo menos de carga en juegos, sobre todo en equipos modestos. Si no tenías la grabación de fondo activa, no notarás diferencia.
+> A little less load in games, mostly on modest PCs. If you didn't have background recording on, you won't notice a difference.
+
+< Las apps de la Store pueden seguir despiertas aunque las cierres, para actualizarse y avisarte. Este interruptor general les quita ese permiso a todas juntas.
+> Store apps can stay awake even after you close them, to update and notify you. This general switch takes that permission away from all of them at once.
+
+< Se libera algo de RAM y batería. Pueden dejar de llegar avisos de apps de la Store cerradas. No afecta a programas normales como Chrome o Steam.
+> Frees some RAM and battery. Notifications from closed Store apps may stop arriving. It doesn't affect regular programs like Chrome or Steam.
+
+< El efecto de vidrio de la barra y los menús obliga a la gráfica a desenfocar lo que hay detrás cada vez que algo se mueve. En 0, Windows pinta un color sólido.
+> The glass effect on the taskbar and menus makes the graphics card blur what's behind every time something moves. At 0, Windows paints a solid color.
+
+< En una gráfica integrada puede sentirse más fluido. Con una dedicada es solo cuestión de gusto.
+> On integrated graphics it can feel smoother. With a dedicated card it's just a matter of taste.
+
+< Al minimizar o abrir una ventana, Windows dibuja una transición de un par de décimas de segundo. Estos valores le dicen que muestre directamente el resultado final.
+> When you minimize or open a window, Windows draws a transition lasting a couple of tenths of a second. These values tell it to show the end result directly.
+
+< Todo se siente más seco e inmediato. No libera recursos importantes: ahorra la espera de ver la animación.
+> Everything feels crisper and more immediate. It doesn't free significant resources: it saves you the wait of watching the animation.
+
+< Normalmente el procesador ordena la fila de trabajos que hará la gráfica. Con esto, la gráfica administra su propia fila con un componente dedicado. El valor 2 es encendido y 1 apagado.
+> Normally the processor organizes the queue of work the graphics card will do. With this, the card manages its own queue with a dedicated component. 2 is on and 1 is off.
+
+< Suele dar una diferencia mínima en FPS. Se usa sobre todo porque la generación de cuadros de NVIDIA lo exige. Si notas parpadeos o tirones, apágalo.
+> It usually makes a minimal difference in FPS. It's mostly used because NVIDIA frame generation requires it. If you notice flickering or stutter, turn it off.
+
+< Windows mueve el puntero más lejos si mueves el mouse rápido, aunque recorras la misma distancia en la mesa. Los dos umbrales y la velocidad controlan ese efecto; en 0 queda siempre proporcional. Es lo mismo que desmarcar "Mejorar la precisión del puntero".
+> Windows moves the pointer farther if you move the mouse quickly, even over the same distance on the desk. The two thresholds and the speed control that effect; at 0 it's always proportional. It's the same as unchecking "Enhance pointer precision".
+
+< Los primeros días se siente raro y quizás tengas que ajustar la velocidad. Después la mano aprende distancias fijas. Muchos juegos ya ignoran la aceleración.
+> It feels odd for the first few days, and you may have to adjust the speed. After that, your hand learns fixed distances. Many games already ignore acceleration.
+
+< Con Inicio rápido, apagar el PC no lo apaga del todo: guarda en disco el corazón de Windows y sus drivers, y al encender lo recupera. Por eso un error de driver puede sobrevivir al apagado. En 0, cada encendido empieza desde cero.
+> With Fast Startup, shutting down doesn't fully turn off the PC: it saves the core of Windows and its drivers to disk, and brings them back at startup. That's why a driver error can survive a shutdown. At 0, every startup begins from scratch.
+
+< Encender tarda unos segundos más (poco en SSD). A cambio, apagar arregla lo mismo que reiniciar.
+> Starting up takes a few more seconds (not many on an SSD). In exchange, shutting down fixes the same things as restarting.
+
+< MapsBroker es un servicio que mantiene al día los mapas descargados para verlos sin internet. De fábrica se inicia solo; en manual (3), Windows lo abre únicamente si una app lo pide.
+> MapsBroker is a service that keeps downloaded maps up to date so you can see them offline. By default it starts by itself; on manual (3), Windows only opens it if an app asks for it.
+
+< Un servicio menos en segundo plano. Google Maps y otros mapas en el navegador no lo usan.
+> One service fewer in the background. Google Maps and other maps in the browser don't use it.
+
+< Windows mete sus servicios dentro de procesos llamados svchost. Si el PC tiene más de unos 3,5 GB de RAM, le da un proceso propio a casi cada servicio, para que una falla no arrastre a los demás. Este número es ese límite: al subirlo por encima de tu RAM, Windows vuelve a agruparlos.
+> Windows puts its services inside processes called svchost. If the PC has more than about 3.5 GB of RAM, it gives almost every service its own process, so that one failure doesn't drag down the others. This number is that limit: raised above your RAM, Windows groups them again.
+
+< El Administrador de tareas muestra muchas líneas menos y se recupera algo de RAM. A cambio, si un servicio falla puede arrastrar a los de su grupo, y es más difícil saber cuál consume. Tener menos procesos no hace más rápido al PC por sí solo.
+> Task Manager shows far fewer lines and you get some RAM back. In exchange, if a service fails it can drag down the ones in its group, and it's harder to tell which one is using resources. Having fewer processes doesn't make the PC faster by itself.
+
+< Spooler es el servicio que recibe lo que mandas a imprimir y lo pone en fila. En 4, Windows no lo inicia.
+> Spooler is the service that receives what you print and puts it in a queue. At 4, Windows doesn't start it.
+
+< Un proceso menos y una puerta menos: este servicio ha tenido fallas de seguridad graves. No podrás imprimir, ni en papel ni en PDF, hasta encenderlo de nuevo.
+> One process fewer and one door fewer: this service has had serious security flaws. You won't be able to print, on paper or to PDF, until you turn it back on.
+
+< Hibernar guarda toda la memoria en el archivo hiberfil.sys, que ocupa espacio en C: aunque no lo uses. El comando de Windows "powercfg /hibernate off" apaga la función y borra ese archivo.
+> Hibernating saves all of memory to the file hiberfil.sys, which takes up space on C: even if you don't use it. The Windows command "powercfg /hibernate off" turns the feature off and deletes that file.
+
+< Recuperas varios GB, según cuánta RAM tengas. Desaparecen la opción Hibernar y el Inicio rápido.
+> You recover several GB, depending on how much RAM you have. The Hibernate option and Fast Startup disappear.
+
+< Windows Search lee tus archivos poco a poco y arma un índice, como el de un libro, para encontrar cosas al instante. Al desactivar el servicio, ese índice no se actualiza más.
+> Windows Search reads your files little by little and builds an index, like the one in a book, to find things instantly. With the service disabled, that index is no longer updated.
+
+< Alivia un disco mecánico, pero buscar archivos o correos pasa de segundos a minutos. Con SSD no te conviene.
+> Relieves a hard disk drive, but searching for files or emails goes from seconds to minutes. With an SSD it isn't worth it.
+
+< El Explorador esconde el final del nombre de los archivos conocidos. Un virus puede llamarse "factura.pdf.exe" y tú verías "factura.pdf". En 0, muestra el nombre completo.
+> Explorer hides the end of the name of known file types. A virus can be called "invoice.pdf.exe" and you'd see "invoice.pdf". At 0, it shows the full name.
+
+< Verás .docx, .pdf o .exe siempre. Al renombrar, cuida no borrar esa parte.
+> You'll always see .docx, .pdf or .exe. When renaming, be careful not to delete that part.
+
+< Es un número que dice qué abrir con Win+E: 1 es "Este equipo", con tus discos, y 2 es la página de inicio con archivos recientes.
+> It's a number that says what to open with Win+E: 1 is "This PC", with your drives, and 2 is the home page with recent files.
+
+< Llegas directo a tus discos y carpetas.
+> You go straight to your drives and folders.
+
+< Windows ya trae esta opción, pero escondida entre las de programadores. El valor la hace visible en el menú de clic derecho de la barra.
+> Windows already has this option, but hidden among the developer ones. The value makes it visible in the taskbar right-click menu.
+
+< Cuando algo se pega: clic derecho en su ícono, "Finalizar tarea". Cierra a la fuerza, así que pierdes lo no guardado.
+> When something freezes: right-click its icon, "End task". It closes by force, so you lose anything unsaved.
+
+< Es una directiva que desactiva el panel de Widgets completo. No solo esconde el botón: Windows deja de cargar los procesos que traen noticias y clima.
+> It's a policy that turns off the whole Widgets panel. It doesn't just hide the button: Windows stops loading the processes that bring news and weather.
+
+< Se va el clima de la barra y se libera algo de RAM.
+> The weather leaves the taskbar and some RAM is freed.
+
+< Es una directiva que apaga el panel de noticias de Windows 10. Al no estar permitido, la barra no lo carga.
+> It's a policy that turns off the Windows 10 news panel. Since it isn't allowed, the taskbar doesn't load it.
+
+< Las opciones de Teclas especiales se guardan sumadas en un solo número. De fábrica es 510, y dentro de esa suma un 4 significa "activar con Shift cinco veces". 506 es lo mismo sin ese 4.
+> The Sticky Keys options are stored added together in a single number. The default is 510, and within that sum a 4 means "turn on by pressing Shift five times". 506 is the same without that 4.
+
+< Puedes presionar Shift muchas veces sin que aparezca el cuadro. Si necesitas la función, sigue en Configuración > Accesibilidad.
+> You can press Shift as many times as you like without the box appearing. If you need the feature, it's still in Settings > Accessibility.
+
+< Hay dos valores: uno para las apps y otro para la barra, Inicio y menús. En 0 significan "no uses el tema claro". Es exactamente lo mismo que elegir Oscuro en Configuración.
+> There are two values: one for apps and one for the taskbar, Start and menus. At 0 they mean "don't use the light theme". It's exactly the same as choosing Dark in Settings.
+
+< Se ve al momento. Los programas antiguos siguen claros porque no consultan este valor.
+> It shows right away. Old programs stay light because they don't check this value.
+
+< El menú nuevo de Windows 11 es una pieza con un código propio, el que ves en la ruta. Al registrar ese mismo código vacío en tu usuario, Windows intenta cargar el menú nuevo, no encuentra nada y muestra el clásico, que nunca se fue.
+> The new Windows 11 menu is a component with its own code, the one you see in the path. When that same code is registered empty for your user, Windows tries to load the new menu, finds nothing and shows the classic one, which never left.
+
+< El clic derecho trae todo de una vez, igual que en Windows 10. Es un truco no oficial: una actualización podría dejarlo sin efecto, pero no rompe nada.
+> Right-click brings everything at once, as in Windows 10. It's an unofficial trick: an update could make it stop working, but it doesn't break anything.
+
+< Un número indica la alineación de la barra: 0 es izquierda y 1 es centro. Es la misma opción que está en Configuración.
+> A number sets the taskbar alignment: 0 is left and 1 is center. It's the same option you'll find in Settings.
+
+< Los íconos se mueven al momento.
+> The icons move right away.
+
+< Un número dice cómo mostrar la búsqueda: 0 oculta, 1 solo ícono y 2 cuadro completo. Se esconde el botón, no la función.
+> A number says how to show search: 0 hidden, 1 icon only and 2 full box. It hides the button, not the feature.
+
+< Más espacio en la barra. Presiona Windows y escribe para buscar.
+> More room on the taskbar. Press Windows and type to search.
+
+< El valor en 0 le dice a la barra que no dibuje ese botón. La función sigue cargada.
+> The value at 0 tells the taskbar not to draw that button. The feature is still loaded.
+
+< Un ícono menos en la barra.
+> One icon fewer on the taskbar.
+
+< La barra actualiza el reloj una vez por minuto. Con este valor en 1, lo redibuja cada segundo.
+> The taskbar updates the clock once a minute. With this value at 1, it redraws it every second.
+
+< Ves los segundos. En laptop gasta un poco más, porque el procesador despierta más seguido.
+> You see the seconds. On a laptop it uses a little more power, because the processor wakes up more often.
+
+< Algunos archivos llevan una marca que dice "no me muestres". El valor 1 le pide al Explorador ignorarla y 2 respetarla.
+> Some files carry a mark that says "don't show me". Value 1 asks Explorer to ignore it and 2 to respect it.
+
+< Aparecen carpetas semitransparentes como AppData. Si no sabes qué es una, no la borres.
+> Semi-transparent folders like AppData appear. If you don't know what one is, don't delete it.
+
+< Windows 11 separó más las filas para usarlas con el dedo. En 1, usa el espaciado de antes.
+> Windows 11 spaced rows further apart for touch use. At 1, it uses the earlier spacing.
+
+< Caben más archivos en pantalla.
+> More files fit on screen.
+
+< Inicio y Galería no son carpetas reales, sino accesos con un código propio anclados al panel izquierdo. El valor en 0 los desancla para tu usuario.
+> Home and Gallery aren't real folders but shortcuts with their own code pinned to the left panel. The value at 0 unpins them for your user.
+
+< Panel izquierdo más corto. Tus fotos siguen en Imágenes.
+> A shorter left panel. Your photos are still in Pictures.
+
+< Inicio tiene tres distribuciones: 0 normal, 1 con más anclados y 2 con más recomendaciones.
+> Start has three layouts: 0 default, 1 with more pins and 2 with more recommendations.
+
+< Una fila más para tus apps. En las versiones más nuevas, con el Inicio rediseñado, puede no cambiar nada.
+> One more row for your apps. On the newest versions, with the redesigned Start, it may not change anything.
+
+< Cuando una app avisa que empezó una llamada, Windows baja lo demás un 80 % para que escuches la voz. Son cuatro opciones numeradas, y 3 significa "no hacer nada".
+> When an app announces that a call has started, Windows lowers everything else by 80% so you can hear the voice. There are four numbered options, and 3 means "do nothing".
+
+< El volumen del juego o la música no cambia al entrar a una llamada. Si te cuesta escuchar a los demás, apágalo.
+> The volume of your game or music doesn't change when you join a call. If you find it hard to hear the others, turn it off.
+
+< Son dos valores: uno que Windows trae de fábrica y otro con tu elección en Configuración. En 1, no reproduce el sonido de bienvenida.
+> There are two values: one that Windows ships with and another with your choice in Settings. At 1, it doesn't play the welcome sound.
+
+< Silencio al encender. No cambia ningún otro sonido.
+> Silence at startup. No other sound changes.
+
+< Cuando pones una foto JPG de fondo, Windows guarda una copia comprimida al 85 % de calidad y muestra esa. Con 100, la copia casi no pierde detalle.
+> When you set a JPG photo as wallpaper, Windows saves a copy compressed to 85% quality and shows that one. At 100, the copy loses almost no detail.
+
+< Solo se nota en fotos con degradados suaves o mucho detalle. Vuelve a poner el fondo para que se rehaga la copia.
+> You'll only notice on photos with smooth gradients or a lot of detail. Set the wallpaper again so the copy is remade.
+
+< Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
+> Windows remembers the Num Lock state in two places: your user and the profile used by the password screen. Value 2 means on, and it's written to both.
+
+< Puedes escribir un PIN con el teclado numérico en cuanto enciendes. Con Inicio rápido activo a veces no se respeta.
+> You can type a PIN on the numeric keypad as soon as you start up. With Fast Startup on, it's sometimes ignored.
+
+< Windows Update tiene varios modos. El 3 significa "descarga, avisa y espera": no instala hasta que tú lo digas, y como no instala solo, tampoco llega al punto de reiniciar por su cuenta.
+> Windows Update has several modes. 3 means "download, notify and wait": it doesn't install until you say so, and since it doesn't install by itself, it never gets to restarting on its own either.
+
+< Verás el aviso de que hay actualizaciones listas. Si eliges instalarlas, ahí sí puede pedirte reiniciar. Hazlo al menos una vez al mes: traen parches de seguridad.
+> You'll see a notice that updates are ready. If you choose to install them, then it may ask you to restart. Do it at least once a month: they bring security patches.
+
+< Son directivas de empresa. Le dicen a Windows Update que ignore un parche de seguridad hasta que cumpla 4 días publicado y una versión nueva hasta que cumpla 365. Si un parche sale malo, Microsoft suele retirarlo en esos días.
+> These are business policies. They tell Windows Update to ignore a security patch until it has been out for 4 days and a new version until 365. If a patch turns out bad, Microsoft usually pulls it within those days.
+
+< Menos probabilidad de recibir una actualización fallida. Requiere Pro o superior; en Home el valor queda escrito, pero Windows no lo mira.
+> Less chance of getting a faulty update. Requires Pro or higher; on Home the value is written, but Windows doesn't look at it.
+
+< Junto con sus parches, Windows Update ofrece drivers. Esta directiva lo hace saltárselos y dejar los que tú instalaste.
+> Along with its patches, Windows Update offers drivers. This policy makes it skip them and leave the ones you installed.
+
+< Tu driver de video no cambia solo. Si conectas un dispositivo raro, quizás tengas que buscar su driver a mano.
+> Your graphics driver doesn't change by itself. If you connect an unusual device, you may have to find its driver manually.
+
+< Al conectar un dispositivo, Windows consulta a Microsoft por su foto, su información y a veces la app del fabricante. La directiva corta esa consulta.
+> When you connect a device, Windows asks Microsoft for its picture, its information and sometimes the manufacturer's app. The policy cuts that request.
+
+< Conectar un mouse ya no te instala su programa. El dispositivo funciona igual con el driver básico.
+> Plugging in a mouse no longer installs its program. The device still works with the basic driver.
+
+< Algunos fabricantes graban un pequeño programa en la BIOS y Windows lo ejecuta en cada arranque, incluso después de formatear. Por ahí se reinstalan solos los asistentes de la marca. Con 1, Windows no lo ejecuta.
+> Some manufacturers store a small program in the BIOS, and Windows runs it at every startup, even after a clean install. That's how brand assistants reinstall themselves. At 1, Windows doesn't run it.
+
+< Los programas del fabricante no vuelven a aparecer. En un PC armado normalmente no hay diferencia. En algunas laptops, el rastreo antirrobo depende de esto.
+> The manufacturer's programs don't come back. On a custom-built PC there's normally no difference. On some laptops, anti-theft tracking depends on this.
+
+< Por herencia de los años 90, una ruta completa no podía pasar de 260 caracteres. Windows ya sabe manejar más, pero viene con el permiso apagado. En 1, se activa.
+> As a legacy of the 90s, a full path couldn't exceed 260 characters. Windows can handle more now, but the permission comes turned off. At 1, it's turned on.
+
+< Evita errores de "ruta demasiado larga" en Python, Git o Node. Solo sirve en programas preparados para eso; Revit, AutoCAD y el propio Explorador pueden seguir con el límite.
+> Avoids "path too long" errors in Python, Git or Node. Only works in programs prepared for it; Revit, AutoCAD and Explorer itself may still have the limit.
+
+< En una pantalla azul, Windows conoce el código del error y cuatro datos técnicos más, pero solo muestra el resumen. En 1, los escribe en pantalla.
+> On a blue screen, Windows knows the error code and four more technical values, but only shows the summary. At 1, it writes them on screen.
+
+< Nada hasta que tengas una pantalla azul. Ahí una foto sirve mucho más para encontrar la causa.
+> Nothing until you get a blue screen. Then a photo is much more useful for finding the cause.
+
+< Al encender y apagar, Windows hace varios pasos y los resume en "Espere…". En 1, muestra cada paso por su nombre.
+> At startup and shutdown, Windows goes through several steps and sums them up as "Please wait…". At 1, it shows each step by name.
+
+< Si el PC demora en apagarse, verás en qué paso está detenido. No lo hace más rápido.
+> If the PC is slow to shut down, you'll see which step it's stuck on. It doesn't make it faster.
+
+< Hay dos sistemas de direcciones en internet, y Windows prueba primero el nuevo (IPv6). Si tu compañía lo tiene mal configurado, espera a que falle antes de usar el antiguo. El valor 32 invierte ese orden.
+> There are two address systems on the internet, and Windows tries the new one (IPv6) first. If your provider has it badly configured, it waits for it to fail before using the old one. Value 32 reverses that order.
+
+< Si las páginas tardaban en cargar por esta causa, mejora bastante. Si tu IPv6 funciona bien, no ganas nada.
+> If pages were slow to load for this reason, it improves a lot. If your IPv6 works well, you gain nothing.
+
+< Los programas dejan archivos de trabajo en una carpeta temporal y muchas veces olvidan borrarlos. Nítido elimina los que nadie ha tocado en más de un día. Los que están en uso, Windows no deja borrarlos y se saltan.
+> Programs leave working files in a temporary folder and often forget to delete them. Nítido removes the ones nobody has touched in more than a day. Windows doesn't allow deleting files in use, so those are skipped.
+
+< Espacio libre. No acelera el PC, salvo que el disco estuviera casi lleno.
+> Free space. It doesn't speed up the PC, unless the disk was almost full.
+
+< Es lo mismo, pero en la carpeta temporal del sistema, donde escriben los instaladores y Windows Update.
+> It's the same, but in the system's temporary folder, where installers and Windows Update write.
+
+< Espacio libre.
+> Free space.
+
+< Cuando un programa falla, Windows guarda una foto de la memoria de ese programa para analizarla. Pueden pesar cientos de MB cada una. Se borran las de más de una semana.
+> When a program crashes, Windows saves a snapshot of its memory for analysis. They can be hundreds of MB each. The ones older than a week are deleted.
+
+< Espacio libre. Si estás investigando una falla, espera antes de limpiar.
+> Free space. If you're investigating a crash, wait before cleaning.
+
+< Son diarios de texto que Windows escribe al instalar y reparar. Se borran los de más de 30 días.
+> They're text logs Windows writes when installing and repairing. The ones older than 30 days are deleted.
+
+< Espacio libre, normalmente poco.
+> Free space, usually not much.
+
+< Para no abrir cada foto cuando entras a una carpeta, Windows guarda copias en miniatura. Si se dañan, ves miniaturas en blanco o equivocadas; al borrarlas, las rehace.
+> To avoid opening every photo when you enter a folder, Windows saves thumbnail copies. If they get damaged, you see blank or wrong thumbnails; when deleted, it makes them again.
+
+< Las carpetas con fotos cargarán más lento la primera vez.
+> Folders with photos will load more slowly the first time.
+
+< El navegador guarda copias de imágenes y código de los sitios para no descargarlos otra vez. Solo se borran esas copias. Contraseñas, historial y sesiones están en otros archivos que no se tocan.
+> The browser saves copies of images and code from sites so it doesn't download them again. Only those copies are deleted. Passwords, history and sign-ins are in other files that aren't touched.
+
+< Libera espacio, pero los sitios cargan más lento la primera vez. Hazlo solo si necesitas espacio o una página se ve rota.
+> Frees space, but sites load more slowly the first time. Do it only if you need space or a page looks broken.
+
+< Cada juego traduce sus efectos visuales al idioma de tu gráfica y guarda el resultado. Si el driver cambia, esas traducciones pueden quedar dañadas; al borrarlas, el juego las hace de nuevo.
+> Each game translates its visual effects into your graphics card's language and saves the result. If the driver changes, those translations can become damaged; when deleted, the game makes them again.
+
+< Tirones en las primeras partidas mientras se rehacen. No lo uses como limpieza de rutina.
+> Stutter in your first games while they're rebuilt. Don't use it as routine cleaning.
+
+< Después de instalar, Windows Update deja los paquetes descargados por un tiempo. Nítido detiene el servicio, borra la carpeta y lo vuelve a encender.
+> After installing, Windows Update keeps the downloaded packages for a while. Nítido stops the service, empties the folder and starts it again.
+
+< Puede liberar varios GB justo después de una actualización grande.
+> Can free several GB right after a big update.
+
+< Al borrar un archivo, solo se mueve a la Papelera y sigue ocupando lo mismo. Vaciarla libera ese espacio de verdad.
+> When you delete a file, it only moves to the Recycle Bin and still takes up the same space. Emptying it really frees that space.
+
+< Espacio libre, pero ya no podrás restaurar esos archivos.
+> Free space, but you won't be able to restore those files.
+
+< Recorre tu carpeta de usuario, mide cada archivo y ordena los más grandes. Por la carpeta y el tipo deduce de qué programa es. No abre ni modifica ninguno.
+> It goes through your user folder, measures each file and sorts the largest. From the folder and type it works out which program it belongs to. It doesn't open or change any of them.
+
+< Suele ser la forma más efectiva de ganar espacio. "Puedes borrarlo" es seguro, "No a mano" significa que hay que desinstalar el programa dueño, y "Tú decides" son archivos tuyos.
+> It's usually the most effective way to gain space. "Safe to delete" is safe, "Not by hand" means you have to uninstall the program that owns it, and "You decide" are your own files.
+
+< Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
+> When Windows updates, it keeps the previous version of each file in case it has to go back. First, Nítido asks DISM, Microsoft's tool, how much those backups take up and shows you. Only if you agree does it delete the ones already replaced.
+
+< Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
+> Usually between nothing and a few GB. When it finishes, it tells you how much you really recovered. Afterwards you won't be able to uninstall some older updates.
+
+< Windows tiene varias listas de programas que abre al iniciar sesión. Apagar uno aquí no borra la línea: pone al lado una marca de "desactivado", la misma que usa el Administrador de tareas. Si lo enciendes, la marca cambia y vuelve a abrirse solo.
+> Windows has several lists of programs it opens at sign-in. Turning one off here doesn't delete the entry: it puts a "disabled" mark next to it, the same one Task Manager uses. If you turn it on, the mark changes and it opens by itself again.
+
+< Menos programas compitiendo al encender y más RAM libre. Es de lo que más se nota en un equipo con 8 GB.
+> Fewer programs competing at startup and more free RAM. It's one of the things you notice most on a PC with 8 GB.
+
+< Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
+> These apps come installed for your user. Nítido asks Windows to uninstall them, just as if you right-clicked > Uninstall on each one.
+
+< winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
+> winget is Microsoft's official command-line installer. It has a public list with each program's download address and the file's fingerprint; if the download doesn't match that fingerprint, it isn't installed. Nítido only tells it which ones you want.
+
+< Instalas varios programas de una vez, sin buscar cada página ni presionar Siguiente.
+> You install several programs at once, without looking for each page or pressing Next.
+
+< Piénsalo como una guía de teléfonos. Tu PC conoce los sitios por su nombre, pero para conectarse necesita su número. Cada vez que entras a un sitio, le pregunta ese número a una guía: el servidor DNS. Hoy usas la de tu compañía de internet; aquí puedes elegir otra. Las que bloquean publicidad o virus simplemente se niegan a dar el número de los sitios malos.\n\n"Medir velocidad" le hace cinco preguntas a cada guía y cronometra cuánto tarda en responder. Menos milisegundos es mejor, pero una diferencia de menos de 10 no se nota.
+> Think of it as a phone book. Your PC knows sites by name, but to connect it needs their number. Each time you visit a site, it asks a phone book for that number: the DNS server. Today you use your internet provider's; here you can choose another. The ones that block ads or viruses simply refuse to give out the number of bad sites.\n\n"Test speed" asks each one five questions and times how long it takes to answer. Fewer milliseconds is better, but you won't notice a difference under 10.
+
+< Las páginas pueden empezar a cargar un poco antes. Tu velocidad de descarga y tu ping en juegos quedan iguales. Quien elijas verá qué sitios consultas, igual que hoy lo ve tu compañía. Si algo falla, vuelve a Automático.
+> Pages may start loading slightly sooner. Your download speed and your ping in games stay the same. Whoever you choose will see which sites you look up, just as your provider does today. If something fails, go back to Automatic.
+
+< Tu PC anota los números que ya preguntó, para no preguntar dos veces. Si un sitio cambió de número, puedes quedarte con el antiguo. Esto borra las anotaciones y obliga a preguntar de nuevo.
+> Your PC writes down the numbers it already asked for, so it doesn't ask twice. If a site changed its number, you may be stuck with the old one. This deletes the notes and forces it to ask again.
+
+< Úsalo cuando una página no te abre en el PC pero sí en el teléfono. Si todo funciona bien, no ganas nada.
+> Use it when a page won't open on your PC but does on your phone. If everything works, you gain nothing.
+
+< Windows guarda en el registro cómo se conectan los programas a la red. VPN, antivirus y malware pueden dejar esa parte dañada. Los comandos netsh la reescriben con los valores de fábrica.
+> Windows stores in the registry how programs connect to the network. VPNs, antivirus programs and malware can leave that part damaged. The netsh commands rewrite it with the default values.
+
+< Solo sirve si la conexión está fallando. Quizás tengas que reinstalar tu VPN.
+> Only useful if the connection is failing. You may have to reinstall your VPN.
+
+< Ejecuta "ipconfig /all", que lista tus adaptadores de red. Solo lee; no cambia nada.
+> Runs "ipconfig /all", which lists your network adapters. It only reads; it changes nothing.
+
+< Útil para saber tu IP o cuando soporte técnico te la pide.
+> Useful for finding your IP or when tech support asks for it.
+
+< Le pide a cada programa que suelte la memoria que no está usando en este instante. Windows la deja en espera, y cuando el programa la necesita, la vuelve a tomar.
+> Asks each program to let go of memory it isn't using at this moment. Windows keeps it on standby, and when the program needs it, it takes it back.
+
+< El número baja y al poco tiempo sube de nuevo. La RAM libre no hace más rápido al PC: Windows la llena a propósito.
+> The number drops and soon climbs again. Free RAM doesn't make the PC faster: Windows fills it on purpose.
+
+< Windows guarda una copia de referencia de sus propios archivos. Primero, DISM compara esa copia con la de Microsoft y descarga lo que esté dañado. Después, SFC revisa cada archivo de Windows contra la referencia y reemplaza los malos. Por eso el orden importa.
+> Windows keeps a reference copy of its own files. First, DISM compares that copy with Microsoft's and downloads anything damaged. Then SFC checks each Windows file against the reference and replaces the bad ones. That's why the order matters.
+
+< Arregla errores extraños, cierres y actualizaciones que fallan. No toca tus archivos ni tus programas.
+> Fixes odd errors, crashes and updates that fail. It doesn't touch your files or programs.
+
+< A veces una descarga queda a medias y Windows Update insiste con el archivo dañado. Se detienen sus servicios, se cambia de nombre su carpeta de trabajo y se vuelven a encender: empieza con una carpeta limpia.
+> Sometimes a download is left half done and Windows Update keeps insisting on the damaged file. Its services are stopped, its working folder is renamed and they're started again: it begins with a clean folder.
+
+< Se vacía el historial visible de actualizaciones, pero siguen instaladas. La próxima búsqueda tarda más.
+> The visible update history is cleared, but the updates are still installed. The next check takes longer.
+
+< winget es parte de una app de la Store. Si su registro en Windows se daña, el comando deja de responder. Esto la registra otra vez, sin descargarla.
+> winget is part of a Store app. If its registration in Windows gets damaged, the command stops responding. This registers it again, without downloading it.
+
+< Solo sirve si la sección Instalar no funciona.
+> Only useful if the Install section doesn't work.
+
+< El Explorador guarda los íconos ya dibujados en unos archivos. Si se dañan, ves íconos blancos o cambiados. Se cierra el Explorador, se borran y se abre de nuevo.
+> Explorer saves already drawn icons in a few files. If they get damaged, you see blank or wrong icons. Explorer is closed, they're deleted and it's opened again.
+
+< La barra desaparece unos segundos y vuelve. No se borra ningún acceso directo.
+> The taskbar disappears for a few seconds and comes back. No shortcuts are deleted.
+
+< Windows anota cada carga y descarga. El informe junta esos datos y compara la capacidad de fábrica con la que tiene hoy la batería.
+> Windows records every charge and discharge. The report gathers that data and compares the factory capacity with what the battery has today.
+
+< Si "Full charge" está bajo la mitad de "Design capacity", conviene cambiarla.
+> If "Full charge" is under half of "Design capacity", it's worth replacing it.
+
+< Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
+> For 60 seconds, Windows watches which programs are working and which ones ask the PC not to sleep. When it's done, Nítido sums it up. The full report is saved as a web page, in your Windows language.
+
+< Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
+> Helps you find what uses the processor without you noticing, or why the PC won't sleep. The "errors" in the report are about power use, not faults.
+
+< Los discos llevan un registro de su propia salud, y Windows lo lee aquí. Luego chkdsk revisa que el índice de archivos de C: no tenga errores, sin reiniciar.
+> Drives keep a record of their own health, and Windows reads it here. Then chkdsk checks that the file index on C: has no errors, without restarting.
+
+< Si no dice "Healthy", respalda tus cosas cuanto antes.
+> If it doesn't say "Healthy", back up your things as soon as possible.
+
+< Windows guarda una copia de sus archivos importantes y del registro completo en un momento dado. Si algo sale mal, "Restaurar sistema" devuelve todo a ese punto.
+> Windows saves a copy of its important files and the whole registry at a given moment. If something goes wrong, "System Restore" brings everything back to that point.
+
+< Es un segundo seguro, aparte del Historial de Nítido. No respalda tus documentos.
+> It's a second safety net, besides Nítido's History. It doesn't back up your documents.
+
+< Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
+> To react to the keyboard, there has to be a program listening. It's the same Nitido.exe running without a window. It checks each key only to see whether it's one you configured; it doesn't save or send what you type. It starts with Windows through a shortcut in your Startup folder.
+
+< Usa algo de RAM mientras está activo. Si lo apagas, se cierra y se borra ese acceso directo.
+> Uses some RAM while it's active. If you turn it off, it closes and that shortcut is deleted.
+
+< Windows abre su menú cuando sueltas la tecla Windows sin haber tocado otra. Nítido se da cuenta antes, abre su inicio y mete en medio una tecla que no existe, así Windows cree que hiciste una combinación y no abre el suyo.
+> Windows opens its menu when you release the Windows key without having touched another one. Nítido notices first, opens its launcher and slips in a key that doesn't exist, so Windows thinks you pressed a combination and doesn't open its own.
+
+< Con una ventana de administrador al frente no funciona: Windows no deja que un programa común vea esas teclas.
+> It doesn't work with an administrator window in front: Windows doesn't let a regular program see those keys.
+
+< Cuando presionas una F configurada, Nítido la detiene antes de que llegue al programa y envía en su lugar la tecla multimedia, por ejemplo Subir volumen. Si tienes Ctrl, Alt o Shift presionados, o el programa está en la lista de excepciones, la deja pasar.
+> When you press a configured F key, Nítido stops it before it reaches the program and sends the media key instead, for example Volume up. If you're holding Ctrl, Alt or Shift, or the program is on the exceptions list, it lets it through.
+
+< En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
+> On laptops, the BIOS usually has its own option for this (on HP, "Action Keys Mode"). If you use it, you don't need this one.
+
+< El navegador de Google. El más compatible, pero consume mucha RAM.
+> Google's browser. The most compatible, but it uses a lot of RAM.
+
+< Navegador independiente, con buena privacidad.
+> Independent browser with good privacy.
+
+< Como Chrome, pero bloquea publicidad y rastreadores sin instalar nada.
+> Like Chrome, but blocks ads and trackers with nothing extra to install.
+
+< Navegador para personalizarlo todo: pestañas, paneles y atajos.
+> A browser where you can customize everything: tabs, panels and shortcuts.
+
+< Basado en Firefox, con pestañas al costado y diseño minimalista.
+> Based on Firefox, with tabs on the side and a minimalist design.
+
+< Firefox sin telemetría y con la privacidad al máximo. Algunos sitios pueden fallar.
+> Firefox without telemetry and with privacy at maximum. Some sites may break.
+
+< Navegación anónima. Es lento; solo para cuando de verdad lo necesitas.
+> Anonymous browsing. It's slow; only for when you really need it.
+
+< Tus chats en el PC, con llamadas y archivos.
+> Your chats on the PC, with calls and files.
+
+< Chat de voz y texto por comunidades. El clásico para jugar.
+> Voice and text chat by community. The classic for gaming.
+
+< Mensajería con archivos grandes y canales.
+> Messaging with large files and channels.
+
+< Videollamadas y clases.
+> Video calls and classes.
+
+< Reuniones y trabajo en grupo con una cuenta de estudios o de trabajo.
+> Meetings and group work with a school or work account.
+
+< Chat de equipos de trabajo, por canales.
+> Team chat for work, organized by channels.
+
+< Mensajería privada: ni ellos pueden leer tus mensajes.
+> Private messaging: not even they can read your messages.
+
+< Correo gratis para juntar varias cuentas. Alternativa a Outlook.
+> Free email for bringing several accounts together. An alternative to Outlook.
+
+< Notas enlazadas entre sí, guardadas en tu PC. Bueno para estudiar.
+> Linked notes stored on your PC. Good for studying.
+
+< Guarda papers y arma las citas y la bibliografía en Word.
+> Stores papers and builds citations and bibliographies in Word.
+
+< Alternativa gratis a Word, Excel y PowerPoint.
+> Free alternative to Word, Excel and PowerPoint.
+
+< Otra alternativa gratis a Office; abre mejor los .docx y .xlsx.
+> Another free alternative to Office; opens .docx and .xlsx better.
+
+< El lector de PDF oficial. Pesado, pero útil para firmar formularios.
+> The official PDF reader. Heavy, but useful for signing forms.
+
+< Lector de PDF mínimo: abre al instante y casi no gasta.
+> Minimal PDF reader: opens instantly and uses almost nothing.
+
+< Une, divide, comprime y convierte PDF sin subirlos a internet.
+> Merges, splits, compresses and converts PDFs without uploading them.
+
+< Edita PDF gratis: texto, firmas y conversiones.
+> Edits PDFs for free: text, signatures and conversions.
+
+< Notas sincronizadas y cifradas. Alternativa a Evernote.
+> Synced, encrypted notes. An alternative to Evernote.
+
+< Escribe a mano y marca PDF con lápiz o tableta.
+> Handwrite and mark up PDFs with a pen or tablet.
+
+< Asistente de IA para escribir, estudiar y programar.
+> AI assistant for writing, studying and programming.
+
+< Editor de código para casi todos los lenguajes.
+> Code editor for almost every language.
+
+< Guarda versiones de tu código. Lo piden muchas otras herramientas.
+> Saves versions of your code. Many other tools require it.
+
+< Git con botones, sin escribir comandos.
+> Git with buttons, no commands to type.
+
+< El lenguaje Python solo. Si ya usas Anaconda, no lo necesitas.
+> The Python language on its own. If you already use Anaconda, you don't need it.
+
+< Instala librerías de Python muy rápido y separa cada proyecto.
+> Installs Python libraries very fast and keeps each project separate.
+
+< Para ejecutar programas hechos en JavaScript.
+> For running programs made in JavaScript.
+
+< Bloc de notas con pestañas y colores. Ideal para archivos de configuración.
+> Notepad with tabs and colors. Ideal for configuration files.
+
+< Corre programas dentro de cajas aisladas. Solo si programas; ocupa bastante.
+> Runs programs inside isolated boxes. Only if you program; takes up a lot of space.
+
+< Versión moderna de la consola de Windows.
+> Modern version of the Windows console.
+
+< Ventana con pestañas para tus consolas. Windows 11 ya la trae.
+> A window with tabs for your consoles. Windows 11 already includes it.
+
+< Claude programando desde la consola.
+> Claude programming from the console.
+
+< Para probar conexiones entre programas (API). Solo si programas.
+> For testing connections between programs (APIs). Only if you program.
+
+< Reproduce cualquier video o audio, sin instalar códecs.
+> Plays any video or audio, with no codecs to install.
+
+< Graba tu pantalla o transmite en vivo. Gratis y sin marca de agua.
+> Records your screen or streams live. Free and without a watermark.
+
+< Graba y edita audio. Sirve para podcasts.
+> Records and edits audio. Good for podcasts.
+
+< Editor de fotos avanzado y gratis. Alternativa a Photoshop.
+> Advanced, free photo editor. An alternative to Photoshop.
+
+< Para dibujar y pintar con tableta.
+> For drawing and painting with a tablet.
+
+< Modelado 3D, animación y renders. Gratis y muy completo.
+> 3D modeling, animation and rendering. Free and very complete.
+
+< Comprime o convierte videos.
+> Compresses or converts videos.
+
+< Capturas y grabación de pantalla con flechas, texto y atajos.
+> Screenshots and screen recording with arrows, text and shortcuts.
+
+< Más que Paint, menos que Photoshop. Para ediciones rápidas.
+> More than Paint, less than Photoshop. For quick edits.
+
+< Visor de fotos ligero, para reemplazar el de Windows.
+> Lightweight photo viewer, to replace the Windows one.
+
+< Controla el volumen de cada programa por separado desde la barra.
+> Controls each program's volume separately from the taskbar.
+
+< La tienda de juegos más grande para PC.
+> The largest PC game store.
+
+< Tienda de Fortnite; regala juegos todas las semanas.
+> Home of Fortnite; gives away games every week.
+
+< Para EA FC, Battlefield, Los Sims y Apex.
+> For EA FC, Battlefield, The Sims and Apex.
+
+< Para Assassin's Creed, Rainbow Six y Far Cry.
+> For Assassin's Creed, Rainbow Six and Far Cry.
+
+< Juegos sin protección anticopia; junta tus bibliotecas.
+> DRM-free games; brings your libraries together.
+
+< Para Overwatch, Diablo, WoW y Call of Duty.
+> For Overwatch, Diablo, WoW and Call of Duty.
+
+< Junta los juegos de todas tus tiendas en una sola pantalla.
+> Brings the games from all your stores onto one screen.
+
+< Abre juegos de Epic, GOG y Amazon con una app más ligera.
+> Opens Epic, GOG and Amazon games with a lighter app.
+
+< Para tener varios Minecraft con mods distintos.
+> For keeping several Minecraft setups with different mods.
+
+< Juega por internet en un PC de NVIDIA. Útil en una laptop sin gráfica; si la tuya es buena, no lo necesitas.
+> Play online on an NVIDIA PC. Useful on a laptop without a dedicated card; if yours is good, you don't need it.
+
+< Abre y crea .zip, .rar y .7z. Imprescindible.
+> Opens and creates .zip, .rar and .7z. Essential.
+
+< 7-Zip adaptado al clic derecho de Windows 11. Elige uno de los dos.
+> 7-Zip adapted to the Windows 11 right-click menu. Pick one of the two.
+
+< Encuentra cualquier archivo por su nombre al instante, en todo el PC.
+> Finds any file by name instantly, across the whole PC.
+
+< Extras oficiales de Microsoft: ordenar ventanas, copiar texto de imágenes, renombrar en grupo.
+> Official Microsoft extras: arrange windows, copy text from images, rename in bulk.
+
+< Muestra en segundos qué carpetas ocupan tu disco.
+> Shows in seconds which folders fill your disk.
+
+< Desinstala varios programas de una vez y borra sus restos.
+> Uninstalls several programs at once and deletes their leftovers.
+
+< Guarda tus contraseñas y las rellena solo, en PC y teléfono.
+> Stores your passwords and fills them in for you, on PC and phone.
+
+< Contraseñas en un archivo tuyo, sin internet. Más seguro, menos cómodo.
+> Passwords in your own file, offline. Safer, less convenient.
+
+< Tus archivos de Drive como si fueran un disco más.
+> Your Drive files as if they were another disk.
+
+< Carpeta sincronizada en la nube.
+> A folder synced to the cloud.
+
+< Pasa archivos entre teléfono y PC por Wi-Fi, como AirDrop.
+> Sends files between phone and PC over Wi-Fi, like AirDrop.
+
+< Descarga torrents, sin publicidad.
+> Downloads torrents, without ads.
+
+< Controla otro PC a distancia. Nunca lo abras si te lo pide alguien por teléfono.
+> Controls another PC remotely. Never open it because someone on the phone asks you to.
+
+< Escritorio remoto de baja demora, bueno para jugar.
+> Low-latency remote desktop, good for gaming.
+
+< Prepara una memoria USB para instalar Windows o Linux.
+> Prepares a USB drive to install Windows or Linux.
+
+< Una memoria USB con varios instaladores: solo copias las imágenes adentro.
+> One USB drive with several installers: just copy the images onto it.
+
+< Ventana para instalar y actualizar programas con winget y otros.
+> A window for installing and updating programs with winget and others.
+
+< Ajusta la gráfica y muestra FPS y temperaturas en el juego.
+> Tunes your graphics card and shows FPS and temperatures in-game.
+
+< Todos los sensores del PC: temperaturas, voltajes y consumo.
+> All the PC's sensors: temperatures, voltages and power use.
+
+< Ficha técnica de tu procesador, placa y RAM.
+> Technical details of your processor, motherboard and RAM.
+
+< Ficha técnica de tu gráfica.
+> Technical details of your graphics card.
+
+< Dice si tu disco está sano o por fallar.
+> Tells you whether your disk is healthy or about to fail.
+
+< Mide la velocidad de tu disco.
+> Measures your disk's speed.
+
+< Borra por completo el driver de video. Úsalo si cambias de marca de gráfica o el driver quedó dañado.
+> Completely removes the graphics driver. Use it if you change card brands or the driver got damaged.
+
+< Muestra absolutamente todo lo que se inicia con Windows. Para expertos.
+> Shows absolutely everything that starts with Windows. For experts.
+
+< Administrador de tareas avanzado, de Microsoft.
+> Advanced task manager, from Microsoft.
+
+< Similar a Process Explorer, con más detalle y gráficos.
+> Similar to Process Explorer, with more detail and graphs.
+
+< Controla las luces de varias marcas desde una sola app.
+> Controls lights from several brands in a single app.
+
+< Piezas que piden muchos juegos y programas. Instálalo si te sale un error de VCRUNTIME.
+> Components many games and programs require. Install it if you get a VCRUNTIME error.
+
+< Lo mismo, para programas de 32 bits. Conviene tener los dos.
+> The same, for 32-bit programs. It's a good idea to have both.
+
+< Pieza que piden algunos programas. Solo si uno te la pide.
+> A component some programs require. Only if one asks you for it.
+
+< Lo mismo, versión 9. Solo si un programa te la pide.
+> The same, version 9. Only if a program asks you for it.
+
+< Lo mismo, versión 10. Solo si un programa te la pide.
+> The same, version 10. Only if a program asks you for it.
+
+< Privacidad
+> Privacy
+
+< Rendimiento
+> Performance
+
+< Interfaz
+> Appearance
+
+< Sistema
+> System
+
+< uv (entornos Python)
+> uv (Python environments)
+
+< " ya está en la lista.
+> " is already on the list.
+
+< 3 (manual)
+> 3 (manual)
+
+< 4 (desactivado)
+> 4 (disabled)
+
+< encendida
+> on
+
+< apagada
+> off
+
+< 1 ajuste
+> 1 tweak
+
+< ". Prueba con otra palabra.
+> ". Try another word.
+
+< \nTemporales de esa carpeta: 
+> \nTemporary files in that folder: 
+
+< Paso 1 de 2: DISM
+> Step 1 of 2: DISM
+
+< " en internet.
+> " on the web.
+
+< "Finalizar tarea" en la barra
+> "End task" on the taskbar
+
+< Pantalla de inicio
+> Launcher
+
+< Servicios
+> Services
+
+< Dispositivos
+> Device Manager
+
+< Reproducir / pausa
+> Play / pause
+
+< Windows: servicios
+> Windows: services
+
+< Windows: audio
+> Windows: audio
+
+< Verde claro
+> Light green
+
+< Verde noche
+> Night green
+
+< Azul claro
+> Light blue
+
+< Azul noche
+> Night blue
+
+< Celeste
+> Sky blue
+
+< Océano
+> Ocean
+
+< Lavanda
+> Lavender
+
+< Morado noche
+> Night purple
+
+< Rosa
+> Pink
+
+< Rosa noche
+> Night pink
+
+< Rojo claro
+> Light red
+
+< Vino
+> Wine
+
+< Arena
+> Sand
+
+< Café
+> Coffee
+
+< Gris claro
+> Light gray
+
+< Grafito
+> Graphite
+
+< Turquesa
+> Turquoise
+
+< Laguna
+> Lagoon
+
+< Índigo
+> Indigo
+
+< Medianoche
+> Midnight
+
+< Mantequilla
+> Butter
+
+< Dorado noche
+> Night gold
+
+< Lima
+> Lime
+
+< Bosque
+> Forest
+
+< Malva
+> Mauve
+
+< Ciruela
+> Plum
+
+< Albaricoque
+> Apricot
+
+< Brasa
+> Ember
+
+< Niebla
+> Mist
+
+< Acero
+> Steel
+
+< Consultar
+> Check
+
+< Reloj
+> Clock
+
+< Apps
+> Apps
+
+< Midiendo: quedan {0} segundos. No abras nada mientras tanto.
+> Measuring: {0} seconds left. Don't open anything meanwhile.
+
+< Sin cambio apreciable
+> No noticeable change
+
+< Memoria en uso
+> Memory in use
+
+< Procesos
+> Processes
+
+< Servicios funcionando
+> Services running
+
+< Programas que abren con Windows
+> Programs that open with Windows
+
+< Arranque hasta quedar en calma
+> Startup until things settle
+
+< Falta reiniciar
+> Restart needed
+
+< Windows no lo registró
+> Windows didn't record it
+
+< Espacio libre
+> Free space
+
+< Una de las mediciones se hizo antes de 5 minutos de encendido, cuando Windows todavía está cargando cosas.
+> One of the measurements was taken within 5 minutes of turning on, when Windows is still loading things.
+
+< Una se hizo recién encendido y la otra después de horas de uso. Para comparar bien, mide las dos unos minutos después de reiniciar.
+> One was taken right after turning on and the other after hours of use. For a fair comparison, take both a few minutes after restarting.
+
+< El procesador estaba trabajando durante la medición. Cierra tus programas y repite.
+> The processor was busy during the measurement. Close your programs and repeat it.
+
+< Windows se actualizó entre las dos mediciones, así que parte del cambio puede venir de ahí.
+> Windows was updated between the two measurements, so part of the change may come from that.
+
+< Medir antes cómo está el PC, para comparar después (30 segundos)
+> Measure the PC first, to compare later (30 seconds)
+
+< Volver a medir el antes (30 segundos); reemplaza tus mediciones guardadas
+> Measure "before" again (30 seconds); replaces your saved measurements
+
+< No marcaste nada, así que no se cambió nada.
+> You didn't check anything, so nothing was changed.
+
+< Medición guardada.
+> Measurement saved.
+
+< Windows no aceptó el cambio, así que quedó como estaba.
+> Windows didn't accept the change, so it was left as it was.
+
+< Se aplicó 1 ajuste.
+> 1 tweak applied.
+
+< Se aplicaron {0} ajustes.
+> {0} tweaks applied.
+
+< Ya estaban activos de antes: {0}.
+> Already on beforehand: {0}.
+
+< No se aplicaron: {0}
+> Not applied: {0}
+
+< Para saber si sirvió: reinicia, espera 5 minutos sin abrir nada, entra a Diagnóstico y mide el después.
+> To see if it helped: restart, wait 5 minutes without opening anything, go to Diagnostics and measure "after".
+
+< Se aplicaron {0} de {1} ajustes
+> {0} of {1} tweaks applied
+
+< Ir a Diagnóstico
+> Go to Diagnostics
+
+< Ver Historial
+> View History
+
+< ¿Quitar 1 app?
+> Remove 1 app?
+
+< ¿Quitar {0} apps?
+> Remove {0} apps?
+
+< Perfil guardado: {0} ajustes y {1} apps.
+> Profile saved: {0} tweaks and {1} apps.
+
+< Pierdes también los clips de Game Bar.
+> You also lose Game Bar clips.
+
+< Un disco avisa que está fallando
+> A disk is warning that it's failing
+
+< Respalda tus archivos hoy, antes de seguir probando cosas. Después, cambia ese disco.
+> Back up your files today, before trying anything else. Then replace that disk.
+
+< Windows está en un disco mecánico
+> Windows is on a hard disk drive
+
+< Suele ser lo que más frena a un PC: todo espera a que el disco gire y busque. Cambiarlo por un SSD se nota mucho más que cualquier ajuste.
+> This is usually what slows a PC down the most: everything waits for the disk to spin and search. Replacing it with an SSD is far more noticeable than any tweak.
+
+< Queda poco espacio: {0} libres
+> Low on space: {0} free
+
+< Windows necesita espacio para trabajar y actualizarse. Con el disco casi lleno, todo se pone lento y las actualizaciones fallan.
+> Windows needs room to work and update. With the disk almost full, everything slows down and updates fail.
+
+< Ir a Limpieza
+> Go to Cleanup
+
+< Todavía alcanza, pero conviene liberar algo antes de la próxima actualización grande.
+> There's still enough, but free some up before the next big update.
+
+< Hay poca memoria: {0} GB
+> Not much memory: {0} GB
+
+< Windows ocupa buena parte solo para funcionar. Ayuda usar el modo PC modesto y pocas pestañas; agregar memoria ayuda más, si tu equipo lo permite.
+> Windows takes up a good part of it just to run. The Modest PC mode and fewer tabs help; adding memory helps more, if your PC allows it.
+
+< Lo que más ocupa ahora: {0}.
+> Using the most right now: {0}.
+
+< Ver qué la usa
+> See what's using it
+
+< La memoria está casi llena: {0} %
+> Memory is almost full: {0}%
+
+< Cuando se acaba, Windows usa el disco en su lugar, que es mucho más lento.
+> When it runs out, Windows uses the disk instead, which is much slower.
+
+< El procesador está ocupado: {0} %
+> The processor is busy: {0}%
+
+< El que más lo usa ahora es {0}.
+> The one using it most right now is {0}.
+
+< Si acabas de encender el PC o se está actualizando, espera unos minutos y revisa de nuevo.
+> If you just turned on the PC or it's updating, wait a few minutes and check again.
+
+< Ver qué lo usa
+> See what's using it
+
+< Tu pantalla está a {0} Hz y puede llegar a {1}
+> Your screen is at {0} Hz and can go up to {1}
+
+< Más Hz son más imágenes por segundo: el mouse, las ventanas y los juegos se ven más fluidos. En una laptop, también gasta más batería.
+> More Hz means more images per second: the mouse, windows and games look smoother. On a laptop, it also uses more battery.
+
+< Cambiarlo
+> Change it
+
+< Falta el driver de la gráfica
+> The graphics driver is missing
+
+< Windows está usando uno básico, sin aceleración. Descarga el correcto desde la página de NVIDIA, AMD, Intel o de la marca de tu equipo.
+> Windows is using a basic one, without acceleration. Download the right one from NVIDIA, AMD, Intel or your PC maker's website.
+
+< Buscar en Windows Update
+> Look in Windows Update
+
+< Hay más de un antivirus instalado
+> More than one antivirus is installed
+
+< Revisan lo mismo dos veces y a veces se estorban. Deja uno solo; el que trae Windows es suficiente para la mayoría.
+> They check the same things twice and sometimes get in each other's way. Keep just one; the one included with Windows is enough for most people.
+
+< Ver programas
+> View programs
+
+< {0} programas se abren junto con Windows
+> {0} programs open along with Windows
+
+< Compiten por el disco y la memoria justo al encender. Apaga los que no necesitas al instante; los podrás abrir igual.
+> They compete for the disk and memory right at startup. Turn off the ones you don't need straight away; you can still open them.
+
+< Ir a Arranque
+> Go to Startup
+
+< Windows espera un reinicio
+> Windows is waiting for a restart
+
+< Hay cambios a medio aplicar. Reinicia antes de sacar conclusiones sobre la velocidad.
+> Some changes are half applied. Restart before drawing conclusions about speed.
+
+< Lleva {0} días sin reiniciar
+> {0} days without restarting
+
+< Apagar no siempre cuenta: con Inicio rápido, Windows guarda su estado. Usa Reiniciar para empezar limpio.
+> Shutting down doesn't always count: with Fast startup, Windows saves its state. Use Restart to start clean.
+
+< Está activo el plan de ahorro de energía
+> The power saver plan is on
+
+< Limita el procesador a propósito. Sirve con batería; enchufado, conviene Equilibrado.
+> It limits the processor on purpose. Useful on battery; when plugged in, Balanced is better.
+
+< Cambiar el plan
+> Change the plan
+
+< disco SSD
+> SSD
+
+< espacio libre
+> free space
+
+< memoria
+> memory
+
+< procesador
+> processor
+
+< pantalla
+> screen
+
+< programas al inicio
+> startup programs
+
+< reinicios
+> restarts
+
+< Windows no devolvió este valor: 
+> Windows didn't restore this value: 
+
+< Windows se actualizó y tus ajustes siguen como los dejaste ({0}).
+> Windows was updated and your tweaks are still as you left them ({0}).
+
+< Volvió 1 app que habías quitado
+> 1 app you had removed is back
+
+< Volvieron {0} apps que habías quitado
+> {0} apps you had removed are back
+
+< 1 ajuste ya no está como lo dejaste
+> 1 tweak is no longer how you left it
+
+< {0} ajustes ya no están como los dejaste
+> {0} tweaks are no longer how you left them
+
+< También volvió 1 app que habías quitado.
+> 1 app you had removed is also back.
+
+< También volvieron {0} apps que habías quitado.
+> {0} apps you had removed are also back.
+
+< En estos días Windows pasó de la versión {0} a la {1}, y pudo ser eso.
+> Windows recently went from version {0} to {1}, which may be why.
+
+< Pudo ser una actualización, otro programa o tú.
+> It could have been an update, another program or you.
+
+< Ver qué cambió
+> See what changed
+
+< no existe
+> not there
+
+< Marca lo que quieras volver a dejar como estaba. Lo que desmarques se queda como está ahora y no te lo vuelvo a avisar.
+> Check what you want to put back. Anything you uncheck stays as it is now, and I won't mention it again.
+
+< {0}: quedó en {1}, ahora {2}
+> {0}: left at {1}, now {2}
+
+< Apps que volvieron
+> Apps that came back
+
+< Márcala para quitarla otra vez, con sus datos locales.
+> Check it to remove it again, along with its local data.
+
+< Qué cambió desde que lo activaste
+> What changed since you turned it on
+
+< Guardar decisión
+> Save choices
+
+< Volver a activar
+> Turn back on
+
+< Revisando tu PC…
+> Checking your PC…
+
+< Revisar de nuevo
+> Check again
+
+< Qué puede estar frenando tu PC, y si los cambios sirvieron de algo.
+> What may be slowing your PC down, and whether the changes did any good.
+
+< Antes y después
+> Before and after
+
+< Seguridad que puede costar rendimiento
+> Security that can cost performance
+
+< No encontré nada que explique lentitud
+> I found nothing that explains slowness
+
+< Si igual lo sientes lento, fíjate cuándo pasa: solo con un programa, solo en internet o cuando se calienta.
+> If it still feels slow, notice when it happens: only with one program, only online, or when it gets hot.
+
+< Revisado y en orden: {0}.
+> Checked and fine: {0}.
+
+< Encendida
+> On
+
+< Apagada
+> Off
+
+< Windows no lo informa
+> Windows doesn't report it
+
+< Integridad de memoria
+> Memory integrity
+
+< Protege el corazón de Windows de drivers maliciosos. Puede restar algunos FPS; en el uso diario casi no se nota.
+> Protects the core of Windows from malicious drivers. It may take away a few FPS; in everyday use you'll hardly notice.
+
+< Esta protección está apagada. Encenderla es más seguro y algunos juegos en línea la exigen; puede restar algunos FPS.
+> This protection is off. Turning it on is safer and some online games require it; it may take away a few FPS.
+
+< Puedes verla en Seguridad de Windows > Seguridad del dispositivo > Aislamiento del núcleo.
+> You can see it in Windows Security > Device security > Core isolation.
+
+< Abrir Seguridad de Windows
+> Open Windows Security
+
+< Medir el equipo
+> Measure the PC
+
+< Mide antes de cambiar nada
+> Measure before changing anything
+
+< Reinicia, espera 5 minutos y mide. Después de aplicar tus cambios, repites lo mismo y Nítido compara.
+> Restart, wait 5 minutes and measure. After applying your changes, do the same again and Nítido compares.
+
+< Medir ahora (30 segundos)
+> Measure now (30 seconds)
+
+< Ya tienes la medición de antes
+> You already have the "before" measurement
+
+< Del {0}: {1} de memoria en uso y {2} procesos.
+> From {0}: {1} of memory in use and {2} processes.
+
+< Aplica tus cambios, reinicia, espera 5 minutos y mide otra vez.
+> Apply your changes, restart, wait 5 minutes and measure again.
+
+< Medir el después
+> Measure "after"
+
+< Empezar de nuevo
+> Start over
+
+< Antes
+> Before
+
+< Después
+> After
+
+< Diferencia
+> Difference
+
+< Menos memoria y menos procesos no significan más FPS. Esto muestra qué cambió en Windows, no en tus juegos.
+> Less memory and fewer processes don't mean more FPS. This shows what changed in Windows, not in your games.
+
+< Copiar resultado
+> Copy result
+
+< Resultado copiado.
+> Result copied.
+
+< Repetir el después
+> Repeat "after"
+
+< ¿Empezar de nuevo?
+> Start over?
+
+< Se borran las dos mediciones y se toma una nueva de antes.
+> Both measurements are deleted and a new "before" is taken.
+
+< Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
+> Every time you turn on a tweak, Nítido writes down the value it left. When it opens, it reads those same values again and compares them. If one is different, it shows you. It can't know who changed it: it could be a Windows update, another program or you in Settings.
+
+< Nada se repone solo. Si vuelves a activar uno, después podrás apagarlo y regresará al valor que tenías antes de usar Nítido.
+> Nothing is put back on its own. If you turn one back on, you can still turn it off later and it returns to the value you had before using Nítido.
+
+< Durante 30 segundos, Nítido lee la memoria y el procesador una vez por segundo y se queda con el valor del medio, para que un salto suelto no engañe. También cuenta procesos, servicios y programas de inicio. El tiempo de arranque lo anota Windows por su cuenta; en algunos equipos no existe.
+> For 30 seconds, Nítido reads memory and processor once per second and keeps the middle value, so a stray spike doesn't mislead. It also counts processes, services and startup programs. Windows records the startup time by itself; on some PCs it doesn't exist.
+
+< Para que la comparación sea justa, reinicia, espera 5 minutos sin abrir nada y recién ahí mide, las dos veces igual. Los cambios pequeños aparecen como "sin cambio apreciable", porque dos mediciones del mismo PC nunca salen idénticas.
+> For a fair comparison, restart, wait 5 minutes without opening anything and only then measure, the same way both times. Small changes show as "no noticeable change", because two measurements of the same PC are never identical.
+
+< Lee datos que Windows ya tiene: tipo y salud del disco, espacio, memoria, programas de inicio, reinicios pendientes, plan de energía, antivirus y pantalla. Los compara con límites simples. No cambia nada ni envía nada.
+> It reads data Windows already has: disk type and health, space, memory, startup programs, pending restarts, power plan, antivirus and screen. It compares them with simple limits. It doesn't change or send anything.
+
+< No puede ver la temperatura, el polvo, una memoria dañada ni un mal cable. Si todo sale bien y el PC sigue lento, revisa eso primero.
+> It can't see temperature, dust, faulty memory or a bad cable. If everything looks fine and the PC is still slow, check that first.
+
+< Windows puede usar la virtualización del procesador para revisar los drivers en un lugar apartado, donde un programa malicioso no llega. Eso es la integridad de memoria. Cada revisión cuesta un poco de tiempo del procesador.
+> Windows can use the processor's virtualization to check drivers in a separate place that malicious programs can't reach. That is memory integrity. Each check costs a little processor time.
+
+< En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
+> In tests published between 2021 and 2023, the cost in games ranged from almost nothing to about 15%, with averages near 5% on a high-end card. Several online games require it for their anti-cheat. Nítido shows you its state but doesn't turn it off: it's real protection, and the decision is yours.
+
+< Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
+> This PC is managed by {0}. Its IT team set these blocks, so Nítido doesn't touch them.
+
+< No encontré bloqueos de otros programas.
+> I found no blocks from other programs.
+
+< Servicio {0}: desactivado
+> Service {0}: disabled
+
+< automático
+> automatic
+
+< se enciende cuando hace falta
+> starts when needed
+
+< Tarea {0}: apagada
+> Task {0}: off
+
+< se borra
+> deleted
+
+< Nítido no puede saber quién los puso: pudo ser otro optimizador, un antivirus o tú. Revisa antes de aplicar. Todo queda en Historial y se puede deshacer.
+> Nítido can't know who set them: it could be another optimizer, an antivirus or you. Review before applying. Everything goes to History and can be undone.
+
+< Conviene quitarlos
+> Better to remove
+
+< Pueden estar así a propósito
+> May be this way on purpose
+
+< Qué va a cambiar
+> What will change
+
+< y {0} más
+> and {0} more
+
+< Este equipo también tiene reglas en el Editor de directivas de grupo. Las que vengan de ahí van a volver: hay que quitarlas en gpedit.msc.
+> This PC also has rules in the Group Policy Editor. Those will come back: they have to be removed in gpedit.msc.
+
+< Encontré 1 bloqueo
+> I found 1 block
+
+< Encontré {0} bloqueos
+> I found {0} blocks
+
+< Quitar los marcados
+> Remove checked
+
+< Quitando bloqueos
+> Removing blocks
+
+< Reparado: 
+> Repaired: 
+
+< Quedó a medias: 
+> Partly done: 
+
+<  bloqueos quitados.
+>  blocks removed.
+
+< Listo. Reinicia el equipo para que Windows lo note.
+> Done. Restart the PC so Windows notices.
+
+< Windows protege algunos de sus servicios incluso del administrador. Reinicia y vuelve a buscar: varios se arreglan solos cuando Windows Update revive.
+> Windows protects some of its services even from the administrator. Restart and search again: several fix themselves once Windows Update is back.
+
+< Se repararon {0} de {1}
+> Repaired {0} of {1}
+
+< Buscando actualizaciones
+> Searching for updates
+
+< Preguntando a Windows Update…
+> Asking Windows Update…
+
+< No hay actualizaciones pendientes.
+> No pending updates.
+
+< Encontradas: {0}
+> Found: {0}
+
+< Windows no tiene nada pendiente ni bloqueado en este momento.
+> Windows has nothing pending or blocked right now.
+
+< Marca las que no quieres que se instalen. Desmárcalas cuando el problema esté resuelto.
+> Check the ones you don't want installed. Uncheck them once the problem is solved.
+
+< Windows no permite bloquear esta
+> Windows doesn't allow blocking this one
+
+< Driver
+> Driver
+
+< Bloqueada
+> Blocked
+
+< Seguridad
+> Security
+
+< Las mensuales traen parches de seguridad: bloquéalas solo mientras Microsoft arregla el error. La del mes siguiente incluye lo mismo y llega como una actualización nueva.
+> Monthly updates carry security patches: block one only while Microsoft fixes the bug. Next month's includes the same content and arrives as a new update.
+
+< ¿No aparece la que buscas? Puede que ya esté descargada o instalada. En ese caso, pausa las actualizaciones unos días desde Configuración.
+> Don't see the one you want? It may already be downloaded or installed. In that case, pause updates for a few days in Settings.
+
+< Bloquear una actualización de Windows
+> Block one Windows update
+
+< Abrir Windows Update
+> Open Windows Update
+
+< No cambiaste nada.
+> You didn't change anything.
+
+< Guardando bloqueos de actualizaciones
+> Saving update blocks
+
+< Desbloqueada: 
+> Unblocked: 
+
+< Bloqueada: 
+> Blocked: 
+
+< {0} dice que lo administra una organización
+> {0} says it's managed by an organization
+
+< Incluye extensiones instaladas a la fuerza, que tú no puedes quitar desde el navegador. Es típico de programas no deseados.
+> It includes extensions installed by force, which you can't remove from the browser. This is typical of unwanted programs.
+
+< Otro programa cambió opciones del navegador con directivas. Suelen ser de privacidad.
+> Another program changed browser options with policies. They're usually for privacy.
+
+< Windows no permitió cambiar: {0}
+> Windows didn't allow changing: {0}
+
+< Windows Update no respondió. 
+> Windows Update didn't respond. 
+
+< Actualización bloqueada: 
+> Update blocked: 
+
+< Actualización desbloqueada: 
+> Update unblocked: 
+
+< Windows ya no ofrece esa actualización.
+> Windows no longer offers that update.
+
+< Quitarlas también de las cuentas nuevas de este PC, para que no vuelvan con una versión nueva de Windows
+> Also remove them from new accounts on this PC, so they don't come back with a new version of Windows
+
+< Las otras cuentas que ya existen no cambian.
+> Other accounts that already exist don't change.
+
+< Destrabar una descarga de Windows Update
+> Unstick a Windows Update download
+
+< Reinicia sus servicios y su carpeta de descargas cuando una actualización se queda a medias.
+> Restarts its services and its download folder when an update gets stuck halfway.
+
+< Destrabar
+> Unstick
+
+< Quitar lo que dejó otro optimizador
+> Remove what another optimizer left behind
+
+< Busca bloqueos que quedaron puestos: Windows Update apagado, opciones en gris, servicios desactivados. Tú eliges cuáles quitar.
+> Looks for blocks still in place: Windows Update turned off, grayed-out options, disabled services. You choose which to remove.
+
+< Solo la que te da problemas; las demás siguen llegando. Buscar puede tardar un par de minutos.
+> Only the one causing trouble; the rest keep arriving. Searching can take a couple of minutes.
+
+< Reparar Windows
+> Repair Windows
+
+< Claro
+> Light
+
+< Oscuro
+> Dark
+
+< Igual que Windows
+> Same as Windows
+
+< Puro
+> Pure
+
+< Modo
+> Mode
+
+< "Igual que Windows" cambia solo entre claro y oscuro.
+> "Same as Windows" switches between light and dark on its own.
+
+< Fondo
+> Background
+
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
+> With color tints the background slightly. Pure uses full white or black.
+
+< Color
+> Color
+
+< Solo apaga la IA: Copilot, Recall, Click to Do, el servicio de IA, y la de Edge, Chrome, el Bloc de notas y Paint.
+> Only turns off AI: Copilot, Recall, Click to Do, the AI service, and the AI in Edge, Chrome, Notepad and Paint.
+
+< Pierdes la barra lateral de Edge. La app Copilot se desinstala aparte: Apps > Quitar apps de Windows.
+> You lose the Edge sidebar. The Copilot app is uninstalled separately: Apps > Remove Windows apps.
+
+< Quedó un bloqueo puesto por otro programa
+> Another program left a block behind
+
+< Quedaron {0} bloqueos puestos por otros programas
+> Other programs left {0} blocks behind
+
+< Afectan a Windows Update, la protección u otras partes importantes de Windows. Puedes ver cuáles son y quitarlos.
+> They affect Windows Update, protection or other important parts of Windows. You can see which ones and remove them.
+
+< Ver cuáles
+> See which ones
+
+< Quita Cocreador, el creador de imágenes, el relleno y borrado generativos y la opción de quitar fondos.
+> Removes Cocreator, the image creator, generative fill and erase, and background removal.
+
+< Que Copilot no vuelva solo
+> Keep Copilot from coming back
+
+< Impide que Windows lo ofrezca, lo fije en la barra o lo instale en cuentas nuevas. También quita "Preguntar a Copilot" del clic derecho.
+> Stops Windows from offering it, pinning it to the taskbar or installing it on new accounts. Also removes "Ask Copilot" from the right-click menu.
+
+< Servicio de IA solo cuando se pida
+> AI service only on demand
+
+< El servicio de IA de Windows deja de encenderse junto con el equipo. Si una app lo necesita, todavía puede llamarlo.
+> The Windows AI service no longer starts with the PC. If an app needs it, it can still call it.
+
+< Edge sin IA
+> Edge without AI
+
+< Quita Copilot, la barra lateral, la redacción con IA y el modelo que Edge descarga a tu disco. Edge mostrará "administrado por tu organización": es normal.
+> Removes Copilot, the sidebar, AI writing and the model Edge downloads to your disk. Edge will say it's "managed by your organization": that's normal.
+
+< Chrome sin IA
+> Chrome without AI
+
+< Quita Gemini, el modo IA de la barra de direcciones, la ayuda para escribir y el modelo que Chrome descarga a tu disco. Chrome mostrará "administrado por tu organización": es normal.
+> Removes Gemini, AI Mode in the address bar, writing help and the model Chrome downloads to your disk. Chrome will say it's "managed by your organization": that's normal.
+
+< Quitar la app la borra de tu usuario, pero Windows puede volver a ofrecerla. Una directiva le prohíbe traer desde internet los íconos y apps que Microsoft elige para Inicio y la barra. Dos marcas le dicen al instalador automático que Copilot ya pasó por aquí. El resto apaga sus avisos y su opción del clic derecho.
+> Removing the app deletes it for your user, but Windows can offer it again. A policy forbids it from fetching the icons and apps Microsoft picks for Start and the taskbar. Two marks tell the automatic installer that Copilot has already been here. The rest turn off its prompts and its right-click option.
+
+< Copilot deja de aparecer por su cuenta. Las cuentas nuevas parten con una barra más vacía. Si lo quieres de vuelta, igual puedes instalarlo desde la Store.
+> Copilot stops showing up on its own. New accounts start with an emptier taskbar. If you want it back, you can still install it from the Store.
+
+< WSAIFabricSvc es el servicio que reparte las funciones de IA de Windows. De fábrica arranca con el equipo. Con el valor 3, queda en espera y solo se enciende si algo lo llama.
+> WSAIFabricSvc is the service that hands out Windows AI features. By default it starts with the PC. With the value 3, it stays on standby and only starts if something calls it.
+
+< Un proceso menos al encender. Solo existe en versiones recientes de Windows 11; si no lo tienes, este ajuste no aparece.
+> One less process at startup. It only exists in recent versions of Windows 11; if you don't have it, this tweak doesn't appear.
+
+< Son directivas de Edge, las mismas que usan las empresas. Cada una apaga una función: el botón de Copilot, que lea la página abierta, la ayuda para escribir, la búsqueda con IA en tu historial y los temas generados. La última impide que descargue su propio modelo de IA.
+> These are Edge policies, the same ones companies use. Each one turns off a feature: the Copilot button, reading the open page, writing help, AI search in your history and generated themes. The last one keeps it from downloading its own AI model.
+
+< Desaparecen el botón de Copilot y toda la barra lateral, también si la usabas para otras apps. Si el modelo ya estaba descargado, Edge lo borra.
+> The Copilot button and the whole sidebar disappear, even if you used it for other apps. If the model was already downloaded, Edge deletes it.
+
+< Son directivas de Chrome, las mismas que usan las empresas. Cada una apaga una función: Gemini, el modo IA, la ayuda para escribir, la búsqueda con IA en tu historial y los temas generados. Otra impide que descargue su propio modelo de IA.
+> These are Chrome policies, the same ones companies use. Each one turns off a feature: Gemini, AI Mode, writing help, AI search in your history and generated themes. Another keeps it from downloading its own AI model.
+
+< Desaparecen esos botones y Chrome deja de descargar un modelo que ocupa unos 4 GB. Si no usas Chrome, no cambia nada.
+> Those buttons disappear and Chrome stops downloading a model that takes about 4 GB. If you don't use Chrome, nothing changes.
+
+< Paint consulta cinco directivas al abrirse, una por cada función de IA. En 1, esa función no se carga.
+> Paint checks five policies when it opens, one for each AI feature. At 1, that feature doesn't load.
+
+< Menos íconos y, en algunas, menos actividad de fondo. Ocupan poco disco. Si marcas la opción de cuentas nuevas, Windows anota que no debe reponerlas al cambiar de versión; aun así Microsoft puede ofrecer alguna otra vez.
+> Fewer icons and, for some, less background activity. They take up little disk space. If you check the new accounts option, Windows notes not to put them back when it moves to a new version; even so, Microsoft may offer one again.
+
+< Muchos optimizadores escriben directivas, que son las reglas que usan las empresas para bloquear opciones. Al desinstalarlos, esas reglas quedan. Nítido compara una lista de reglas, servicios y tareas conocidas con lo que Windows trae de fábrica, y te muestra lo que sobra. Lo que activaste en Nítido no aparece: eso se apaga en su propio interruptor.
+> Many optimizers write policies, which are the rules companies use to lock options. When you uninstall them, those rules stay. Nítido compares a list of known rules, services and tasks with what Windows ships with, and shows you what's extra. What you turned on in Nítido doesn't appear: that is turned off with its own switch.
+
+< Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
+> Grayed-out options come back, "managed by your organization" disappears and Windows Update works again. If you remove privacy rules, Windows goes back to sending what it sends by default. It doesn't recover deleted apps or system files: that's what Repair Windows files is for.
+
+< Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
+> Windows Update keeps a "hidden" mark for each update. Nítido asks it what's pending and sets that mark on the ones you choose, just like Microsoft's official tool for hiding updates.
+
+< Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
+> That update no longer installs on its own and the rest work as usual. When Microsoft publishes another one that replaces it, the new one does arrive.
+
+< Sin color
+> No color
+
+< Azul
+> Blue
+
+< Verde
+> Green
+
+< Rojo
+> Red
+
+< Morado
+> Purple
+
+< Naranja
+> Orange
+
+< Windows Update está bloqueado
+> Windows Update is blocked
+
+< Sin él no llegan los parches de seguridad. Al quitar esto, Windows vuelve a buscar actualizaciones.
+> Without it, security patches don't arrive. Once this is removed, Windows looks for updates again.
+
+< Actualizaciones en pausa por más de 2 meses
+> Updates paused for more than 2 months
+
+< Algún programa puso una fecha muy lejana. Windows solo permite 35 días por vez, y puedes volver a pausar desde Configuración.
+> Some program set a date far in the future. Windows only allows 35 days at a time, and you can pause again from Settings.
+
+< Windows está fijado en una versión
+> Windows is pinned to one version
+
+< Cuando esa versión deje de tener soporte, tu equipo se quedará sin parches.
+> When that version runs out of support, your PC will stop getting patches.
+
+< La protección de Windows está apagada
+> Windows protection is turned off
+
+< Son directivas que apagan Windows Defender o SmartScreen. Si usas otro antivirus, Windows igual los coordina solo.
+> These are policies that turn off Windows Defender or SmartScreen. If you use another antivirus, Windows still coordinates them on its own.
+
+< Windows no te pregunta antes de dar permisos de administrador
+> Windows doesn't ask before granting administrator permission
+
+< Con el Control de cuentas apagado, cualquier programa que abras puede cambiar todo el equipo sin avisar.
+> With User Account Control off, any program you open can change the whole PC without warning.
+
+< Restaurar sistema está apagado
+> System Restore is turned off
+
+< No se pueden crear ni usar puntos de restauración.
+> Restore points can't be created or used.
+
+< Hay partes de Windows ocultas o prohibidas
+> Parts of Windows are hidden or forbidden
+
+< Impiden abrir herramientas como el Administrador de tareas, el Panel de control o el Editor del registro.
+> They keep you from opening tools like Task Manager, Control Panel or Registry Editor.
+
+< La Microsoft Store está bloqueada
+> The Microsoft Store is blocked
+
+< Por eso no se pueden instalar ni actualizar apps como Fotos, Paint o la Calculadora.
+> That's why apps like Photos, Paint or Calculator can't be installed or updated.
+
+< Actualizaciones aplazadas o con restricciones
+> Updates deferred or restricted
+
+< Parches que llegan más tarde, drivers excluidos o reinicios limitados. Muchas personas lo dejan así a propósito.
+> Patches that arrive later, excluded drivers or limited restarts. Many people leave it this way on purpose.
+
+< Directivas de privacidad
+> Privacy policies
+
+< Telemetría, ubicación, permisos de apps y sugerencias. Suelen estar puestas a propósito: quítalas solo si alguna opción de Configuración te aparece bloqueada y la necesitas.
+> Telemetry, location, app permissions and suggestions. They're usually set on purpose: remove them only if an option in Settings is locked and you need it.
+
+< Directivas contra la IA de Windows
+> Policies against Windows AI
+
+< Copilot, Recall y Click to Do. Suelen estar puestas a propósito.
+> Copilot, Recall and Click to Do. They're usually set on purpose.
+
+< Directivas de Inicio, la búsqueda y la barra de juegos
+> Policies for Start, search and the game bar
+
+< Resultados web, Widgets, grabación de juegos y pantalla de bloqueo.
+> Web results, Widgets, game recording and the lock screen.
+
+< No se puede imprimir
+> Printing doesn't work
+
+< El servicio de impresión está desactivado.
+> The print service is disabled.
+
+< El Bluetooth está desactivado
+> Bluetooth is disabled
+
+< Su servicio no puede encenderse. Si no usas Bluetooth, puede quedarse así.
+> Its service can't start. If you don't use Bluetooth, it can stay this way.
+
+< El Wi-Fi está desactivado
+> Wi-Fi is disabled
+
+< Su servicio no puede encenderse. Si usas cable, puede quedarse así.
+> Its service can't start. If you use a cable, it can stay this way.
+
+< El sonido está desactivado
+> Sound is disabled
+
+< El servicio de audio no puede encenderse.
+> The audio service can't start.
+
+< Las notificaciones están desactivadas
+> Notifications are disabled
+
+< El servicio que las entrega no puede encenderse.
+> The service that delivers them can't start.
+
+< La búsqueda de Windows está desactivada
+> Windows search is disabled
+
+< Buscar en Inicio y en el Explorador funciona lento o no encuentra archivos.
+> Searching in Start and File Explorer is slow or doesn't find files.
+
+< La carga anticipada de programas está desactivada
+> Program preloading is disabled
+
+< En un disco mecánico ayuda a abrir más rápido. En un SSD casi no se nota.
+> On a mechanical drive it helps programs open faster. On an SSD you'll hardly notice.
+
+< Los temas de Windows están desactivados
+> Windows themes are disabled
+
+< Windows no puede aplicar colores ni fondos.
+> Windows can't apply colors or wallpapers.
+
+< Algunas cámaras no funcionan
+> Some cameras don't work
+
+< El servicio que comparte la cámara entre apps está desactivado.
+> The service that shares the camera between apps is disabled.
+
+< La huella y la cara no funcionan
+> Fingerprint and face sign-in don't work
+
+< El servicio de Windows Hello está desactivado.
+> The Windows Hello service is disabled.
+
+< Los solucionadores de problemas están desactivados
+> Troubleshooters are disabled
+
+< Windows no puede diagnosticar fallas por su cuenta.
+> Windows can't diagnose failures on its own.
+
+< El servicio de ubicación está desactivado
+> The location service is disabled
+
+< Mapas y el clima no pueden ubicarte. Puede ser a propósito.
+> Maps and weather can't locate you. It may be on purpose.
+
+< Dorado
+> Gold
+
+< Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
+> Windows Update is turned off on this PC, so there's no update to block. If another program turned it off, you can turn it back on from that program or in Repair.

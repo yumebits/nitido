@@ -1,0 +1,4182 @@
+# Nítido - 简体中文 (Chinese, simplified)
+# Traducción hecha con IA, pendiente de revisión por una persona nativa. / AI translation, pending review by a native speaker.
+# < texto original en español (no lo cambies)   |   > traducción
+
+< Algo falló: 
+> 出错了： 
+
+< Reportar
+> 报告
+
+< Inicio
+> 主页
+
+< Ajustes de Windows
+> Windows 调整
+
+< Limpieza
+> 清理
+
+< Arranque
+> 启动项
+
+< Red
+> 网络
+
+< Reparar
+> 修复
+
+< Inicio y teclas
+> 启动器和按键
+
+< Historial
+> 历史记录
+
+< Opciones
+> 选项
+
+< Buscar un ajuste
+> 搜索调整项
+
+< Minimizar
+> 最小化
+
+< Maximizar
+> 最大化
+
+< Cerrar
+> 关闭
+
+< Ver detalle
+> 查看详情
+
+< Abierto sin permisos de administrador: solo puedes cambiar lo de tu usuario.
+> 未以管理员身份打开：只能更改当前用户的设置。
+
+< Reabrir como administrador
+> 以管理员身份重新打开
+
+< Todavía está en curso: 
+> 仍在进行： 
+
+< Si cierras ahora, ese trabajo puede quedar a medias
+> 如果现在关闭，该任务可能只完成一半
+
+<  y el que está en espera no se hará.
+>  ，等待中的 1 个任务也不会执行。
+
+<  y los 
+>  ，另外 
+
+<  que están en espera no se harán.
+>  个等待中的任务也不会执行。
+
+< Cerrar igual
+> 仍然关闭
+
+< Qué puede saber Microsoft de ti y cuánta publicidad te muestra Windows.
+> Microsoft 能了解你的哪些信息，以及 Windows 向你展示多少广告。
+
+< Cada interruptor se aplica al momento. Apagarlo devuelve lo que tenías antes.
+> 每个开关立即生效。关闭后会恢复到原来的状态。
+
+< Cancelar
+> 取消
+
+< Todo listo
+> 全部完成
+
+< Terminado, con 1 falla
+> 已完成，1 个失败
+
+< Terminado, con 
+> 已完成，失败 
+
+<  fallas
+>  个
+
+<  trabajos
+>  个任务
+
+< Trabajando…
+> 正在处理…
+
+< Falló: 
+> 失败： 
+
+< Listo.
+> 完成。
+
+< En espera
+> 等待中
+
+< En curso
+> 进行中
+
+< Sacar
+> 移除
+
+< Hay cambios que se verán al reiniciar el Explorador.
+> 部分更改将在重启资源管理器后显示。
+
+< Hay cambios que se verán al cerrar sesión y volver a entrar.
+> 部分更改将在注销并重新登录后显示。
+
+< Hay cambios que se verán al reiniciar el equipo.
+> 部分更改将在重启电脑后显示。
+
+< Reiniciar Explorador
+> 重启资源管理器
+
+< Avanzado
+> 高级
+
+< Recomendado
+> 推荐
+
+< Windows no dejó cambiar "
+> Windows 不允许更改 "
+
+< Necesita permisos de administrador
+> 需要管理员权限
+
+<  Requiere reiniciar.
+>  需要重启。
+
+<  Se ve al volver a iniciar sesión.
+>  重新登录后可见。
+
+< no existe, manda el de fábrica
+> 未设置，使用 Windows 默认值
+
+< vacío
+> 空
+
+< Qué cambia exactamente
+> 具体更改了什么
+
+< Valor
+> 值
+
+< (Predeterminado)
+> （默认）
+
+< Ahora dice
+> 当前值
+
+< Si lo apagas, vuelve a
+> 关闭后恢复为
+
+< Si lo activas, dirá
+> 开启后变为
+
+< Ver en el Editor del registro
+> 在注册表编辑器中查看
+
+< Copiar ruta
+> 复制路径
+
+< Ruta copiada.
+> 路径已复制。
+
+< 2 (automático)
+> 2（自动）
+
+< no está en este equipo
+> 此电脑上没有
+
+< Servicio
+> 服务
+
+< Inicio ahora
+> 当前启动类型
+
+< Si lo activas, quedará
+> 开启后变为
+
+< Ver en Servicios
+> 在“服务”中查看
+
+< Tarea programada
+> 计划任务
+
+< Ahora está
+> 当前状态
+
+< Comando al activar
+> 开启时的命令
+
+< Comando al apagar
+> 关闭时的命令
+
+< Se ve 
+> 生效时间： 
+
+< al momento o al abrir de nuevo el programa.
+> 立即，或下次打开该程序时。
+
+< al reiniciar el Explorador.
+> 重启资源管理器后。
+
+< al cerrar sesión y volver a entrar, porque Windows lee este valor una sola vez, al iniciar.
+> 注销并重新登录后，因为 Windows 只在登录时读取一次这个值。
+
+< al reiniciar el equipo, porque Windows lee este valor una sola vez, al encender.
+> 重启电脑后，因为 Windows 只在开机时读取一次这个值。
+
+< Carpeta\nAcceso directo
+> 文件夹\n快捷方式
+
+< Nuevo  (
+> 新建  (
+
+< Pruébalo aquí
+> 在这里试试
+
+< Pasa el mouse por cada uno y compara la espera.
+> 把鼠标移到每一个上面，比较等待时间。
+
+< ¿Qué es lo que cambia Nítido?
+> Nítido 到底更改了什么？
+
+< Casi siempre, un número en el registro de Windows. Léelo una vez y el resto se entiende solo.
+> 几乎总是 Windows 注册表中的一个数字。读一遍这里，其余的就都明白了。
+
+<  de 
+>  / 
+
+<  recomendados activos
+>  项推荐调整已开启
+
+< Según tu gusto
+> 按个人喜好
+
+< Avanzado: lee antes de activar
+> 高级：开启前请先阅读
+
+< Activar recomendados
+> 开启推荐项
+
+< Sin resultados
+> 没有结果
+
+<  ajustes
+>  项调整
+
+< Ningún ajuste menciona "
+> 没有调整项提到 "
+
+< Que mencionan "
+> 提到 "
+
+< Ya está todo activo: no hay nada que cambiar.
+> 已全部开启：没有需要更改的内容。
+
+< Desmarca lo que no quieras. Todo se puede deshacer después desde Historial.
+> 取消勾选不想要的项目。之后都可以在“历史记录”中撤销。
+
+< Crear antes un punto de restauración (tarda un minuto)
+> 先创建还原点（约需一分钟）
+
+< Si la Protección del sistema está apagada, se enciende para la unidad de Windows.
+> 如果“系统保护”已关闭，将为 Windows 所在驱动器开启。
+
+< Aplicar
+> 应用
+
+< Creando punto de restauración…
+> 正在创建还原点…
+
+< Continúo de todos modos: cada cambio queda guardado en Historial y se puede deshacer.
+> 继续执行：每项更改都会保存在“历史记录”中，可以撤销。
+
+< Aplicado: 
+> 已应用： 
+
+< Windows no lo permitió: 
+> Windows 不允许： 
+
+< No se pudo: 
+> 未能应用： 
+
+<  ajustes aplicados.
+>  项调整已应用。
+
+< Todos los ajustes recomendados están activos.
+> 所有推荐调整均已开启。
+
+< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
+> 项推荐调整已开启。每条线代表一项：把鼠标移上去查看。
+
+< Sugerido para tu PC
+> 适合你的电脑
+
+< Procesador
+> 处理器
+
+< Memoria
+> 内存
+
+< Disco C:
+> 磁盘 C:
+
+<  libres de 
+>  可用，共 
+
+<  % en uso
+>  % 使用中
+
+< Liberar espacio
+> 释放空间
+
+< Crear punto de restauración
+> 创建还原点
+
+< Punto de restauración
+> 还原点
+
+< Creando…
+> 正在创建…
+
+< revisa el detalle
+> 请查看详情
+
+< Deshacer todo
+> 全部撤销
+
+< Elige según lo que buscas
+> 按你的需求选择
+
+< Antes de cambiar algo verás la lista completa y podrás desmarcar lo que no quieras.
+> 更改之前会显示完整列表，你可以取消勾选不想要的项目。
+
+< Ahora mismo
+> 实时状态
+
+< encendido hace 
+> 已开机 
+
+<  min
+>  分钟
+
+< Gráfica
+> 显卡
+
+< Disco
+> 磁盘
+
+< Finalizar
+> 结束
+
+< ¿Finalizar 
+> 结束 
+
+< Se cierran 
+> 将关闭 
+
+< su proceso
+> 它的进程
+
+< sus 
+> 它的 
+
+<  procesos
+>  个进程
+
+<  y perderás lo que no hayas guardado en ese programa.
+>  ，该程序中未保存的内容会丢失。
+
+<  finalizado.
+>  已结束。
+
+< Windows no dejó finalizar 
+> Windows 不允许结束 
+
+< Proceso esencial de Windows: no se puede finalizar desde aquí.
+> Windows 关键进程：无法在此结束。
+
+< de 
+> 共 
+
+< Subida: 
+> 上传： 
+
+< Más memoria
+> 内存占用最高
+
+< Más procesador
+> 处理器占用最高
+
+< Soltar memoria
+> 释放内存
+
+< Se soltaron 
+> 已释放 
+
+< . Es un alivio momentáneo: Windows la volverá a llenar para ir más rápido, y está bien que así sea.
+> 。这只是暂时的：Windows 会重新填满内存以提高速度，这是正常的。
+
+< Útil solo si tienes poca RAM. No acelera el equipo por sí mismo.
+> 仅在内存不足时有用，本身不会让电脑变快。
+
+< Plan de energía
+> 电源计划
+
+< En un PC de escritorio moderno, Equilibrado (Balanced) rinde casi igual en juegos y consume menos electricidad. Los planes Ultimate con otro nombre suelen ser copias del mismo.
+> 在现代台式机上，“平衡”模式的游戏表现几乎相同，而且更省电。其他名称的“卓越”计划通常只是同一计划的副本。
+
+< Este equipo solo ofrece un plan. Es normal en laptops modernas: el modo de energía se elige en Configuración > Sistema > Energía.
+> 此电脑只提供一个计划。这在现代笔记本上很正常：电源模式在 设置 > 系统 > 电源 中选择。
+
+< Usar
+> 使用
+
+< Plan de energía cambiado.
+> 电源计划已更改。
+
+< Calculando…
+> 正在计算…
+
+< Vacío
+> 空
+
+< Limpiar
+> 清理
+
+< ¿Borrar 
+> 删除 
+
+< Esto no se puede deshacer.
+> 此操作无法撤销。
+
+<  Incluye todo lo que hay en la Papelera.
+>  包括回收站中的所有内容。
+
+<  Los archivos en uso se saltan solos.
+>  正在使用的文件会自动跳过。
+
+< Se liberaron 
+> 已释放 
+
+<  archivos estaban en uso y se saltaron.
+>  个文件正在使用，已跳过。
+
+< seleccionados para borrar
+> 已选择删除
+
+< Ver cuánto ganaría
+> 看看能省多少
+
+< Calcular cuánto se puede compactar
+> 计算可压缩的空间
+
+< Preguntándole a Windows. Tarda un par de minutos.
+> 正在询问 Windows，需要几分钟。
+
+< DISM no entregó el cálculo (código 
+> DISM 未返回计算结果（代码 
+
+< Podrías recuperar hasta 
+> 最多可回收 
+
+< Buscar
+> 搜索
+
+< Recorriendo tu carpeta de usuario…
+> 正在扫描你的用户文件夹…
+
+< Archivos más pesados
+> 最大的文件
+
+< Lista los más grandes de tu carpeta de usuario. Solo los muestra; tú decides qué borrar.
+> 列出用户文件夹中最大的文件。只显示，是否删除由你决定。
+
+< Compactar componentes de Windows
+> 压缩 Windows 组件
+
+< Borra versiones viejas de archivos del sistema. Primero te dice cuánto ganarías, y ahí decides.
+> 删除系统文件的旧版本。先告诉你能省多少，再由你决定。
+
+< Más espacio
+> 更多空间
+
+< Vale la pena.
+> 值得做。
+
+<  Windows también lo recomienda.
+>  Windows 也建议这样做。
+
+< Es poco: probablemente no vale la pena.
+> 空间很小：可能不值得。
+
+< Respaldos de versiones viejas: 
+> 旧版本备份： 
+
+< Es un máximo; lo real suele ser algo menos. Tarda 10 minutos o más y después no podrás desinstalar algunas actualizaciones antiguas.
+> 这是最大值，实际通常略少。需要 10 分钟或更久，之后将无法卸载某些旧更新。
+
+< Compactar
+> 压缩
+
+< Compactar Windows
+> 压缩 Windows
+
+< Puede tardar 10 minutos o más.
+> 可能需要 10 分钟或更久。
+
+< DISM devolvió 
+> DISM 返回 
+
+< Listo. Se recuperaron 
+> 完成。已回收 
+
+< Listo. No quedaba casi nada por recuperar.
+> 完成。几乎没有可回收的内容。
+
+< No hay archivos de más de 50 MB
+> 没有超过 50 MB 的文件
+
+< Abrir ubicación
+> 打开所在位置
+
+< Leyendo…
+> 正在读取…
+
+<  programa se abre
+>  个程序随
+
+<  programas se abren
+>  个程序随
+
+<  con Windows. Apagar uno no lo desinstala: solo deja de abrirse solo.
+>  Windows 启动。关闭并不会卸载它，只是不再自动打开。
+
+< No se pudo cambiar: 
+> 无法更改： 
+
+< Borrar
+> 删除
+
+< ¿Borrar "
+> 删除 "
+
+< Windows intenta abrir un programa que ya no está en tu PC:
+> Windows 正尝试打开一个已不在你电脑上的程序：
+
+< Se borra solo esa línea. Si te equivocas, la recuperas en Historial.
+> 只删除这一条记录。如果弄错了，可以在“历史记录”中恢复。
+
+< Borrado del arranque: 
+> 已从启动项删除： 
+
+< No se pudo borrar: 
+> 无法删除： 
+
+< El programa ya no existe: solo quedó la línea.  ·  
+> 程序已不存在，只剩这条记录。  ·  
+
+< Huérfano
+> 残留项
+
+< Seguridad: mejor dejarlo
+> 安全：建议保留
+
+< Ningún programa se abre con Windows.
+> 没有程序随 Windows 启动。
+
+< Ver apps de la Store que se abren con Windows
+> 查看随 Windows 启动的应用商店应用
+
+< Instalar
+> 安装
+
+< Quitar apps de Windows
+> 移除 Windows 应用
+
+< Programas instalados
+> 已安装的程序
+
+< Falta winget, el instalador oficial de Microsoft.
+> 缺少 Microsoft 官方安装工具 winget。
+
+< Se instala desde la Microsoft Store con el nombre "Instalador de aplicación".
+> 可在 Microsoft Store 中以“应用安装程序”为名安装。
+
+< Abrir la Store
+> 打开应用商店
+
+< ID de winget
+> winget ID
+
+< Buscar: PDF, contraseñas…
+> 搜索：PDF、密码…
+
+< Instalar 
+> 安装 
+
+< Ya instalada
+> 已安装
+
+< Agregar
+> 添加
+
+< Un ID de winget se ve así: Mozilla.Firefox
+> winget ID 的格式如下：Mozilla.Firefox
+
+<  agregado a la lista.
+>  已添加到列表。
+
+< Actualizar todo
+> 全部更新
+
+< ¿Actualizar todos los programas?
+> 更新所有程序？
+
+< winget descarga e instala la última versión de todo lo que reconozca, y acepta las licencias de esos programas por ti. Cierra lo que estés usando antes.
+> winget 会下载并安装它能识别的所有程序的最新版本，并代你接受其许可协议。请先关闭正在使用的程序。
+
+< Actualizar
+> 更新
+
+< Actualizando programas
+> 正在更新程序
+
+< Actualización: 
+> 更新： 
+
+< ¿No está en la lista?
+> 列表里没有？
+
+< Escribe su ID de winget (se ve así: Mozilla.Firefox) y presiona Agregar.
+> 输入它的 winget ID（格式如 Mozilla.Firefox），然后点“添加”。
+
+< ¿Instalar 1 programa?
+> 安装 1 个程序？
+
+< ¿Instalar 
+> 安装 
+
+<  programas?
+>  个程序？
+
+< Se descargan con winget desde el sitio de cada editor, y se aceptan sus licencias por ti.
+> 通过 winget 从各发行商的网站下载，并代你接受其许可协议。
+
+< Instalando
+> 正在安装
+
+< Instalación terminada.
+> 安装完成。
+
+< Con problemas: 
+> 有问题： 
+
+< Buscando apps preinstaladas…
+> 正在查找预装应用…
+
+< No queda ninguna app preinstalada de la lista. Ya está limpio.
+> 列表中的预装应用都已不在，已经很干净了。
+
+< Quitar
+> 移除
+
+< Quitar 
+> 移除 
+
+< Prescindible
+> 非必需
+
+< Se quitan de tu usuario junto con sus datos locales. Puedes reinstalarlas gratis desde la Microsoft Store.
+> 将从你的用户中移除，并删除其本地数据。可以从 Microsoft Store 免费重新安装。
+
+< Quitando apps
+> 正在移除应用
+
+< Quitada: 
+> 已移除： 
+
+< No se pudo quitar: 
+> 无法移除： 
+
+<  apps quitadas.
+>  个应用已移除。
+
+< Marcar prescindibles
+> 勾选非必需项
+
+< Apps que Windows trae de fábrica y tienes instaladas.
+> Windows 自带且已安装在你电脑上的应用。
+
+< Desinstalar
+> 卸载
+
+< Filtrar
+> 筛选
+
+<  programas
+>  个程序
+
+< ¿Desinstalar 
+> 卸载 
+
+< Se abre el desinstalador del propio programa; ahí confirmas o cancelas.
+> 将打开该程序自带的卸载程序，在那里确认或取消。
+
+< Abrir desinstalador
+> 打开卸载程序
+
+< Por nombre
+> 按名称
+
+< Por tamaño
+> 按大小
+
+< En uso
+> 使用中
+
+< Cambiando DNS a 
+> 正在将 DNS 改为 
+
+< . Si alguna página no abre, vuelve a Automático.
+> 。如果有网页打不开，请改回“自动”。
+
+< Medir velocidad
+> 测试速度
+
+< sin respuesta
+> 无响应
+
+< El más rápido desde tu conexión es 
+> 在你的网络中最快的是 
+
+< . Diferencias de menos de 10 ms no se notan.
+> 。10 毫秒以内的差别感觉不出来。
+
+< Vaciar caché de DNS
+> 清空 DNS 缓存
+
+< Cuando un sitio cambió de dirección y a ti no te abre.
+> 当网站换了地址而你打不开时使用。
+
+< Vaciar
+> 清空
+
+< Caché de DNS
+> DNS 缓存
+
+< Restablecer la red
+> 重置网络
+
+< Para cuando nada conecta. Reinicia Winsock y TCP/IP; borra IP fijas y proxies. Requiere reiniciar.
+> 用于完全无法联网的情况。重置 Winsock 和 TCP/IP，清除固定 IP 和代理。需要重启。
+
+< Restablecer
+> 重置
+
+< ¿Restablecer la red?
+> 重置网络？
+
+< Perderás configuraciones manuales como IP fija o VPN mal instaladas. Las claves de Wi-Fi se mantienen.
+> 将丢失固定 IP 等手动设置，以及安装有问题的 VPN。Wi-Fi 密码会保留。
+
+< Restableciendo la red
+> 正在重置网络
+
+< Listo. Reinicia el equipo.
+> 完成。请重启电脑。
+
+< Ver tu configuración de red
+> 查看网络配置
+
+< Dirección IP, puerta de enlace y adaptadores.
+> IP 地址、网关和适配器。
+
+< Ver
+> 查看
+
+< Configuración de red
+> 网络配置
+
+< El DNS traduce nombres de sitios a direcciones. Cambiarlo puede acelerar el primer clic y bloquear sitios, pero no aumenta tu velocidad de descarga.
+> DNS 把网站名称转换成地址。更换它可以加快首次打开的速度并屏蔽网站，但不会提高下载速度。
+
+< Servidor DNS
+> DNS 服务器
+
+< Herramientas
+> 工具
+
+< Reparar archivos de Windows
+> 修复 Windows 文件
+
+< Corre DISM y luego SFC, en el orden que recomienda Microsoft. Entre 10 y 30 minutos.
+> 按 Microsoft 推荐的顺序先运行 DISM，再运行 SFC。需要 10 到 30 分钟。
+
+< Reparando Windows
+> 正在修复 Windows
+
+< DISM terminó con código 
+> DISM 已结束，代码 
+
+< . Paso 2 de 2: SFC
+> 。第 2 步，共 2 步：SFC
+
+< Revisión terminada. Si reparó algo, reinicia.
+> 检查完成。如果有修复内容，请重启。
+
+< Terminó con avisos (DISM 
+> 已完成，但有警告（DISM 
+
+< , SFC 
+> ,SFC 
+
+< ). Revisa el detalle.
+> ）。请查看详情。
+
+< Reparar winget
+> 修复 winget
+
+< Vuelve a registrar el instalador de Microsoft cuando no responde.
+> 当 Microsoft 的安装工具无响应时重新注册。
+
+< abre la Store y actualiza "Instalador de aplicación"
+> 请打开应用商店并更新“应用安装程序”
+
+< Reconstruir caché de íconos
+> 重建图标缓存
+
+< Si ves íconos en blanco o equivocados. La pantalla parpadea un segundo.
+> 当图标空白或显示错误时使用。屏幕会闪一下。
+
+< Reconstruir
+> 重建
+
+< Caché de íconos
+> 图标缓存
+
+<  archivos de caché borrados; Windows los rehace solo.
+>  个缓存文件已删除，Windows 会自动重建。
+
+< Informe de batería
+> 电池报告
+
+< Capacidad original contra la actual. Solo en laptops.
+> 原始容量与当前容量对比。仅限笔记本。
+
+< Generar
+> 生成
+
+< Informe de energía
+> 能耗报告
+
+< Observa 60 segundos y te resume qué gasta procesador y qué impide suspender.
+> 观察 60 秒，总结哪些程序占用处理器、哪些阻止睡眠。
+
+< Revisar el disco
+> 检查磁盘
+
+< Estado de salud de tus unidades y revisión de errores en C:, sin reiniciar.
+> 驱动器健康状况和 C: 错误检查，无需重启。
+
+< Revisar
+> 检查
+
+< Sin errores en C:.
+> C: 没有错误。
+
+< chkdsk terminó con código 
+> chkdsk 已结束，代码 
+
+< . Revisa el detalle.
+> 。请查看详情。
+
+< Panel de control
+> 控制面板
+
+< Programas y características
+> 程序和功能
+
+< Conexiones de red
+> 网络连接
+
+< Sonido clásico
+> 经典声音设置
+
+< Propiedades del sistema
+> 系统属性
+
+< Administrar discos
+> 磁盘管理
+
+< Visor de eventos
+> 事件查看器
+
+< Características de Windows
+> Windows 功能
+
+< Restaurar sistema
+> 系统还原
+
+< Editor del registro
+> 注册表编辑器
+
+< Herramientas oficiales de Windows, con el resultado a la vista.
+> Windows 官方工具，结果一目了然。
+
+< Diagnóstico
+> 诊断
+
+< Paneles clásicos
+> 经典面板
+
+< Observando 60 segundos…
+> 正在观察 60 秒…
+
+< Generando…
+> 正在生成…
+
+< Windows no generó el informe (código 
+> Windows 未生成报告（代码 
+
+< Informe listo.
+> 报告已就绪。
+
+< Lo que más usó el procesador en ese minuto
+> 这一分钟内占用处理器最多的程序
+
+< Ningún programa gastó lo suficiente como para aparecer. Excelente.
+> 没有程序占用高到需要列出。非常好。
+
+< Programas que no dejan dormir al PC
+> 阻止电脑睡眠的程序
+
+< Ninguno.
+> 无。
+
+< . Es normal en juegos, videollamadas y videos abiertos. Si aparece algo que no usas, ciérralo.
+> 。在游戏、视频通话和播放视频时属于正常现象。如果出现你没在用的程序，请关闭它。
+
+< El informe completo habla de ahorro de energía. Que diga "errores" no significa que algo esté dañado.
+> 完整报告讲的是节能。其中的“错误”并不表示有东西坏了。
+
+< Mostrar el archivo en su carpeta
+> 在文件夹中显示该文件
+
+< Tu informe de energía
+> 你的能耗报告
+
+< Ver informe completo
+> 查看完整报告
+
+< Carpeta de descargas renovada.
+> 下载文件夹已更新。
+
+< Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
+> 完成。在打开的窗口中点击“检查更新”。
+
+< Pequeño
+> 小
+
+< Mediano
+> 中
+
+< Grande
+> 大
+
+< Ninguna
+> 无
+
+< Volver a mostrar 
+> 重新显示 
+
+< Todas las apps vuelven a verse en el inicio.
+> 所有应用已重新显示在启动器中。
+
+< Inicio a pantalla completa
+> 全屏启动器
+
+< Todas tus apps en una grilla, con buscador, calculadora y anclados. Clic derecho en una app para anclarla u ocultarla.
+> 以网格显示所有应用，带搜索、计算器和固定功能。右键点击应用可固定或隐藏。
+
+< Abrir con la tecla Windows
+> 用 Windows 键打开
+
+< Las combinaciones como Win+E siguen igual. El botón de la barra y Ctrl+Esc abren el menú Inicio normal.
+> Win+E 等组合键不受影响。任务栏按钮和 Ctrl+Esc 仍打开普通的“开始”菜单。
+
+< Abrir con Alt + Espacio
+> 用 Alt + 空格 打开
+
+< Columnas
+> 列数
+
+< Tamaño de los íconos
+> 图标大小
+
+< Mostrar nombres
+> 显示名称
+
+< Ordenar por uso
+> 按使用次数排序
+
+< Primero las que más abres. Este conteo se queda en tu equipo.
+> 最常打开的排在前面。计数只保存在你的电脑上。
+
+< Apps ocultas
+> 隐藏的应用
+
+< Usar un esquema típico
+> 使用常见布局
+
+< Dar otra función a las teclas F
+> 给 F 键分配其他功能
+
+< Volumen, música o brillo sin mantener Fn. Con Ctrl, Alt o Shift siguen siendo las F de siempre (Alt+F4, Ctrl+F5).
+> 无需按住 Fn 即可控制音量、音乐或亮度。配合 Ctrl、Alt 或 Shift 时仍是普通 F 键（Alt+F4、Ctrl+F5）。
+
+< Programas donde no cambian
+> 不改变按键的程序
+
+< Ahí las F funcionan normal, para no romper atajos como F3 y F8 en AutoCAD.
+> 在这些程序中 F 键照常工作，不会影响 AutoCAD 的 F3、F8 等快捷键。
+
+< Probar ahora
+> 立即试用
+
+< Actívalo primero con el interruptor de arriba.
+> 请先打开上方的开关。
+
+< Teclas F
+> F 键
+
+< Mantener activo
+> 保持运行
+
+< Un proceso ligero se inicia con Windows, sin permisos de administrador. Queda un ícono junto al reloj para pausarlo o salir.
+> 一个轻量进程随 Windows 启动，无需管理员权限。时钟旁的图标可以暂停或退出。
+
+< No hay cambios que deshacer.
+> 没有可撤销的更改。
+
+< ¿Deshacer 
+> 撤销 
+
+< el cambio
+> 这项更改
+
+< los 
+> 全部 
+
+<  cambios
+>  项更改
+
+< Cada valor vuelve exactamente a como estaba antes de usar Nítido. No recupera archivos borrados ni apps quitadas.
+> 每个值都会恢复到使用 Nítido 之前的状态。不会恢复已删除的文件或已移除的应用。
+
+< Deshaciendo
+> 正在撤销
+
+<  cambios deshechos.
+>  项更改已撤销。
+
+< Deshecho
+> 已撤销
+
+< Deshacer
+> 撤销
+
+< Deshecho: 
+> 已撤销： 
+
+<   ·  1 valor
+>   ·  1 个值
+
+<  valores
+>  个值
+
+< Qué cambió Nítido y qué había antes.
+> Nítido 更改了什么，以及之前是什么。
+
+< Todavía no has cambiado nada.
+> 你还没有更改任何内容。
+
+< Tema 
+> 主题 
+
+< , en uso
+> ，使用中
+
+< Idioma
+> 语言
+
+< Espera a que termine el trabajo en curso.
+> 请等待当前任务完成。
+
+< No se pudo consultar la última versión. 
+> 无法查询最新版本。 
+
+< Hay una versión nueva: {0}. Tú tienes la {1}.
+> 有新版本：{0}。你的版本是 {1}。
+
+< Ver qué trae
+> 查看新内容
+
+< Ya tienes la última versión.
+> 你已是最新版本。
+
+< Tu mensaje
+> 你的留言
+
+< ¿Qué hiciste, qué esperabas y qué pasó?
+> 你做了什么、期望什么、实际发生了什么？
+
+< ¿Qué te gustaría que hiciera Nítido y para qué lo usarías?
+> 你希望 Nítido 增加什么功能，用来做什么？
+
+< ¿Qué texto está mal y cómo debería decir?
+> 哪段文字有误，应该怎么写？
+
+< Reuniendo datos…
+> 正在收集数据…
+
+< Datos técnicos incluidos
+> 包含的技术信息
+
+< Incluir estos datos técnicos (sin tu nombre, correo ni IP)
+> 包含这些技术信息（不含你的姓名、邮箱和 IP）
+
+< Falla
+> 故障
+
+< Idea
+> 建议
+
+< Traducción
+> 翻译
+
+< Se copia el texto y se abre la página del proyecto en GitHub: pégalo ahí con Ctrl+V. Necesitas una cuenta gratis, y lo que publiques lo verá cualquiera.
+> 文本会被复制，并打开项目的 GitHub 页面：在那里按 Ctrl+V 粘贴。需要免费账号，你发布的内容任何人都能看到。
+
+< Se copia el texto para que lo pegues en un correo o un chat.
+> 文本会被复制，方便你粘贴到邮件或聊天中。
+
+< El reporte está vacío.
+> 报告是空的。
+
+< Otro programa está usando el portapapeles. Inténtalo de nuevo.
+> 另一个程序正在使用剪贴板，请重试。
+
+< Reporte copiado. Pégalo en la página que se abrió.
+> 报告已复制。请粘贴到刚打开的页面中。
+
+< Reporte copiado. Pégalo donde quieras enviarlo.
+> 报告已复制。粘贴到你想发送的地方即可。
+
+< Cuéntanos qué pasó
+> 告诉我们发生了什么
+
+< Copiar y abrir GitHub
+> 复制并打开 GitHub
+
+< Copiar reporte
+> 复制报告
+
+< Con color
+> 彩色
+
+< Guardar
+> 保存
+
+< Perfil de Nítido (*.json)|*.json
+> Nítido 配置 (*.json)|*.json
+
+< Abrir
+> 打开
+
+< Ese archivo no es un perfil de Nítido.
+> 该文件不是 Nítido 配置。
+
+< Aplicar perfil
+> 应用配置
+
+< Guardar mi configuración
+> 保存我的配置
+
+< Un archivo con tus ajustes activos y tus apps, para dejar otro equipo igual.
+> 包含已开启的调整和应用的文件，可用来把另一台电脑设置成一样。
+
+< Aplicar una configuración guardada
+> 应用已保存的配置
+
+< Primero ves la lista de cambios; tú confirmas.
+> 先显示更改列表，再由你确认。
+
+< Registro de la app
+> 应用日志
+
+< Todo lo que Nítido hizo, línea por línea.
+> Nítido 所做的一切，逐行记录。
+
+< Aún no hay registro.
+> 还没有日志。
+
+< Lo que no vas a encontrar aquí
+> 这里不会有的内容
+
+< Nada que apague Windows Defender, el firewall o Windows Update para siempre: el equipo queda expuesto y no corre más rápido. Tampoco "limpiadores" del registro ni trucos de FPS sin evidencia.
+> 不会永久关闭 Windows Defender、防火墙或 Windows 更新：那样会让电脑暴露在风险中，也不会更快。也没有注册表“清理器”或没有依据的 FPS 技巧。
+
+< Sobre Nítido
+> 关于 Nítido
+
+< Versión {0}. Sin cuentas, sin publicidad, sin telemetría. Solo usa internet cuando instalas programas, mides el DNS o buscas una versión nueva. Es de código abierto: cualquiera puede revisar qué hace.
+> 版本 {0}。无需账号，没有广告，没有遥测。只有在安装程序、测试 DNS 或检查新版本时才联网。它是开源的：任何人都可以查看它做了什么。
+
+< Nítido se cierra y se vuelve a abrir para cambiarlo.
+> 更改语言时 Nítido 会关闭并重新打开。
+
+< Reportar una falla o proponer una idea
+> 报告故障或提出建议
+
+< Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
+> 你写下发生了什么，并能看到具体包含哪些数据。Nítido 不会自行发送任何内容。
+
+< Escribir
+> 填写
+
+< Buscar versión nueva
+> 检查新版本
+
+< Pregunta a GitHub cuál es la última. Si hay una, tú la descargas.
+> 向 GitHub 查询最新版本。如果有，由你自己下载。
+
+< Avisarme de versiones nuevas al abrir
+> 打开时提示新版本
+
+< Apagado de fábrica. GitHub verá tu dirección IP, como al visitar cualquier página.
+> 默认关闭。GitHub 会看到你的 IP 地址，与访问任何网站时一样。
+
+< Página del proyecto
+> 项目页面
+
+< Código fuente, versiones y problemas conocidos.
+> 源代码、版本和已知问题。
+
+< Comentarios y versiones
+> 反馈与版本
+
+< Tema
+> 主题
+
+< Tu configuración
+> 你的配置
+
+< Inicio a pantalla completa y teclas de Nítido
+> Nítido 全屏启动器和按键
+
+< Silenciar
+> 静音
+
+< Bajar volumen
+> 降低音量
+
+< Subir volumen
+> 提高音量
+
+< Canción anterior
+> 上一首
+
+< Canción siguiente
+> 下一首
+
+< Bajar brillo
+> 降低亮度
+
+< Subir brillo
+> 提高亮度
+
+< Recorte de pantalla
+> 屏幕截图
+
+< Calculadora
+> 计算器
+
+< Abrir el inicio
+> 打开启动器
+
+< Nítido · Inicio
+> Nítido · 启动器
+
+< Busca una app o escribe una cuenta
+> 搜索应用或输入算式
+
+< Cargando tus apps…
+> 正在加载你的应用…
+
+< No tienes ninguna app con ese nombre.\nEnter busca "
+> 没有这个名称的应用。\n按 Enter 键在网上搜索 "
+
+<    (copiado)
+>    （已复制）
+
+< Desanclar
+> 取消固定
+
+< Anclar arriba
+> 固定到顶部
+
+< Volver a mostrar
+> 重新显示
+
+< Ocultar
+> 隐藏
+
+< Abrir Nítido
+> 打开 Nítido
+
+< Pausar teclas y atajos
+> 暂停按键和快捷键
+
+< Salir
+> 退出
+
+< Temporales de tus programas
+> 程序的临时文件
+
+< Solo lo que lleva más de un día sin tocarse.
+> 仅限一天以上未使用的文件。
+
+< Temporales de Windows
+> Windows 临时文件
+
+< Restos de instaladores y actualizaciones, de más de un día.
+> 安装程序和更新的残留，一天以上。
+
+< Informes de errores y volcados
+> 错误报告和转储
+
+< Reportes de fallas que ya no sirven.
+> 不再有用的崩溃报告。
+
+< Registros antiguos de Windows
+> 旧的 Windows 日志
+
+< Archivos de registro de más de 30 días.
+> 30 天以前的日志文件。
+
+< Miniaturas
+> 缩略图
+
+< Windows las vuelve a crear al abrir cada carpeta.
+> 打开每个文件夹时 Windows 会重新生成。
+
+< Caché de navegadores
+> 浏览器缓存
+
+< No borra contraseñas, historial ni sesiones. Cierra el navegador antes; la primera visita a cada sitio será más lenta.
+> 不会删除密码、历史记录或登录状态。请先关闭浏览器；首次访问各网站会变慢。
+
+< Caché de sombreadores
+> 着色器缓存
+
+< Útil si un juego se ve corrupto tras cambiar de driver. Los juegos darán tirones mientras se regenera.
+> 更换驱动后游戏画面异常时有用。重建期间游戏会卡顿。
+
+< Descargas de Windows Update
+> Windows 更新下载文件
+
+< Instaladores ya usados. Si hay una actualización pendiente, se vuelve a descargar.
+> 已用过的安装包。如果有待安装的更新，会重新下载。
+
+< Papelera de reciclaje
+> 回收站
+
+< Revísala antes: esto no tiene vuelta atrás.
+> 请先检查：无法恢复。
+
+< Puedes borrarlo
+> 可以删除
+
+< No a mano
+> 不要手动删除
+
+< Tú decides
+> 由你决定
+
+< Tu usuario
+> 你的用户
+
+< Todo el equipo
+> 整台电脑
+
+< El programa ya no existe
+> 程序已不存在
+
+< Editor desconocido
+> 未知发行商
+
+< Arranque: 
+> 启动项： 
+
+< Arranque huérfano borrado: 
+> 已删除残留启动项： 
+
+< ID no válido: 
+> 无效的 ID: 
+
+< ya estaba al día
+> 已是最新
+
+< ya estaba instalado
+> 已安装
+
+< no se encontró en winget
+> 在 winget 中找不到
+
+< la descarga no coincide con la firma esperada; no se instaló
+> 下载内容与预期签名不符，未安装
+
+< instalado, falta reiniciar
+> 已安装，需要重启
+
+< falló (código 0x
+> 失败（代码 0x
+
+< Automático
+> 自动
+
+< El que entrega tu router o compañía de internet.
+> 由你的路由器或网络运营商提供。
+
+< Rápido y con buena política de privacidad.
+> 速度快，隐私政策良好。
+
+< Muy estable. Google ve tus consultas.
+> 非常稳定。Google 能看到你的查询。
+
+< Bloquea dominios maliciosos.
+> 屏蔽恶意域名。
+
+< Bloquea publicidad y rastreadores en todo el equipo.
+> 在整台电脑上屏蔽广告和跟踪器。
+
+< Cloudflare más bloqueo de sitios peligrosos.
+> Cloudflare 加上危险网站屏蔽。
+
+< No hay una conexión activa.
+> 没有活动的网络连接。
+
+< Adaptador no válido
+> 无效的适配器
+
+< DNS no válido: 
+> 无效的 DNS: 
+
+< No se pudo abrir 
+> 无法打开 
+
+< Servicio 
+> 服务 
+
+<  devolvió 
+>  返回 
+
+< el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
+> 历史记录中包含 Nítido 不认识的更改，因此未应用
+
+< Apagado: 
+> 已关闭： 
+
+< No se pudo deshacer 
+> 无法撤销 
+
+< Punto de restauración creado.
+> 还原点已创建。
+
+< No se pudo crear el punto de restauración: 
+> 无法创建还原点： 
+
+< ¿Cómo funciona?
+> 这是如何工作的？
+
+< Cerrar explicación
+> 关闭说明
+
+< Qué pasa por dentro
+> 内部发生了什么
+
+< Tipos de cambio
+> 更改的类型
+
+< Qué vas a notar
+> 你会注意到什么
+
+<  — activo
+>  — 已开启
+
+<  — pendiente
+>  — 未开启
+
+< Disco virtual de Google Play Games: ahí viven tus juegos de Android. Se recupera desinstalando el juego o Play Games.
+> Google Play Games 的虚拟磁盘：你的安卓游戏就在里面。卸载游戏或 Play Games 即可回收空间。
+
+< Disco virtual de Docker. Se limpia desde Docker.
+> Docker 的虚拟磁盘。请在 Docker 中清理。
+
+< Archivos de un juego de Riot. Se va al desinstalarlo.
+> Riot 游戏的文件。卸载游戏后会消失。
+
+< Archivos de un juego de Steam. Desinstálalo desde Steam.
+> Steam 游戏的文件。请在 Steam 中卸载。
+
+< Archivos de un juego de Epic. Desinstálalo desde Epic.
+> Epic 游戏的文件。请在 Epic 中卸载。
+
+< Archivos de Minecraft. Cuidado: tus mundos están en esa carpeta.
+> Minecraft 的文件。注意：你的世界存档在这个文件夹里。
+
+< Parte de Anaconda (Python). Se va al desinstalar Anaconda.
+> Anaconda(Python)的一部分。卸载 Anaconda 后会消失。
+
+< Parte de Miniconda (Python). Se va al desinstalarlo.
+> Miniconda(Python)的一部分。卸载后会消失。
+
+< Entornos y paquetes de Conda (Python).
+> Conda(Python)的环境和软件包。
+
+< Modelo de IA descargado con Ollama. Bórralo desde Ollama.
+> 用 Ollama 下载的 AI 模型。请在 Ollama 中删除。
+
+< Modelo de IA descargado. Si lo borras, se vuelve a descargar cuando un programa lo necesite.
+> 已下载的 AI 模型。删除后，程序需要时会重新下载。
+
+< Temporal de un programa. Se va con Limpieza.
+> 程序的临时文件。可用“清理”删除。
+
+< Caché de sombreadores. Se regenera al jugar.
+> 着色器缓存。游戏时会重新生成。
+
+< Caché o datos de NVIDIA. La caché se limpia en Limpieza.
+> NVIDIA 的缓存或数据。缓存可在“清理”中清除。
+
+< Datos de un navegador. Usa la limpieza de caché; a mano podrías perder sesiones.
+> 浏览器数据。请使用缓存清理；手动删除可能会丢失登录状态。
+
+< Archivos de Autodesk (AutoCAD, Revit). No los borres a mano.
+> Autodesk（AutoCAD、Revit）的文件。不要手动删除。
+
+< Descarga hecha con XDM.
+> 用 XDM 下载的文件。
+
+< Está en OneDrive: si lo borras aquí, también se borra en la nube.
+> 位于 OneDrive:在这里删除，云端也会删除。
+
+< Disco virtual que usa 
+> 虚拟磁盘，使用者： 
+
+< Datos que usa 
+> 数据，使用者： 
+
+< . Si no usas ese programa, desinstálalo; no lo borres a mano.
+> 。如果不用该程序，请卸载它；不要手动删除。
+
+< Instalador descargado. Si ya instalaste el programa, sobra.
+> 下载的安装程序。如果已经安装好，就不需要了。
+
+< Programa o instalador.
+> 程序或安装程序。
+
+< Imagen de disco (instalador de Windows, Linux o un juego). Si ya la usaste, sobra.
+> 磁盘映像（Windows、Linux 或游戏的安装盘）。如果已经用过，就不需要了。
+
+< Archivo comprimido. Si ya lo extrajiste, sobra.
+> 压缩文件。如果已经解压，就不需要了。
+
+< Datos de un juego o programa. Bórralo solo si es la carpeta de un instalador que ya usaste.
+> 游戏或程序的数据。只有当它位于已用过的安装包文件夹中时才删除。
+
+< Video.
+> 视频。
+
+< Proyecto de Revit. Los que terminan en .0001, .0002 son respaldos automáticos.
+> Revit 项目。以 .0001、.0002 结尾的是自动备份。
+
+< Plano o modelo 3D.
+> 图纸或 3D 模型。
+
+< Imagen en alta calidad.
+> 高质量图像。
+
+< Buzón de Outlook. No lo borres a mano.
+> Outlook 邮箱。不要手动删除。
+
+< Audio sin comprimir.
+> 无压缩音频。
+
+< Disco de una máquina virtual.
+> 虚拟机磁盘。
+
+< Documento.
+> 文档。
+
+< Descarga que quedó a medias.
+> 未完成的下载。
+
+< Archivo 
+> 你的 
+
+<  tuyo.
+>  文件。
+
+< Archivo sin tipo conocido.
+> 未知类型的文件。
+
+< Cliente de League of Legends
+> 英雄联盟客户端
+
+< Vanguard (antitrampas de Riot)
+> Vanguard（Riot 反作弊）
+
+< Windows: dibujo de ventanas
+> Windows:窗口绘制
+
+< Windows: núcleo y drivers
+> Windows:内核和驱动
+
+< Windows: escritorio y barra
+> Windows:桌面和任务栏
+
+< Windows: indexado de búsqueda
+> Windows:搜索索引
+
+< Ventana web de otra app (WebView2)
+> 其他应用的网页窗口（WebView2）
+
+< GitHub no entregó un número de versión válido.
+> GitHub 未返回有效的版本号。
+
+< Reducir telemetría al mínimo
+> 将遥测降到最低
+
+< Pide a Windows enviar lo menos posible. En Home y Pro Microsoft igual conserva los datos "requeridos"; cero absoluto solo existe en Enterprise.
+> 要求 Windows 尽量少发送数据。在家庭版和专业版中，Microsoft 仍保留“必需”数据；只有企业版才能完全归零。
+
+< Apagar el servicio de telemetría
+> 关闭遥测服务
+
+< Desactiva "Experiencias del usuario y telemetría asociadas" (DiagTrack).
+> 停用“已连接的用户体验和遥测”(DiagTrack)。
+
+< Apagar tareas de recolección
+> 关闭数据收集任务
+
+< Desactiva las tareas programadas que inventarían tu equipo y lo reportan. También suelen causar disco al 100 % en equipos lentos.
+> 停用清点并上报你电脑情况的计划任务。它们也常导致慢速电脑磁盘占用 100%。
+
+< Quitar el ID de publicidad
+> 移除广告 ID
+
+< Las apps ya no pueden usar un identificador único para seguirte.
+> 应用不能再用唯一标识符跟踪你。
+
+< Sin anuncios según tus datos de diagnóstico
+> 不根据诊断数据显示广告
+
+< Windows deja de usar tu diagnóstico para sugerirte productos.
+> Windows 不再用你的诊断数据推荐产品。
+
+< No guardar historial de actividad
+> 不保存活动历史
+
+< Windows no registra ni sube qué apps y documentos abres.
+> Windows 不记录也不上传你打开的应用和文档。
+
+< Sin reconocimiento de voz en la nube
+> 关闭联机语音识别
+
+< Tu voz no se envía a Microsoft. El dictado con Win+H deja de funcionar.
+> 你的声音不会发送给 Microsoft。Win+H 听写将无法使用。
+
+< No aprender de lo que escribes
+> 不从你的输入中学习
+
+< Desactiva la recolección de escritura, entrada de lápiz y contactos.
+> 关闭对键入、手写笔输入和联系人的收集。
+
+< No pedir tu opinión
+> 不询问你的意见
+
+< Windows deja de mostrar encuestas y solicitudes de comentarios.
+> Windows 不再显示调查和反馈请求。
+
+< Búsqueda sin Bing
+> 搜索不带必应
+
+< Al buscar en Inicio aparecen solo tus cosas, no resultados web. Además se siente más rápido.
+> 在“开始”中搜索时只显示你自己的内容，没有网页结果，也感觉更快。
+
+< Desactivar Copilot integrado
+> 关闭内置 Copilot
+
+< Quita el botón y la integración del sistema. La app Copilot se desinstala aparte, en Apps.
+> 移除按钮和系统集成。Copilot 应用需在“应用”中另行卸载。
+
+< Bloquear Recall y Click to Do
+> 阻止 Recall 和 Click to Do
+
+< Impide las capturas periódicas de pantalla con IA. Solo existe en equipos Copilot+, pero queda bloqueado por si llega.
+> 防止 AI 定期截取屏幕。仅存在于 Copilot+ 电脑，但先行阻止以防将来出现。
+
+< Sin apps instaladas a escondidas
+> 不偷偷安装应用
+
+< Evita que Windows instale juegos y apps promocionales por su cuenta.
+> 防止 Windows 自行安装推广游戏和应用。
+
+< Sin consejos ni sugerencias
+> 没有提示和建议
+
+< Apaga las notificaciones de "consejos" y las sugerencias dentro de Configuración.
+> 关闭“提示”通知以及“设置”中的建议。
+
+< Sin "termina de configurar tu equipo"
+> 不再“完成设备设置”
+
+< Quita la pantalla que insiste con Microsoft 365, OneDrive y Edge después de actualizar.
+> 去掉更新后推销 Microsoft 365、OneDrive 和 Edge 的界面。
+
+< Pantalla de bloqueo sin avisos
+> 锁屏不显示通知内容
+
+< Mantiene la foto, pero sin textos ni promociones encima.
+> 保留图片，但上面没有文字和推广。
+
+< Explorador sin publicidad
+> 资源管理器无广告
+
+< Quita los avisos de OneDrive y Microsoft 365 dentro del Explorador.
+> 移除资源管理器中的 OneDrive 和 Microsoft 365 提示。
+
+< Menú Inicio sin recomendaciones promocionales
+> “开始”菜单无推广内容
+
+< Quita las apps sugeridas y los avisos de cuenta Microsoft.
+> 移除推荐的应用和 Microsoft 账户提示。
+
+< No mostrar tu lista de idiomas a sitios web
+> 不向网站透露你的语言列表
+
+< Un dato menos para identificarte en internet.
+> 网上又少了一项可以识别你的信息。
+
+< No compartir actualizaciones con otros equipos
+> 不与其他电脑共享更新
+
+< Windows deja de usar tu conexión para repartir actualizaciones a otros PC.
+> Windows 不再用你的网络向其他电脑分发更新。
+
+< Desactivar Asistencia remota
+> 关闭远程协助
+
+< Cierra una puerta de acceso antigua que casi nadie usa. No afecta a AnyDesk ni a Escritorio remoto.
+> 关闭一个几乎没人用的旧入口。不影响 AnyDesk 或远程桌面。
+
+< Reducir telemetría de Office
+> 减少 Office 遥测
+
+< Office deja de enviar datos de diagnóstico opcionales y requeridos.
+> Office 不再发送可选和必需的诊断数据。
+
+< Edge sin extras
+> 精简 Edge
+
+< Quita compras, recompensas, noticias, recomendaciones y diagnóstico de Edge. Edge mostrará "administrado por tu organización": es normal.
+> 移除 Edge 的购物、奖励、新闻、推荐和诊断。Edge 会显示“由你的组织管理”:这是正常的。
+
+< Bloc de notas sin IA
+> 记事本不带 AI
+
+< Quita el botón de Copilot del Bloc de notas.
+> 移除记事本中的 Copilot 按钮。
+
+< Paint sin IA
+> 画图不带 AI
+
+< No enviar informes de errores
+> 不发送错误报告
+
+< Windows deja de reportar los programas que fallan. A Microsoft le será más difícil detectar y corregir esa falla.
+> Windows 不再上报崩溃的程序。Microsoft 将更难发现并修复该问题。
+
+< Bloquear la ubicación
+> 阻止定位
+
+< Ninguna app podrá ubicarte. Deja de funcionar "Encontrar mi dispositivo": piénsalo bien si es una laptop.
+> 任何应用都无法获取你的位置。“查找我的设备”将失效：如果是笔记本，请慎重考虑。
+
+< No contar qué apps abres
+> 不统计你打开的应用
+
+< Se pierden las listas de "más usadas" y el historial de Ejecutar.
+> 将失去“最常用”列表和“运行”历史记录。
+
+< Modo Juego activado
+> 开启游戏模式
+
+< Prioriza el juego en primer plano y frena tareas de fondo mientras juegas.
+> 优先处理前台游戏，并在你玩游戏时抑制后台任务。
+
+< Quitar la espera artificial al iniciar
+> 去掉人为的启动等待
+
+< Windows demora a propósito tus programas de inicio; esto elimina esa pausa. Mejor no, si tienes disco mecánico.
+> Windows 会故意延迟你的启动程序；此项去掉该停顿。如果使用机械硬盘，最好不要开启。
+
+< Menús que abren más rápido
+> 菜单打开更快
+
+< Windows espera casi medio segundo antes de abrir un submenú. Esto acorta esa espera de 400 a 100 milisegundos.
+> Windows 在打开子菜单前会等待近半秒。此项把等待从 400 毫秒缩短到 100 毫秒。
+
+< Apagar grabación de juegos en segundo plano
+> 关闭后台游戏录制
+
+< Libera GPU y RAM. Pierdes los clips con Win+Alt+G de Xbox Game Bar.
+> 释放显卡和内存。将失去 Xbox Game Bar 的 Win+Alt+G 回放片段。
+
+< Apps de la Store sin segundo plano
+> 应用商店应用不在后台运行
+
+< Útil con 8 GB de RAM. Correo, WhatsApp y Alarmas pueden dejar de avisarte si están cerradas.
+> 8 GB 内存时有用。邮件、WhatsApp 和闹钟在关闭时可能不再提醒你。
+
+< Sin transparencias
+> 关闭透明效果
+
+< Alivia la gráfica integrada.
+> 减轻集成显卡的负担。
+
+< Sin animaciones de ventanas
+> 关闭窗口动画
+
+< Todo aparece de golpe: se siente más rápido en equipos modestos.
+> 一切立即出现：在配置较低的电脑上感觉更快。
+
+< Programación de GPU por hardware
+> 硬件加速 GPU 调度
+
+< Requisito para DLSS Frame Generation. En gráficas antiguas puede no cambiar nada o empeorar.
+> DLSS 帧生成的必要条件。在旧显卡上可能没有变化，甚至更差。
+
+< Mouse sin aceleración
+> 关闭鼠标加速
+
+< El puntero se mueve siempre igual para la misma distancia. Preferible para juegos de disparos.
+> 移动同样的距离，指针总是走同样远。更适合射击游戏。
+
+< Apagado completo de verdad
+> 真正的完全关机
+
+< Desactiva el Inicio rápido. Arregla equipos que se despiertan solos o periféricos que fallan; el encendido tarda un poco más.
+> 关闭快速启动。可解决电脑自行唤醒或外设异常的问题；开机会稍慢一些。
+
+< Mapas sin conexión solo cuando los uses
+> 离线地图仅在使用时运行
+
+< Deja en manual el servicio que actualiza mapas descargados. Casi nadie los usa en un PC.
+> 将更新已下载地图的服务设为手动。几乎没人在电脑上使用它。
+
+< Agrupar los servicios de Windows
+> 合并 Windows 服务
+
+< Verás muchos menos procesos "svchost" y se libera algo de RAM. Es más orden que velocidad: no sube los FPS.
+> “svchost”进程会少很多，并释放一些内存。更多是为了整洁而非速度：不会提高 FPS。
+
+< Apagar el servicio de impresión
+> 关闭打印服务
+
+< Solo si nunca imprimes desde este PC. También deja de funcionar "Imprimir en PDF".
+> 仅当你从不用此电脑打印时。“打印到 PDF”也会失效。
+
+< Eliminar la hibernación
+> 移除休眠
+
+< Recupera varios GB en C:. No lo uses en una laptop: con batería agotada perderías lo que tenías abierto.
+> 可在 C: 回收数 GB。不要在笔记本上使用：电池耗尽时会丢失未保存的内容。
+
+< Apagar el indexado de búsqueda
+> 关闭搜索索引
+
+< Solo si tienes disco duro mecánico y siempre está al 100 %. Las búsquedas de archivos quedan mucho más lentas.
+> 仅当使用机械硬盘且总是占用 100% 时。文件搜索会慢很多。
+
+< Mostrar extensiones de archivo
+> 显示文件扩展名
+
+< Ves si algo es .pdf o .pdf.exe. También es una medida de seguridad.
+> 能看出文件是 .pdf 还是 .pdf.exe。这也是一项安全措施。
+
+< Explorador abre en "Este equipo"
+> 资源管理器打开“此电脑”
+
+< En vez de Inicio o Acceso rápido.
+> 而不是主页或快速访问。
+
+< Clic derecho en una app bloqueada y la cierras ahí mismo, sin Administrador de tareas.
+> 右键点击卡住的应用即可当场关闭，无需任务管理器。
+
+< Quitar Widgets
+> 移除小组件
+
+< Quita el clima y las noticias de la barra, junto con sus procesos.
+> 从任务栏移除天气和新闻及其进程。
+
+< Quitar Noticias e intereses
+> 移除“资讯和兴趣”
+
+< Quita el clima y las noticias de la barra.
+> 从任务栏移除天气和新闻。
+
+< Sin aviso de Teclas especiales
+> 不显示粘滞键提示
+
+< Presionar Shift cinco veces ya no abre el cuadro que te saca del juego.
+> 连按五次 Shift 不再弹出让你退出游戏的窗口。
+
+< Tema oscuro
+> 深色主题
+
+< Para Windows y las apps que lo respetan.
+> 适用于 Windows 和支持它的应用。
+
+< Menú contextual clásico
+> 经典右键菜单
+
+< El clic derecho muestra todo de una vez, sin "Mostrar más opciones".
+> 右键点击直接显示全部内容，无需“显示更多选项”。
+
+< Barra de tareas a la izquierda
+> 任务栏靠左
+
+< Inicio vuelve a la esquina.
+> “开始”回到角落。
+
+< Ocultar búsqueda de la barra
+> 隐藏任务栏搜索
+
+< Sigues buscando con la tecla Windows.
+> 仍可用 Windows 键搜索。
+
+< Ocultar Vista de tareas
+> 隐藏任务视图
+
+< Win+Tab sigue funcionando.
+> Win+Tab 仍然有效。
+
+< Reloj con segundos
+> 时钟显示秒
+
+< Gasta un poco más de batería.
+> 会多耗一点电。
+
+< Mostrar archivos ocultos
+> 显示隐藏文件
+
+< Verás AppData, .git y similares.
+> 你会看到 AppData、.git 等。
+
+< Explorador en vista compacta
+> 资源管理器紧凑视图
+
+< Menos espacio entre archivos.
+> 文件之间的间距更小。
+
+< Ocultar Galería e Inicio del Explorador
+> 隐藏资源管理器的图库和主页
+
+< Panel izquierdo más limpio.
+> 左侧面板更简洁。
+
+< Inicio con más anclados
+> “开始”显示更多固定项
+
+< Reduce "Recomendaciones" y deja más espacio a tus apps.
+> 缩小“推荐”区域，为应用留出更多空间。
+
+< No bajar el volumen durante las llamadas
+> 通话时不降低音量
+
+< Windows baja la música y el juego cuando detecta una llamada. Esto lo evita.
+> Windows 检测到通话时会调低音乐和游戏声音。此项可避免。
+
+< Sin sonido al encender
+> 开机无声音
+
+< Windows deja de sonar cada vez que enciendes el PC.
+> 每次开机时 Windows 不再播放声音。
+
+< Fondo de pantalla sin compresión
+> 壁纸不压缩
+
+< Windows comprime los JPG al 85 %. Se nota al volver a poner el fondo.
+> Windows 会把 JPG 压缩到 85%。重新设置壁纸后可见效果。
+
+< Bloq Num encendido al iniciar
+> 开机时开启 Num Lock
+
+< También en la pantalla de contraseña.
+> 密码界面也适用。
+
+< Avisar antes de instalar actualizaciones
+> 安装更新前先通知
+
+< Windows descarga las actualizaciones y te avisa; tú decides cuándo instalarlas. No las dejes para siempre: traen parches de seguridad.
+> Windows 下载更新并通知你，由你决定何时安装。不要一直拖延：更新包含安全补丁。
+
+< Actualizaciones con calma
+> 稳妥更新
+
+< Parches de seguridad 4 días después y versiones nuevas un año después: otros se topan antes con los errores. En Windows Home no tiene efecto.
+> 安全补丁延后 4 天，新版本延后一年：让别人先遇到问题。在 Windows 家庭版中无效。
+
+< Drivers fuera de Windows Update
+> Windows 更新不包含驱动
+
+< Evita que Windows reemplace tu driver de NVIDIA o AMD. Tendrás que actualizarlos tú.
+> 防止 Windows 替换你的 NVIDIA 或 AMD 驱动。需要你自己更新。
+
+< Bloquear apps automáticas de fabricantes
+> 阻止厂商应用自动安装
+
+< Windows no descarga por su cuenta los programas de tu mouse, impresora o teclado.
+> Windows 不会自行下载鼠标、打印机或键盘的软件。
+
+< Bloquear software incrustado en la BIOS
+> 阻止 BIOS 内置软件
+
+< Impide que la placa o la laptop reinstale programas del fabricante después de formatear.
+> 防止主板或笔记本在重装系统后重新安装厂商程序。
+
+< Permitir rutas de más de 260 caracteres
+> 允许超过 260 个字符的路径
+
+< Útil con Python, Git o Node en carpetas profundas. Solo sirve en programas que lo soportan.
+> 在很深的文件夹中使用 Python、Git 或 Node 时有用。仅对支持的程序有效。
+
+< Pantalla azul con detalles técnicos
+> 蓝屏显示技术细节
+
+< Muestra los parámetros del error, no solo la carita triste.
+> 显示错误参数，而不只是哭脸。
+
+< Mensajes detallados al encender y apagar
+> 开关机显示详细信息
+
+< Dice qué está haciendo en vez de "Espere…". Sirve para encontrar qué demora.
+> 显示正在做什么，而不是“请稍候…”。有助于找出拖慢的原因。
+
+< Preferir IPv4 sobre IPv6
+> 优先使用 IPv4
+
+< Solo si tu conexión tiene IPv6 defectuoso (páginas que tardan en empezar a cargar). No lo desactiva.
+> 仅当你的网络 IPv6 有问题（网页很久才开始加载）时。不会关闭 IPv6。
+
+< Privacidad, menos ruido y mejoras que no rompen nada.
+> 保护隐私、减少干扰，改进而不破坏任何功能。
+
+< Pierdes el dictado por voz, los Widgets y los resultados web de Inicio.
+> 将失去语音听写、小组件和“开始”中的网页结果。
+
+< PC modesto
+> 低配电脑
+
+< Para 8 GB de RAM o menos: lo recomendado, con menos efectos y menos apps de fondo.
+> 适合 8 GB 或更少内存：推荐项，外加更少的特效和后台应用。
+
+< Pierdes también transparencias, animaciones y avisos de apps de la Store cerradas.
+> 还会失去透明效果、动画，以及已关闭的应用商店应用的通知。
+
+< Gamer
+> 游戏玩家
+
+< Lo recomendado, sin grabación de fondo y con la GPU organizando su propio trabajo.
+> 推荐项，外加关闭后台录制，并让显卡自行调度任务。
+
+< Máxima privacidad
+> 最大隐私
+
+< Todo lo que limita telemetría, anuncios, IA y rastreo. No toca apariencia ni rendimiento.
+> 所有限制遥测、广告、AI 和跟踪的项目。不改变外观和性能。
+
+< Pierdes la ubicación, Encontrar mi dispositivo y la lista de apps más usadas.
+> 将失去定位、“查找我的设备”和最常用应用列表。
+
+< Sin IA
+> 无 AI
+
+< Menos procesos
+> 更少进程
+
+< Solo apaga lo que trabaja de fondo sin que lo pidas: telemetría, Widgets, Edge y apps de la Store.
+> 只关闭未经你要求就在后台运行的内容：遥测、小组件、Edge 和应用商店应用。
+
+< Libera algo de RAM. No sube los FPS por sí solo.
+> 释放一些内存，本身不会提高 FPS。
+
+< Navegadores
+> 浏览器
+
+< Comunicación
+> 通讯
+
+< Estudio y documentos
+> 学习和文档
+
+< Desarrollo
+> 开发
+
+< Multimedia
+> 多媒体
+
+< Juegos
+> 游戏
+
+< Utilidades
+> 实用工具
+
+< Diagnóstico y hardware
+> 诊断和硬件
+
+< Componentes
+> 组件
+
+< El asistente de IA de Microsoft.
+> Microsoft 的 AI 助手。
+
+< Centro de opiniones
+> 反馈中心
+
+< Para enviar comentarios a Microsoft.
+> 用于向 Microsoft 发送反馈。
+
+< Obtener ayuda
+> 获取帮助
+
+< Ayuda oficial de Microsoft. Algunos solucionadores de problemas la abren.
+> Microsoft 官方帮助。部分疑难解答会打开它。
+
+< Noticias (Bing)
+> 新闻（必应）
+
+< Portal de noticias.
+> 新闻门户。
+
+< El Tiempo (Bing)
+> 天气（必应）
+
+< El pronóstico del tiempo.
+> 天气预报。
+
+< Búsqueda de Bing
+> 必应搜索
+
+< Agrega Bing a la búsqueda de Windows.
+> 在 Windows 搜索中加入必应。
+
+< Solitario
+> 纸牌
+
+< Juegos de cartas. Trae publicidad.
+> 纸牌游戏，带广告。
+
+< Acceso a Office en la web. No borra Word ni Excel.
+> 网页版 Office 入口。不会删除 Word 或 Excel。
+
+< Editor de video simple.
+> 简单的视频编辑器。
+
+< Panel para programadores.
+> 面向程序员的面板。
+
+< Automatiza tareas repetitivas.
+> 自动执行重复任务。
+
+< Películas y TV
+> 电影和电视
+
+< Reproductor de video antiguo.
+> 旧版视频播放器。
+
+< Noticias para Widgets. Alimenta las noticias de Widgets.
+> 小组件的新闻。为小组件提供新闻内容。
+
+< Outlook nuevo
+> 新版 Outlook
+
+< Correo y calendario.
+> 邮件和日历。
+
+< Reuniones y chat.
+> 会议和聊天。
+
+< Listas de tareas.
+> 任务列表。
+
+< Notas rápidas
+> 便笺
+
+< Notas adhesivas en el escritorio. Respalda tus notas antes.
+> 桌面上的便签。请先备份你的笔记。
+
+< Enlace móvil
+> 手机连接
+
+< Conecta tu teléfono: mensajes, fotos y llamadas.
+> 连接你的手机：短信、照片和通话。
+
+< Dispositivos móviles
+> 移动设备
+
+< Complemento de Enlace móvil.
+> “手机连接”的附加组件。
+
+< Asistencia rápida
+> 快速助手
+
+< Deja que otra persona te ayude a distancia.
+> 让别人远程帮助你。
+
+< Grabadora de sonidos
+> 录音机
+
+< Graba con el micrófono.
+> 用麦克风录音。
+
+< Alarmas, cronómetro y temporizador.
+> 闹钟、秒表和计时器。
+
+< Cámara
+> 相机
+
+< Usa la webcam.
+> 使用摄像头。
+
+< Tienda y juegos de Xbox. Necesaria para Game Pass.
+> Xbox 商店和游戏。Game Pass 需要它。
+
+< Panel de Win+G: grabar y ver rendimiento. Sin ella, Win+G muestra un aviso.
+> Win+G 面板：录制和查看性能。没有它时，Win+G 会显示提示。
+
+< Windows guarda miles de sus opciones en una base de datos interna llamada registro. Es como una libreta gigante: cada línea tiene una ubicación, un nombre y un valor. Windows y los programas leen esas líneas y actúan según lo que dicen. Muchas no tienen botón en Configuración, pero existen igual.\n\nNítido anota el valor que tienes, escribe uno nuevo y listo: no instala nada ni modifica archivos de Windows. Por eso se puede deshacer, basta con volver a escribir lo que decía antes.
+> Windows 把成千上万的选项保存在一个叫做注册表的内部数据库里。它就像一本巨大的笔记本：每一行都有位置、名称和值。Windows 和程序会读取这些行并据此工作。其中许多在“设置”里没有按钮，但确实存在。\n\nNítido 记下你现有的值，写入新值，仅此而已：不安装任何东西，也不修改 Windows 文件。所以可以撤销，只要写回原来的内容即可。
+
+< Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
+> 更改分三类。注册表值是一个选项。服务是没有窗口、由 Windows 在后台保持运行的程序。计划任务是 Windows 每隔一段时间自动执行的操作。如果路径中有“Policies”，那就是策略：与企业管理电脑所用的机制相同，优先于“设置”中的选项。
+
+< Las partes de Windows que reportan datos consultan primero este valor para saber cuánto pueden enviar. El 0 pide el nivel más bajo. Windows Home y Pro no aceptan el cero total y lo tratan como "solo lo requerido": datos del equipo, versión y errores básicos.
+> Windows 中负责上报数据的部分会先读取这个值，确定可以发送多少。0 表示最低级别。家庭版和专业版不接受完全为零，会按“仅必需”处理：设备信息、版本和基本错误。
+
+< Nada en el día a día. Se envían menos datos y en Configuración esa opción aparecerá administrada.
+> 日常使用没有变化。发送的数据更少，“设置”中该选项会显示为受管理。
+
+< DiagTrack es el programa de fondo que junta los datos de diagnóstico, los empaqueta y los envía a Microsoft. Cada servicio tiene un número que dice cómo arranca: 2 es automático y 4 es desactivado. Al ponerlo en 4, Windows ya no lo inicia.
+> DiagTrack 是在后台收集诊断数据、打包并发送给 Microsoft 的程序。每个服务都有一个数字表示启动方式：2 为自动，4 为禁用。设为 4 后，Windows 不再启动它。
+
+< Un proceso menos y algo menos de uso de disco y red. No esperes un salto de velocidad.
+> 少一个进程，磁盘和网络占用也略少。不要期待速度大幅提升。
+
+< Son tareas que Windows ejecuta por su cuenta cuando el PC está quieto. Una recorre tus programas y drivers para ver si sirven en la próxima versión de Windows y otra envía estadísticas de uso. Apagarlas es como quitar esas citas del calendario: el programa sigue ahí, pero nadie lo llama.
+> 这些是电脑空闲时 Windows 自行执行的任务。其中一个会检查你的程序和驱动是否适用于下一版 Windows，另一个发送使用统计。关闭它们就像从日历上取消约会：程序还在，但没人叫它。
+
+< En un disco mecánico se puede notar, porque leían muchos archivos. En un SSD, casi nada. Windows podría tardar más en ofrecerte la próxima versión.
+> 在机械硬盘上可能会有感觉，因为它们会读取很多文件。在固态硬盘上几乎没有差别。Windows 可能会更晚向你提供下一个版本。
+
+< Windows crea un código único para tu usuario. Si dos apps lo leen, sus redes de publicidad saben que eres la misma persona y juntan lo que hiciste en ambas. Con el valor en 0, Windows no les entrega ese código.
+> Windows 会为你的用户创建一个唯一代码。如果两个应用读取它，它们的广告网络就知道你是同一个人，并把你在两边的行为合并起来。设为 0 后，Windows 不再提供这个代码。
+
+< Verás la misma cantidad de anuncios, pero menos personalizados. No afecta a los anuncios del navegador, que usan otros métodos.
+> 广告数量不变，只是个性化程度降低。不影响浏览器中的广告，它们用的是其他方法。
+
+< Microsoft puede usar tus datos de diagnóstico para decidir qué sugerirte. Este permiso conecta ambas cosas y aquí se corta: los datos dejan de usarse para eso.
+> Microsoft 可以用你的诊断数据决定向你推荐什么。这个权限把两者联系起来，在这里被切断：数据不再用于此目的。
+
+< Menos sugerencias a la medida. Nada más cambia.
+> 量身定制的建议变少，其他没有变化。
+
+< Windows puede llevar una lista de apps, archivos y sitios que abriste para mostrártela en tus otros equipos. Son dos permisos: uno para anotar y otro para subirlo a tu cuenta. Se apagan los dos.
+> Windows 可以记录你打开的应用、文件和网站，以便在你的其他设备上显示。有两个权限：一个用于记录，一个用于上传到你的账户。两个都会关闭。
+
+< Nada si no usabas esa función, que Microsoft fue retirando. Los archivos recientes del Explorador siguen igual.
+> 如果你没用过该功能就没有影响，Microsoft 也在逐步淘汰它。资源管理器中的最近文件不变。
+
+< Para reconocer mejor lo que dices, Windows graba el audio y lo procesa en servidores de Microsoft. Ese permiso queda en "no aceptado", así que el audio no sale por esta vía.
+> 为了更好地识别你说的话，Windows 会录音并在 Microsoft 的服务器上处理。该权限会设为“未接受”，因此音频不会通过此途径外传。
+
+< Deja de funcionar el dictado de Win+H. El micrófono sigue normal en Zoom, Discord y juegos.
+> Win+H 听写将无法使用。麦克风在 Zoom、Discord 和游戏中照常工作。
+
+< Windows arma un diccionario personal mirando lo que escribes y tus contactos, para adivinar la próxima palabra. Los valores "Restrict" en 1 le prohíben juntar texto y trazos nuevos, y "HarvestContacts" en 0 le impide leer tus contactos.
+> Windows 会根据你输入的内容和联系人建立个人词典，用来猜测下一个词。“Restrict”值设为 1 禁止收集新的文字和笔迹，“HarvestContacts”设为 0 阻止读取你的联系人。
+
+< Las sugerencias del teclado en pantalla serán menos personales. Con teclado físico no notas nada.
+> 屏幕键盘的建议会不那么个性化。使用实体键盘时没有任何感觉。
+
+< Windows revisa cuántas veces puede pedirte opinión en un período. Al dejar esa cuota en 0, nunca le toca preguntar.
+> Windows 会检查在一段时间内可以询问你意见的次数。把配额设为 0，就永远轮不到它询问。
+
+< Desaparecen avisos del tipo "¿qué tan probable es que recomiendes Windows?".
+> 不再出现“你有多大可能推荐 Windows?”之类的提示。
+
+< Cada letra que escribes en la búsqueda de Inicio se envía a Bing para traer resultados web, y el panel espera esa respuesta. Los dos valores le dicen al buscador que se quede solo con lo que hay en tu PC.
+> 你在“开始”搜索中输入的每个字母都会发送给必应以获取网页结果，面板还要等待回应。这两个值让搜索只使用你电脑上的内容。
+
+< Este sí se nota: resultados más rápidos y sin páginas web que no pediste. Pierdes el clima y las cuentas rápidas que respondía Bing.
+> 这一项能明显感觉到：结果更快，也没有你不想要的网页。将失去必应提供的天气和快速计算。
+
+< Una directiva le dice a Windows que no cargue su panel de Copilot, y el otro valor esconde el botón. En versiones nuevas Copilot pasó a ser una app común, y a esa la directiva no siempre le hace efecto.
+> 一条策略让 Windows 不加载 Copilot 面板，另一个值隐藏按钮。在较新的版本中 Copilot 成了普通应用，策略不一定对它有效。
+
+< Se va el botón. Si la app sigue ahí, quítala en Apps > Quitar apps de Windows.
+> 按钮会消失。如果应用仍在，请到 应用 > 移除 Windows 应用 中移除。
+
+< Recall toma fotos de tu pantalla cada pocos segundos y las indexa con IA para que después busques lo que viste. Tres directivas lo bloquean: una impide guardar las capturas, otra no deja activar la función y la tercera apaga Click to Do, que analiza lo que hay en pantalla.
+> Recall 每隔几秒截取一次屏幕，并用 AI 建立索引，方便你以后查找看过的内容。三条策略阻止它：一条禁止保存快照，一条不允许开启该功能，第三条关闭会分析屏幕内容的 Click to Do。
+
+< Hoy, nada: solo funciona en laptops Copilot+ con un chip especial. Es una precaución.
+> 目前没有影响：它只在带有特殊芯片的 Copilot+ 笔记本上运行。这是预防措施。
+
+< Windows tiene un "entregador de contenido" que descarga apps promocionales y pone sus íconos en Inicio. Estos valores son sus permisos, y en 0 deja de instalar cosas nuevas.
+> Windows 有一个“内容分发”组件，会下载推广应用并把图标放进“开始”。这些值就是它的权限，设为 0 后不再安装新内容。
+
+< No aparecerán juegos ni apps que no instalaste. Las que ya llegaron se quitan en Apps.
+> 不会再出现你没安装过的游戏和应用。已有的可在“应用”中移除。
+
+< El mismo entregador de contenido tiene canales numerados. Los que se apagan aquí son los de consejos en notificaciones y las sugerencias que aparecen dentro de Configuración.
+> 同一个内容分发组件有编号的频道。这里关闭的是通知中的提示和“设置”中的建议。
+
+< Menos notificaciones inútiles. Se nota a los pocos días.
+> 无用的通知变少，几天内就能感觉到。
+
+< Después de algunas actualizaciones, Windows revisa dos permisos y, si están en 1, te muestra a pantalla completa la invitación a configurar OneDrive, Microsoft 365 y Edge. En 0, se salta ese paso.
+> 某些更新之后，Windows 会检查两个权限，如果为 1，就全屏邀请你设置 OneDrive、Microsoft 365 和 Edge。设为 0 则跳过这一步。
+
+< No más pantalla azul de "terminemos de configurar" justo cuando ibas a usar el PC.
+> 正要用电脑时，不再出现“让我们完成设置”的界面。
+
+< La pantalla de bloqueo carga una foto y, encima, una capa de texto con datos y promociones. Se apaga solo esa capa.
+> 锁屏会加载一张图片，并在上面叠加一层资讯和推广文字。这里只关闭那一层。
+
+< La foto se mantiene, sin textos encima.
+> 图片保留，上面没有文字。
+
+< OneDrive y otros servicios de nube pueden poner avisos dentro del Explorador, y Microsoft usa ese espacio para ofrecer suscripciones. El valor en 0 cierra ese espacio.
+> OneDrive 等云服务可以在资源管理器中显示提示，Microsoft 用这个位置推销订阅。设为 0 会关闭这个位置。
+
+< Sin franjas de publicidad en tus carpetas. También se ocultan avisos de sincronización legítimos, pero OneDrive sigue funcionando.
+> 文件夹中不再有广告横幅。正常的同步提示也会隐藏，但 OneDrive 仍可使用。
+
+< El menú Inicio reserva espacio para apps recomendadas de la Store y avisos de tu cuenta Microsoft. Son dos permisos separados, y se apagan ambos.
+> “开始”菜单为推荐的应用商店应用和 Microsoft 账户提示预留了位置。这是两个独立的权限，两个都会关闭。
+
+< Inicio muestra solo tus archivos y apps recientes.
+> “开始”只显示你最近的文件和应用。
+
+< Windows puede entregar a los sitios la lista de idiomas que tienes instalados. Sirve para mostrarte la página en tu idioma, pero sumado a otros datos ayuda a reconocer tu PC entre miles.
+> Windows 可以把你安装的语言列表提供给网站。本意是用你的语言显示网页，但与其他信息结合后，有助于从成千上万台电脑中认出你的电脑。
+
+< Casi nada: tu navegador maneja su propia lista de idiomas.
+> 几乎没有：浏览器使用自己的语言列表。
+
+< Para ahorrar ancho de banda, Windows puede descargar actualizaciones desde otros PC y también repartir las que ya tienes. Según tu versión, eso ocurre solo dentro de tu red o también con equipos de internet. El modo 0 significa descargar solo desde los servidores de Microsoft, sin compartir.
+> 为节省带宽，Windows 可以从其他电脑下载更新，也会分发你已有的更新。视版本而定，这只在你的网络内进行，或也与互联网上的电脑进行。模式 0 表示只从 Microsoft 服务器下载，不共享。
+
+< Tu conexión no se usa para subir actualizaciones. Si tienes varios PC en casa, cada uno descarga lo suyo.
+> 你的网络不会用来上传更新。如果家里有多台电脑，每台会各自下载。
+
+< Asistencia remota deja que otra persona vea y controle tu PC si la invitas. Al ponerlo en 0, Windows rechaza esas invitaciones.
+> 远程协助允许你邀请的人查看并控制你的电脑。设为 0 后，Windows 会拒绝这些邀请。
+
+< Nada, salvo que la uses. AnyDesk, Parsec y Escritorio remoto son otra cosa y siguen igual.
+> 除非你使用它，否则没有影响。AnyDesk、Parsec 和远程桌面是另外的东西，不受影响。
+
+< Word, Excel y las demás apps de Office leen esta directiva antes de enviar datos de uso. Hay tres niveles: 1 envía lo requerido, 2 agrega lo opcional y 3 no envía ninguno de los dos.
+> Word、Excel 等 Office 应用在发送使用数据前会读取这条策略。共三个级别：1 发送必需数据，2 加上可选数据，3 两者都不发送。
+
+< Nada en el uso diario. Office aún se conecta para validar tu licencia y usar OneDrive.
+> 日常使用没有变化。Office 仍会联网验证许可证和使用 OneDrive。
+
+< Edge revisa una carpeta de directivas al abrirse, la misma que usan las empresas. Cada valor apaga una función: compras, puntos, recomendaciones y diagnóstico. Además se apagan dos que lo mantienen vivo cuando está cerrado: el arranque anticipado y las tareas de fondo.
+> Edge 打开时会检查一个策略文件夹，与企业使用的相同。每个值关闭一项功能：购物、积分、推荐和诊断。另外还关闭两项让它在关闭后仍保持运行的功能：提前启动和后台任务。
+
+< Edge más limpio y sin procesos cuando no lo usas, lo que ayuda con poca RAM. Tardará un poco más en abrir la primera vez y dirá que está administrado por una organización. Esa organización eres tú.
+> Edge 更简洁，不使用时没有进程，内存较少时很有帮助。首次打开会稍慢，并显示由组织管理。那个组织就是你。
+
+< El Bloc de notas consulta esta directiva al abrirse. Si está en 1, no carga sus funciones de IA.
+> 记事本打开时会检查这条策略。如果为 1，就不加载 AI 功能。
+
+< Desaparece el botón de Copilot del Bloc de notas.
+> 记事本中的 Copilot 按钮会消失。
+
+< Desaparecen esos botones de Paint. Dibujar, recortar y editar sigue igual.
+> 画图中的这些按钮会消失。绘制、裁剪和编辑不变。
+
+< Cuando un programa se cae, Windows arma un informe con lo que estaba haciendo y lo envía a Microsoft para buscar una solución. En 1, ese informe no se envía.
+> 程序崩溃时，Windows 会生成一份当时情况的报告并发送给 Microsoft 以寻找解决办法。设为 1 后不再发送。
+
+< Después de una falla el programa se cierra más rápido. A cambio, si algo falla seguido tendrás menos pistas.
+> 崩溃后程序关闭得更快。代价是如果某个问题反复出现，你掌握的线索会更少。
+
+< Cada permiso (cámara, micrófono, ubicación) se guarda como "Allow" o "Deny". Este es el permiso general de ubicación para todo el equipo: en "Deny", ninguna app recibe tu posición por Windows.
+> 每个权限（相机、麦克风、位置）都保存为“Allow”或“Deny”。这是整台电脑的总定位权限：设为“Deny”后，任何应用都无法通过 Windows 获取你的位置。
+
+< Mapas y clima te pedirán escribir la ciudad. No podrás encontrar el equipo si se pierde.
+> 地图和天气应用会让你输入城市。设备丢失时将无法查找。
+
+< El Explorador lleva la cuenta de cada programa que abres para ordenar tus "más usadas". En 0, deja de contar.
+> 资源管理器会统计你打开的每个程序，用来排列“最常用”。设为 0 后不再统计。
+
+< Inicio deja de sugerir tus apps frecuentes y Win+R no recuerda lo que escribiste.
+> “开始”不再推荐常用应用，Win+R 也不记得你输入过的内容。
+
+< Cuando Windows detecta un juego en pantalla, le da prioridad en el procesador y evita que Windows Update instale drivers o pida reiniciar en ese momento.
+> Windows 检测到屏幕上有游戏时，会让它优先使用处理器，并防止 Windows 更新在此时安装驱动或要求重启。
+
+< Lo más probable es que ya lo tuvieras activo, porque viene encendido. Ayuda a tener menos tirones si hay cosas corriendo de fondo; no sube los FPS por sí solo.
+> 你很可能本来就已开启，因为它默认开启。后台有程序运行时有助于减少卡顿；本身不会提高 FPS。
+
+< Al entrar a tu sesión, Windows no abre tus programas de inicio de inmediato: espera un tiempo fijo y además que el equipo esté desocupado, para que el escritorio responda primero. Son dos valores, uno para cada espera, y en 0 se las salta.
+> 登录后，Windows 不会立即打开你的启动程序：它会等待固定时间，还要等电脑空闲，让桌面先响应。共两个值，分别对应两种等待，设为 0 就会跳过。
+
+< Tus programas de inicio aparecen antes. El precio es que todo abre a la vez: con poca RAM o disco mecánico, los primeros segundos pueden sentirse más pesados. Microsoft no documenta estos valores, así que una actualización podría dejarlos sin efecto.
+> 启动程序会更早出现。代价是全部同时打开：内存少或使用机械硬盘时，最初几秒可能更慢。Microsoft 没有公开说明这些值，某次更新可能会让它们失效。
+
+< Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
+> 当你把鼠标移到带箭头的选项上（例如桌面的“新建”）,Windows 不会立刻打开子菜单，而是等一下，以防你只是路过。这个等待是一个以毫秒保存的数字，默认 400，接近半秒。Nítido 把它改为 100。电脑并没有变快，只是不再等待。
+
+< Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
+> 经典子菜单出现得更快。Windows 11 的新菜单和现代应用有自己的时间，不会改变。没有设为 0，是因为那样会误开子菜单。
+
+< Xbox Game Bar puede grabar todo el tiempo los últimos segundos de tu partida, por si quieres guardarlos. Eso exige codificar video sin parar. Los dos valores apagan esa captura.
+> Xbox Game Bar 可以持续录制游戏的最后几秒，以便你保存。这需要不停地编码视频。这两个值会关闭该录制。
+
+< Algo menos de carga en juegos, sobre todo en equipos modestos. Si no tenías la grabación de fondo activa, no notarás diferencia.
+> 游戏负担略减，主要体现在低配电脑上。如果本来没有开启后台录制，就不会有差别。
+
+< Las apps de la Store pueden seguir despiertas aunque las cierres, para actualizarse y avisarte. Este interruptor general les quita ese permiso a todas juntas.
+> 应用商店的应用即使关闭后也可以继续运行，以便更新和通知你。这个总开关一次性取消它们的权限。
+
+< Se libera algo de RAM y batería. Pueden dejar de llegar avisos de apps de la Store cerradas. No afecta a programas normales como Chrome o Steam.
+> 释放一些内存和电量。已关闭的应用商店应用可能不再发送通知。不影响 Chrome 或 Steam 等普通程序。
+
+< El efecto de vidrio de la barra y los menús obliga a la gráfica a desenfocar lo que hay detrás cada vez que algo se mueve. En 0, Windows pinta un color sólido.
+> 任务栏和菜单的玻璃效果要求显卡在每次移动时模糊后面的内容。设为 0 后，Windows 使用纯色。
+
+< En una gráfica integrada puede sentirse más fluido. Con una dedicada es solo cuestión de gusto.
+> 在集成显卡上可能更流畅。使用独立显卡时只是个人喜好。
+
+< Al minimizar o abrir una ventana, Windows dibuja una transición de un par de décimas de segundo. Estos valores le dicen que muestre directamente el resultado final.
+> 最小化或打开窗口时，Windows 会播放零点几秒的过渡动画。这些值让它直接显示最终结果。
+
+< Todo se siente más seco e inmediato. No libera recursos importantes: ahorra la espera de ver la animación.
+> 一切显得更干脆、更直接。不会释放多少资源，只是省去观看动画的等待。
+
+< Normalmente el procesador ordena la fila de trabajos que hará la gráfica. Con esto, la gráfica administra su propia fila con un componente dedicado. El valor 2 es encendido y 1 apagado.
+> 通常由处理器安排显卡的任务队列。开启后，显卡用专门的部件管理自己的队列。2 为开启，1 为关闭。
+
+< Suele dar una diferencia mínima en FPS. Se usa sobre todo porque la generación de cuadros de NVIDIA lo exige. Si notas parpadeos o tirones, apágalo.
+> FPS 差别通常很小。主要是因为 NVIDIA 帧生成需要它。如果出现闪烁或卡顿，请关闭。
+
+< Windows mueve el puntero más lejos si mueves el mouse rápido, aunque recorras la misma distancia en la mesa. Los dos umbrales y la velocidad controlan ese efecto; en 0 queda siempre proporcional. Es lo mismo que desmarcar "Mejorar la precisión del puntero".
+> 如果你快速移动鼠标，即使在桌面上移动同样的距离，Windows 也会让指针走得更远。两个阈值和速度控制这种效果；设为 0 后始终成比例。相当于取消勾选“提高指针精确度”。
+
+< Los primeros días se siente raro y quizás tengas que ajustar la velocidad. Después la mano aprende distancias fijas. Muchos juegos ya ignoran la aceleración.
+> 头几天会感觉奇怪，可能需要调整速度。之后手会记住固定的距离。许多游戏本来就忽略加速。
+
+< Con Inicio rápido, apagar el PC no lo apaga del todo: guarda en disco el corazón de Windows y sus drivers, y al encender lo recupera. Por eso un error de driver puede sobrevivir al apagado. En 0, cada encendido empieza desde cero.
+> 使用快速启动时，关机并不会完全关闭电脑：它会把 Windows 核心和驱动保存到磁盘，开机时再恢复。所以驱动错误可能在关机后依然存在。设为 0 后，每次开机都从头开始。
+
+< Encender tarda unos segundos más (poco en SSD). A cambio, apagar arregla lo mismo que reiniciar.
+> 开机多花几秒（固态硬盘上不多）。好处是关机能解决与重启相同的问题。
+
+< MapsBroker es un servicio que mantiene al día los mapas descargados para verlos sin internet. De fábrica se inicia solo; en manual (3), Windows lo abre únicamente si una app lo pide.
+> MapsBroker 是让已下载地图保持最新、以便离线查看的服务。默认自动启动；设为手动（3）后，只有应用请求时 Windows 才会打开它。
+
+< Un servicio menos en segundo plano. Google Maps y otros mapas en el navegador no lo usan.
+> 少一个后台服务。浏览器中的 Google 地图等不使用它。
+
+< Windows mete sus servicios dentro de procesos llamados svchost. Si el PC tiene más de unos 3,5 GB de RAM, le da un proceso propio a casi cada servicio, para que una falla no arrastre a los demás. Este número es ese límite: al subirlo por encima de tu RAM, Windows vuelve a agruparlos.
+> Windows 把服务放在名为 svchost 的进程中。如果电脑内存超过约 3.5 GB，几乎每个服务都会有自己的进程，这样一个出错不会连累其他。这个数字就是那条界限：把它提高到超过你的内存，Windows 就会重新合并它们。
+
+< El Administrador de tareas muestra muchas líneas menos y se recupera algo de RAM. A cambio, si un servicio falla puede arrastrar a los de su grupo, y es más difícil saber cuál consume. Tener menos procesos no hace más rápido al PC por sí solo.
+> 任务管理器中的行数会少很多，并回收一些内存。代价是某个服务出错时可能连累同组的其他服务，也更难看出是谁在占用资源。进程变少本身不会让电脑更快。
+
+< Spooler es el servicio que recibe lo que mandas a imprimir y lo pone en fila. En 4, Windows no lo inicia.
+> Spooler 是接收打印内容并排队的服务。设为 4 后，Windows 不会启动它。
+
+< Un proceso menos y una puerta menos: este servicio ha tenido fallas de seguridad graves. No podrás imprimir, ni en papel ni en PDF, hasta encenderlo de nuevo.
+> 少一个进程，也少一个入口：该服务曾出现严重的安全漏洞。重新开启之前，无法打印到纸张或 PDF。
+
+< Hibernar guarda toda la memoria en el archivo hiberfil.sys, que ocupa espacio en C: aunque no lo uses. El comando de Windows "powercfg /hibernate off" apaga la función y borra ese archivo.
+> 休眠会把全部内存保存到 hiberfil.sys 文件，即使不使用也占用 C: 的空间。Windows 命令“powercfg /hibernate off”会关闭该功能并删除该文件。
+
+< Recuperas varios GB, según cuánta RAM tengas. Desaparecen la opción Hibernar y el Inicio rápido.
+> 根据内存大小可回收数 GB。休眠选项和快速启动会消失。
+
+< Windows Search lee tus archivos poco a poco y arma un índice, como el de un libro, para encontrar cosas al instante. Al desactivar el servicio, ese índice no se actualiza más.
+> Windows Search 会逐步读取你的文件并建立索引，就像书后的索引一样，以便立即找到内容。停用服务后，索引不再更新。
+
+< Alivia un disco mecánico, pero buscar archivos o correos pasa de segundos a minutos. Con SSD no te conviene.
+> 减轻机械硬盘的负担，但搜索文件或邮件会从几秒变成几分钟。使用固态硬盘时不建议。
+
+< El Explorador esconde el final del nombre de los archivos conocidos. Un virus puede llamarse "factura.pdf.exe" y tú verías "factura.pdf". En 0, muestra el nombre completo.
+> 资源管理器会隐藏已知类型文件名的末尾。病毒可以叫“invoice.pdf.exe”，而你只看到“invoice.pdf”。设为 0 后显示完整名称。
+
+< Verás .docx, .pdf o .exe siempre. Al renombrar, cuida no borrar esa parte.
+> 会始终看到 .docx、.pdf 或 .exe。重命名时注意不要删掉这部分。
+
+< Es un número que dice qué abrir con Win+E: 1 es "Este equipo", con tus discos, y 2 es la página de inicio con archivos recientes.
+> 这是一个决定 Win+E 打开什么的数字：1 是“此电脑”，显示你的磁盘；2 是显示最近文件的主页。
+
+< Llegas directo a tus discos y carpetas.
+> 直接进入你的磁盘和文件夹。
+
+< Windows ya trae esta opción, pero escondida entre las de programadores. El valor la hace visible en el menú de clic derecho de la barra.
+> Windows 本来就有这个选项，只是藏在开发者选项里。这个值让它出现在任务栏的右键菜单中。
+
+< Cuando algo se pega: clic derecho en su ícono, "Finalizar tarea". Cierra a la fuerza, así que pierdes lo no guardado.
+> 程序卡住时：右键点击图标，选择“结束任务”。这是强制关闭，未保存的内容会丢失。
+
+< Es una directiva que desactiva el panel de Widgets completo. No solo esconde el botón: Windows deja de cargar los procesos que traen noticias y clima.
+> 这是关闭整个小组件面板的策略。不只是隐藏按钮：Windows 也不再加载提供新闻和天气的进程。
+
+< Se va el clima de la barra y se libera algo de RAM.
+> 任务栏上的天气消失，并释放一些内存。
+
+< Es una directiva que apaga el panel de noticias de Windows 10. Al no estar permitido, la barra no lo carga.
+> 这是关闭 Windows 10 新闻面板的策略。由于不被允许，任务栏不会加载它。
+
+< Las opciones de Teclas especiales se guardan sumadas en un solo número. De fábrica es 510, y dentro de esa suma un 4 significa "activar con Shift cinco veces". 506 es lo mismo sin ese 4.
+> 粘滞键的各个选项合并保存在一个数字里。默认是 510，其中的 4 表示“连按五次 Shift 开启”。506 就是去掉这个 4。
+
+< Puedes presionar Shift muchas veces sin que aparezca el cuadro. Si necesitas la función, sigue en Configuración > Accesibilidad.
+> 可以多次按 Shift 而不会弹出窗口。如果需要该功能，仍可在 设置 > 辅助功能 中找到。
+
+< Hay dos valores: uno para las apps y otro para la barra, Inicio y menús. En 0 significan "no uses el tema claro". Es exactamente lo mismo que elegir Oscuro en Configuración.
+> 共两个值：一个用于应用，另一个用于任务栏、“开始”和菜单。0 表示“不使用浅色主题”。与在“设置”中选择深色完全相同。
+
+< Se ve al momento. Los programas antiguos siguen claros porque no consultan este valor.
+> 立即可见。旧程序仍为浅色，因为它们不读取这个值。
+
+< El menú nuevo de Windows 11 es una pieza con un código propio, el que ves en la ruta. Al registrar ese mismo código vacío en tu usuario, Windows intenta cargar el menú nuevo, no encuentra nada y muestra el clásico, que nunca se fue.
+> Windows 11 的新菜单是一个有自己代码的组件，就是路径中看到的那个。把同样的代码以空值注册到你的用户下，Windows 尝试加载新菜单却什么也找不到，就会显示从未离开的经典菜单。
+
+< El clic derecho trae todo de una vez, igual que en Windows 10. Es un truco no oficial: una actualización podría dejarlo sin efecto, pero no rompe nada.
+> 右键点击一次显示全部，与 Windows 10 相同。这是非官方技巧：某次更新可能使其失效，但不会损坏任何东西。
+
+< Un número indica la alineación de la barra: 0 es izquierda y 1 es centro. Es la misma opción que está en Configuración.
+> 一个数字表示任务栏的对齐方式：0 为左，1 为居中。与“设置”中的选项相同。
+
+< Los íconos se mueven al momento.
+> 图标会立即移动。
+
+< Un número dice cómo mostrar la búsqueda: 0 oculta, 1 solo ícono y 2 cuadro completo. Se esconde el botón, no la función.
+> 一个数字决定搜索的显示方式：0 隐藏，1 仅图标，2 完整搜索框。隐藏的是按钮，不是功能。
+
+< Más espacio en la barra. Presiona Windows y escribe para buscar.
+> 任务栏空间更多。按 Windows 键并输入即可搜索。
+
+< El valor en 0 le dice a la barra que no dibuje ese botón. La función sigue cargada.
+> 设为 0 让任务栏不显示该按钮。功能仍然存在。
+
+< Un ícono menos en la barra.
+> 任务栏少一个图标。
+
+< La barra actualiza el reloj una vez por minuto. Con este valor en 1, lo redibuja cada segundo.
+> 任务栏每分钟更新一次时钟。设为 1 后每秒重绘一次。
+
+< Ves los segundos. En laptop gasta un poco más, porque el procesador despierta más seguido.
+> 可以看到秒数。在笔记本上会多耗一点电，因为处理器更频繁地被唤醒。
+
+< Algunos archivos llevan una marca que dice "no me muestres". El valor 1 le pide al Explorador ignorarla y 2 respetarla.
+> 有些文件带有“不要显示我”的标记。值 1 让资源管理器忽略它，2 则遵守它。
+
+< Aparecen carpetas semitransparentes como AppData. Si no sabes qué es una, no la borres.
+> 会出现 AppData 等半透明文件夹。如果不知道是什么，就不要删除。
+
+< Windows 11 separó más las filas para usarlas con el dedo. En 1, usa el espaciado de antes.
+> Windows 11 为触摸操作加大了行距。设为 1 使用以前的间距。
+
+< Caben más archivos en pantalla.
+> 屏幕上能显示更多文件。
+
+< Inicio y Galería no son carpetas reales, sino accesos con un código propio anclados al panel izquierdo. El valor en 0 los desancla para tu usuario.
+> 主页和图库不是真正的文件夹，而是固定在左侧面板、带有自己代码的快捷入口。设为 0 会为你的用户取消固定。
+
+< Panel izquierdo más corto. Tus fotos siguen en Imágenes.
+> 左侧面板更短。你的照片仍在“图片”中。
+
+< Inicio tiene tres distribuciones: 0 normal, 1 con más anclados y 2 con más recomendaciones.
+> “开始”有三种布局：0 默认，1 更多固定项，2 更多推荐。
+
+< Una fila más para tus apps. En las versiones más nuevas, con el Inicio rediseñado, puede no cambiar nada.
+> 应用多出一行。在采用新版“开始”设计的最新版本中，可能没有变化。
+
+< Cuando una app avisa que empezó una llamada, Windows baja lo demás un 80 % para que escuches la voz. Son cuatro opciones numeradas, y 3 significa "no hacer nada".
+> 当应用通知有通话开始时，Windows 会把其他声音降低 80%，让你听清对方。共四个编号选项，3 表示“不执行任何操作”。
+
+< El volumen del juego o la música no cambia al entrar a una llamada. Si te cuesta escuchar a los demás, apágalo.
+> 加入通话时，游戏或音乐的音量不变。如果听不清别人说话，请关闭此项。
+
+< Son dos valores: uno que Windows trae de fábrica y otro con tu elección en Configuración. En 1, no reproduce el sonido de bienvenida.
+> 共两个值：一个是 Windows 出厂值，另一个是你在“设置”中的选择。设为 1 后不播放欢迎声音。
+
+< Silencio al encender. No cambia ningún otro sonido.
+> 开机安静。其他声音不变。
+
+< Cuando pones una foto JPG de fondo, Windows guarda una copia comprimida al 85 % de calidad y muestra esa. Con 100, la copia casi no pierde detalle.
+> 把 JPG 照片设为壁纸时，Windows 会保存一份压缩到 85% 质量的副本并显示它。设为 100 后，副本几乎不损失细节。
+
+< Solo se nota en fotos con degradados suaves o mucho detalle. Vuelve a poner el fondo para que se rehaga la copia.
+> 只有在渐变柔和或细节丰富的照片上才看得出。请重新设置壁纸以生成新的副本。
+
+< Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
+> Windows 在两个地方记住 Num Lock 状态：你的用户和密码界面使用的配置。值 2 表示开启，两处都会写入。
+
+< Puedes escribir un PIN con el teclado numérico en cuanto enciendes. Con Inicio rápido activo a veces no se respeta.
+> 开机后就能用数字键盘输入 PIN。开启快速启动时有时不起作用。
+
+< Windows Update tiene varios modos. El 3 significa "descarga, avisa y espera": no instala hasta que tú lo digas, y como no instala solo, tampoco llega al punto de reiniciar por su cuenta.
+> Windows 更新有多种模式。3 表示“下载、通知并等待”:在你同意之前不会安装，因此也不会自行重启。
+
+< Verás el aviso de que hay actualizaciones listas. Si eliges instalarlas, ahí sí puede pedirte reiniciar. Hazlo al menos una vez al mes: traen parches de seguridad.
+> 你会看到更新已就绪的通知。如果选择安装，之后可能会要求重启。请至少每月安装一次：更新包含安全补丁。
+
+< Son directivas de empresa. Le dicen a Windows Update que ignore un parche de seguridad hasta que cumpla 4 días publicado y una versión nueva hasta que cumpla 365. Si un parche sale malo, Microsoft suele retirarlo en esos días.
+> 这是企业策略。让 Windows 更新在安全补丁发布满 4 天、新版本发布满 365 天之前忽略它们。如果补丁有问题，Microsoft 通常会在这几天内撤回。
+
+< Menos probabilidad de recibir una actualización fallida. Requiere Pro o superior; en Home el valor queda escrito, pero Windows no lo mira.
+> 收到有问题更新的概率更低。需要专业版或更高版本；在家庭版中值会写入，但 Windows 不会读取。
+
+< Junto con sus parches, Windows Update ofrece drivers. Esta directiva lo hace saltárselos y dejar los que tú instalaste.
+> Windows 更新除了补丁还会提供驱动。这条策略让它跳过驱动，保留你安装的版本。
+
+< Tu driver de video no cambia solo. Si conectas un dispositivo raro, quizás tengas que buscar su driver a mano.
+> 显卡驱动不会自行更换。如果连接不常见的设备，可能需要手动寻找驱动。
+
+< Al conectar un dispositivo, Windows consulta a Microsoft por su foto, su información y a veces la app del fabricante. La directiva corta esa consulta.
+> 连接设备时，Windows 会向 Microsoft 查询它的图片、信息，有时还有厂商应用。该策略会切断这个查询。
+
+< Conectar un mouse ya no te instala su programa. El dispositivo funciona igual con el driver básico.
+> 插上鼠标不再自动安装它的程序。设备用基本驱动仍可使用。
+
+< Algunos fabricantes graban un pequeño programa en la BIOS y Windows lo ejecuta en cada arranque, incluso después de formatear. Por ahí se reinstalan solos los asistentes de la marca. Con 1, Windows no lo ejecuta.
+> 有些厂商把一个小程序存放在 BIOS 中，Windows 每次开机都会运行它，重装系统后也一样。品牌助手就是这样自动装回来的。设为 1 后，Windows 不再运行它。
+
+< Los programas del fabricante no vuelven a aparecer. En un PC armado normalmente no hay diferencia. En algunas laptops, el rastreo antirrobo depende de esto.
+> 厂商程序不会再出现。组装电脑通常没有差别。在某些笔记本上，防盗追踪依赖它。
+
+< Por herencia de los años 90, una ruta completa no podía pasar de 260 caracteres. Windows ya sabe manejar más, pero viene con el permiso apagado. En 1, se activa.
+> 由于 90 年代的历史原因，完整路径不能超过 260 个字符。Windows 现在可以处理更长的路径，但默认关闭。设为 1 即可开启。
+
+< Evita errores de "ruta demasiado larga" en Python, Git o Node. Solo sirve en programas preparados para eso; Revit, AutoCAD y el propio Explorador pueden seguir con el límite.
+> 避免 Python、Git 或 Node 出现“路径过长”错误。仅对支持的程序有效；Revit、AutoCAD 和资源管理器本身可能仍有限制。
+
+< En una pantalla azul, Windows conoce el código del error y cuatro datos técnicos más, pero solo muestra el resumen. En 1, los escribe en pantalla.
+> 蓝屏时，Windows 知道错误代码和另外四个技术数据，但只显示摘要。设为 1 后会显示在屏幕上。
+
+< Nada hasta que tengas una pantalla azul. Ahí una foto sirve mucho más para encontrar la causa.
+> 在遇到蓝屏之前没有变化。那时拍一张照片，对查找原因会有用得多。
+
+< Al encender y apagar, Windows hace varios pasos y los resume en "Espere…". En 1, muestra cada paso por su nombre.
+> 开关机时 Windows 会执行多个步骤，并概括为“请稍候…”。设为 1 后会显示每个步骤的名称。
+
+< Si el PC demora en apagarse, verás en qué paso está detenido. No lo hace más rápido.
+> 如果电脑关机很慢，你能看到卡在哪一步。不会让它更快。
+
+< Hay dos sistemas de direcciones en internet, y Windows prueba primero el nuevo (IPv6). Si tu compañía lo tiene mal configurado, espera a que falle antes de usar el antiguo. El valor 32 invierte ese orden.
+> 互联网有两套地址系统，Windows 会先尝试较新的 IPv6。如果运营商配置有误，就要等它失败后才使用旧的。值 32 会颠倒这个顺序。
+
+< Si las páginas tardaban en cargar por esta causa, mejora bastante. Si tu IPv6 funciona bien, no ganas nada.
+> 如果网页加载慢是由此引起的，会改善很多。如果你的 IPv6 正常，则没有好处。
+
+< Los programas dejan archivos de trabajo en una carpeta temporal y muchas veces olvidan borrarlos. Nítido elimina los que nadie ha tocado en más de un día. Los que están en uso, Windows no deja borrarlos y se saltan.
+> 程序会在临时文件夹中留下工作文件，而且常常忘记删除。Nítido 会删除一天以上未动过的文件。正在使用的文件 Windows 不允许删除，会被跳过。
+
+< Espacio libre. No acelera el PC, salvo que el disco estuviera casi lleno.
+> 释放空间。除非磁盘几乎已满，否则不会让电脑变快。
+
+< Es lo mismo, pero en la carpeta temporal del sistema, donde escriben los instaladores y Windows Update.
+> 内容相同，只是在系统的临时文件夹中，安装程序和 Windows 更新会写入这里。
+
+< Espacio libre.
+> 释放空间。
+
+< Cuando un programa falla, Windows guarda una foto de la memoria de ese programa para analizarla. Pueden pesar cientos de MB cada una. Se borran las de más de una semana.
+> 程序崩溃时，Windows 会保存该程序的内存快照用于分析，每个可能有数百 MB。会删除一周以前的。
+
+< Espacio libre. Si estás investigando una falla, espera antes de limpiar.
+> 释放空间。如果正在排查崩溃原因，请先别清理。
+
+< Son diarios de texto que Windows escribe al instalar y reparar. Se borran los de más de 30 días.
+> 这是 Windows 在安装和修复时写入的文本日志。会删除 30 天以前的。
+
+< Espacio libre, normalmente poco.
+> 释放空间，通常不多。
+
+< Para no abrir cada foto cuando entras a una carpeta, Windows guarda copias en miniatura. Si se dañan, ves miniaturas en blanco o equivocadas; al borrarlas, las rehace.
+> 为了不在进入文件夹时逐张打开照片，Windows 会保存缩略图。如果损坏，会看到空白或错误的缩略图；删除后会重新生成。
+
+< Las carpetas con fotos cargarán más lento la primera vez.
+> 含照片的文件夹首次加载会变慢。
+
+< El navegador guarda copias de imágenes y código de los sitios para no descargarlos otra vez. Solo se borran esas copias. Contraseñas, historial y sesiones están en otros archivos que no se tocan.
+> 浏览器会保存网站图片和代码的副本，以免重复下载。只删除这些副本。密码、历史记录和登录状态在其他文件中，不会被触碰。
+
+< Libera espacio, pero los sitios cargan más lento la primera vez. Hazlo solo si necesitas espacio o una página se ve rota.
+> 释放空间，但网站首次加载会变慢。仅在需要空间或网页显示异常时使用。
+
+< Cada juego traduce sus efectos visuales al idioma de tu gráfica y guarda el resultado. Si el driver cambia, esas traducciones pueden quedar dañadas; al borrarlas, el juego las hace de nuevo.
+> 每个游戏都会把视觉效果翻译成你显卡的语言并保存结果。更换驱动后，这些结果可能损坏；删除后游戏会重新生成。
+
+< Tirones en las primeras partidas mientras se rehacen. No lo uses como limpieza de rutina.
+> 重建期间，最初几局会卡顿。不要当作日常清理使用。
+
+< Después de instalar, Windows Update deja los paquetes descargados por un tiempo. Nítido detiene el servicio, borra la carpeta y lo vuelve a encender.
+> 安装完成后，Windows 更新会把下载的安装包保留一段时间。Nítido 会停止服务、清空文件夹，再重新启动服务。
+
+< Puede liberar varios GB justo después de una actualización grande.
+> 在大型更新之后可能释放数 GB。
+
+< Al borrar un archivo, solo se mueve a la Papelera y sigue ocupando lo mismo. Vaciarla libera ese espacio de verdad.
+> 删除文件时只是移到回收站，仍占用同样的空间。清空回收站才会真正释放空间。
+
+< Espacio libre, pero ya no podrás restaurar esos archivos.
+> 释放空间，但无法再恢复这些文件。
+
+< Recorre tu carpeta de usuario, mide cada archivo y ordena los más grandes. Por la carpeta y el tipo deduce de qué programa es. No abre ni modifica ninguno.
+> 扫描你的用户文件夹，测量每个文件并列出最大的。根据文件夹和类型推断属于哪个程序。不会打开或修改任何文件。
+
+< Suele ser la forma más efectiva de ganar espacio. "Puedes borrarlo" es seguro, "No a mano" significa que hay que desinstalar el programa dueño, y "Tú decides" son archivos tuyos.
+> 这通常是腾出空间最有效的方法。“可以删除”是安全的；“不要手动删除”表示应卸载所属程序；“由你决定”是你自己的文件。
+
+< Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
+> Windows 更新时会保留每个文件的旧版本，以便需要时退回。Nítido 先向 Microsoft 的工具 DISM 询问这些备份占用多少并告诉你。只有你同意后，才会删除已被替换的版本。
+
+< Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
+> 通常从几乎没有到几 GB 不等。完成后会告诉你实际回收了多少。之后将无法卸载某些旧更新。
+
+< Windows tiene varias listas de programas que abre al iniciar sesión. Apagar uno aquí no borra la línea: pone al lado una marca de "desactivado", la misma que usa el Administrador de tareas. Si lo enciendes, la marca cambia y vuelve a abrirse solo.
+> Windows 有多个登录时打开程序的列表。在这里关闭并不会删除记录，只是在旁边加上“已禁用”标记，与任务管理器使用的相同。重新开启后标记改变，程序又会自动打开。
+
+< Menos programas compitiendo al encender y más RAM libre. Es de lo que más se nota en un equipo con 8 GB.
+> 开机时争抢资源的程序更少，可用内存更多。在 8 GB 的电脑上，这是效果最明显的操作之一。
+
+< Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
+> 这些应用已为你的用户安装。Nítido 让 Windows 卸载它们，就像你对每个应用右键点击 > 卸载一样。
+
+< winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
+> winget 是 Microsoft 官方的命令行安装工具。它有一份公开列表，包含每个程序的下载地址和文件指纹；如果下载内容与指纹不符，就不会安装。Nítido 只是告诉它你想要哪些。
+
+< Instalas varios programas de una vez, sin buscar cada página ni presionar Siguiente.
+> 一次安装多个程序，无需逐个找网页或点“下一步”。
+
+< Piénsalo como una guía de teléfonos. Tu PC conoce los sitios por su nombre, pero para conectarse necesita su número. Cada vez que entras a un sitio, le pregunta ese número a una guía: el servidor DNS. Hoy usas la de tu compañía de internet; aquí puedes elegir otra. Las que bloquean publicidad o virus simplemente se niegan a dar el número de los sitios malos.\n\n"Medir velocidad" le hace cinco preguntas a cada guía y cronometra cuánto tarda en responder. Menos milisegundos es mejor, pero una diferencia de menos de 10 no se nota.
+> 可以把它想成电话簿。你的电脑知道网站的名字，但连接时需要它的号码。每次访问网站时，都会向一本电话簿询问号码：这就是 DNS 服务器。现在你用的是运营商的；在这里可以换成别的。能屏蔽广告或病毒的电话簿，只是拒绝提供坏网站的号码。\n\n“测试速度”会向每一个提五个问题，并计算回答所需的时间。毫秒越少越好，但 10 以内的差别感觉不出来。
+
+< Las páginas pueden empezar a cargar un poco antes. Tu velocidad de descarga y tu ping en juegos quedan iguales. Quien elijas verá qué sitios consultas, igual que hoy lo ve tu compañía. Si algo falla, vuelve a Automático.
+> 网页可能会稍早一点开始加载。下载速度和游戏延迟不变。你选择的服务商能看到你查询的网站，就像现在的运营商一样。如果出现问题，请改回“自动”。
+
+< Tu PC anota los números que ya preguntó, para no preguntar dos veces. Si un sitio cambió de número, puedes quedarte con el antiguo. Esto borra las anotaciones y obliga a preguntar de nuevo.
+> 电脑会记下已经问过的号码，以免重复询问。如果网站换了号码，你可能还停留在旧号码上。此操作会清除记录，强制重新询问。
+
+< Úsalo cuando una página no te abre en el PC pero sí en el teléfono. Si todo funciona bien, no ganas nada.
+> 当网页在电脑上打不开、在手机上却能打开时使用。如果一切正常，则没有好处。
+
+< Windows guarda en el registro cómo se conectan los programas a la red. VPN, antivirus y malware pueden dejar esa parte dañada. Los comandos netsh la reescriben con los valores de fábrica.
+> Windows 在注册表中保存程序如何连接网络。VPN、杀毒软件和恶意软件可能会损坏这部分。netsh 命令会用默认值重写它。
+
+< Solo sirve si la conexión está fallando. Quizás tengas que reinstalar tu VPN.
+> 仅在网络出现故障时有用。可能需要重新安装 VPN。
+
+< Ejecuta "ipconfig /all", que lista tus adaptadores de red. Solo lee; no cambia nada.
+> 运行“ipconfig /all”，列出你的网络适配器。只读取，不更改任何内容。
+
+< Útil para saber tu IP o cuando soporte técnico te la pide.
+> 用于查看你的 IP，或技术支持要求时。
+
+< Le pide a cada programa que suelte la memoria que no está usando en este instante. Windows la deja en espera, y cuando el programa la necesita, la vuelve a tomar.
+> 要求每个程序放开此刻没有使用的内存。Windows 把它放入待用状态，程序需要时再取回。
+
+< El número baja y al poco tiempo sube de nuevo. La RAM libre no hace más rápido al PC: Windows la llena a propósito.
+> 数字会下降，不久又会回升。空闲内存不会让电脑更快：Windows 是有意填满它的。
+
+< Windows guarda una copia de referencia de sus propios archivos. Primero, DISM compara esa copia con la de Microsoft y descarga lo que esté dañado. Después, SFC revisa cada archivo de Windows contra la referencia y reemplaza los malos. Por eso el orden importa.
+> Windows 保存着自身文件的参考副本。首先，DISM 把该副本与 Microsoft 的进行比较，并下载损坏的部分。然后 SFC 对照参考副本检查每个 Windows 文件，替换有问题的。所以顺序很重要。
+
+< Arregla errores extraños, cierres y actualizaciones que fallan. No toca tus archivos ni tus programas.
+> 可修复奇怪的错误、崩溃和失败的更新。不会触碰你的文件和程序。
+
+< A veces una descarga queda a medias y Windows Update insiste con el archivo dañado. Se detienen sus servicios, se cambia de nombre su carpeta de trabajo y se vuelven a encender: empieza con una carpeta limpia.
+> 有时下载中断，而 Windows 更新会一直使用损坏的文件。此操作停止相关服务，重命名工作文件夹，再重新启动：从干净的文件夹开始。
+
+< Se vacía el historial visible de actualizaciones, pero siguen instaladas. La próxima búsqueda tarda más.
+> 可见的更新历史会清空，但更新仍然已安装。下一次检查会更久。
+
+< winget es parte de una app de la Store. Si su registro en Windows se daña, el comando deja de responder. Esto la registra otra vez, sin descargarla.
+> winget 是一个应用商店应用的一部分。如果它在 Windows 中的注册信息损坏，命令就会无响应。此操作会重新注册，无需下载。
+
+< Solo sirve si la sección Instalar no funciona.
+> 仅在“安装”部分无法使用时有用。
+
+< El Explorador guarda los íconos ya dibujados en unos archivos. Si se dañan, ves íconos blancos o cambiados. Se cierra el Explorador, se borran y se abre de nuevo.
+> 资源管理器把已绘制的图标保存在一些文件中。如果损坏，会看到空白或错误的图标。此操作关闭资源管理器，删除这些文件，再重新打开。
+
+< La barra desaparece unos segundos y vuelve. No se borra ningún acceso directo.
+> 任务栏会消失几秒后恢复。不会删除任何快捷方式。
+
+< Windows anota cada carga y descarga. El informe junta esos datos y compara la capacidad de fábrica con la que tiene hoy la batería.
+> Windows 会记录每次充电和放电。报告汇总这些数据，并比较电池的出厂容量与当前容量。
+
+< Si "Full charge" está bajo la mitad de "Design capacity", conviene cambiarla.
+> 如果“Full charge”低于“Design capacity”的一半，建议更换电池。
+
+< Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
+> Windows 用 60 秒观察哪些程序在工作、哪些要求电脑不要睡眠。结束后由 Nítido 总结。完整报告保存为网页，使用你的 Windows 语言。
+
+< Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
+> 有助于发现哪些程序在不知不觉中占用处理器，或电脑为什么无法睡眠。报告中的“错误”指的是耗电，不是故障。
+
+< Los discos llevan un registro de su propia salud, y Windows lo lee aquí. Luego chkdsk revisa que el índice de archivos de C: no tenga errores, sin reiniciar.
+> 磁盘会记录自身的健康状况，Windows 在这里读取。随后 chkdsk 检查 C: 的文件索引是否有错误，无需重启。
+
+< Si no dice "Healthy", respalda tus cosas cuanto antes.
+> 如果显示的不是“Healthy”，请尽快备份你的内容。
+
+< Windows guarda una copia de sus archivos importantes y del registro completo en un momento dado. Si algo sale mal, "Restaurar sistema" devuelve todo a ese punto.
+> Windows 会保存某一时刻的重要文件和整个注册表的副本。如果出现问题，“系统还原”会把一切恢复到那个时间点。
+
+< Es un segundo seguro, aparte del Historial de Nítido. No respalda tus documentos.
+> 这是 Nítido“历史记录”之外的第二重保障。不会备份你的文档。
+
+< Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
+> 要响应键盘，就必须有程序在监听。它就是没有窗口运行的 Nitido.exe。它检查每个按键，只为判断是否是你配置过的；不会保存或发送你输入的内容。通过“启动”文件夹中的快捷方式随 Windows 启动。
+
+< Usa algo de RAM mientras está activo. Si lo apagas, se cierra y se borra ese acceso directo.
+> 运行时会占用一些内存。关闭后程序退出，快捷方式也会删除。
+
+< Windows abre su menú cuando sueltas la tecla Windows sin haber tocado otra. Nítido se da cuenta antes, abre su inicio y mete en medio una tecla que no existe, así Windows cree que hiciste una combinación y no abre el suyo.
+> 当你松开 Windows 键且没有按过其他键时，Windows 会打开菜单。Nítido 会先察觉，打开自己的启动器，并插入一个不存在的按键，让 Windows 以为你按了组合键，从而不打开自己的菜单。
+
+< Con una ventana de administrador al frente no funciona: Windows no deja que un programa común vea esas teclas.
+> 前台是管理员窗口时无效：Windows 不允许普通程序看到这些按键。
+
+< Cuando presionas una F configurada, Nítido la detiene antes de que llegue al programa y envía en su lugar la tecla multimedia, por ejemplo Subir volumen. Si tienes Ctrl, Alt o Shift presionados, o el programa está en la lista de excepciones, la deja pasar.
+> 按下已配置的 F 键时，Nítido 会在它到达程序之前拦截，并改为发送媒体键，例如提高音量。如果同时按住 Ctrl、Alt 或 Shift，或程序在例外列表中，则会放行。
+
+< En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
+> 笔记本的 BIOS 通常有自己的相应选项（惠普为“Action Keys Mode”）。如果使用它，就不需要开启此项。
+
+< El navegador de Google. El más compatible, pero consume mucha RAM.
+> Google 的浏览器。兼容性最好，但很占内存。
+
+< Navegador independiente, con buena privacidad.
+> 独立浏览器，隐私保护良好。
+
+< Como Chrome, pero bloquea publicidad y rastreadores sin instalar nada.
+> 类似 Chrome，但无需安装任何东西就能屏蔽广告和跟踪器。
+
+< Navegador para personalizarlo todo: pestañas, paneles y atajos.
+> 可以全面自定义的浏览器：标签页、面板和快捷键。
+
+< Basado en Firefox, con pestañas al costado y diseño minimalista.
+> 基于 Firefox，侧边标签页，极简设计。
+
+< Firefox sin telemetría y con la privacidad al máximo. Algunos sitios pueden fallar.
+> 没有遥测、隐私拉满的 Firefox。部分网站可能无法正常使用。
+
+< Navegación anónima. Es lento; solo para cuando de verdad lo necesitas.
+> 匿名浏览。速度慢，仅在真正需要时使用。
+
+< Tus chats en el PC, con llamadas y archivos.
+> 在电脑上聊天，支持通话和文件。
+
+< Chat de voz y texto por comunidades. El clásico para jugar.
+> 按社区划分的语音和文字聊天。玩游戏的经典选择。
+
+< Mensajería con archivos grandes y canales.
+> 支持大文件和频道的即时通讯。
+
+< Videollamadas y clases.
+> 视频通话和网课。
+
+< Reuniones y trabajo en grupo con una cuenta de estudios o de trabajo.
+> 用学校或工作账号开会和协作。
+
+< Chat de equipos de trabajo, por canales.
+> 按频道划分的工作团队聊天。
+
+< Mensajería privada: ni ellos pueden leer tus mensajes.
+> 私密通讯：连他们自己也看不到你的消息。
+
+< Correo gratis para juntar varias cuentas. Alternativa a Outlook.
+> 可汇集多个账号的免费邮件客户端。Outlook 的替代品。
+
+< Notas enlazadas entre sí, guardadas en tu PC. Bueno para estudiar.
+> 互相链接的笔记，保存在你的电脑上。适合学习。
+
+< Guarda papers y arma las citas y la bibliografía en Word.
+> 保存论文，并在 Word 中生成引用和参考文献。
+
+< Alternativa gratis a Word, Excel y PowerPoint.
+> Word、Excel 和 PowerPoint 的免费替代品。
+
+< Otra alternativa gratis a Office; abre mejor los .docx y .xlsx.
+> 另一款免费的 Office 替代品，打开 .docx 和 .xlsx 效果更好。
+
+< El lector de PDF oficial. Pesado, pero útil para firmar formularios.
+> 官方 PDF 阅读器。比较臃肿，但签署表单很方便。
+
+< Lector de PDF mínimo: abre al instante y casi no gasta.
+> 极简 PDF 阅读器：瞬间打开，几乎不占资源。
+
+< Une, divide, comprime y convierte PDF sin subirlos a internet.
+> 合并、拆分、压缩和转换 PDF，无需上传到网上。
+
+< Edita PDF gratis: texto, firmas y conversiones.
+> 免费编辑 PDF:文字、签名和转换。
+
+< Notas sincronizadas y cifradas. Alternativa a Evernote.
+> 同步且加密的笔记。Evernote 的替代品。
+
+< Escribe a mano y marca PDF con lápiz o tableta.
+> 用手写笔或数位板手写和标注 PDF。
+
+< Asistente de IA para escribir, estudiar y programar.
+> 用于写作、学习和编程的 AI 助手。
+
+< Editor de código para casi todos los lenguajes.
+> 支持几乎所有语言的代码编辑器。
+
+< Guarda versiones de tu código. Lo piden muchas otras herramientas.
+> 保存代码的各个版本。许多其他工具都需要它。
+
+< Git con botones, sin escribir comandos.
+> 带按钮的 Git，无需输入命令。
+
+< El lenguaje Python solo. Si ya usas Anaconda, no lo necesitas.
+> 单独的 Python 语言。如果已经使用 Anaconda，就不需要。
+
+< Instala librerías de Python muy rápido y separa cada proyecto.
+> 极快地安装 Python 库，并隔离每个项目。
+
+< Para ejecutar programas hechos en JavaScript.
+> 用于运行 JavaScript 编写的程序。
+
+< Bloc de notas con pestañas y colores. Ideal para archivos de configuración.
+> 带标签页和颜色的记事本。适合编辑配置文件。
+
+< Corre programas dentro de cajas aisladas. Solo si programas; ocupa bastante.
+> 在隔离环境中运行程序。只适合开发者，占用空间较大。
+
+< Versión moderna de la consola de Windows.
+> Windows 控制台的现代版本。
+
+< Ventana con pestañas para tus consolas. Windows 11 ya la trae.
+> 带标签页的控制台窗口。Windows 11 已自带。
+
+< Claude programando desde la consola.
+> 在控制台中用 Claude 编程。
+
+< Para probar conexiones entre programas (API). Solo si programas.
+> 用于测试程序之间的连接（API）。只适合开发者。
+
+< Reproduce cualquier video o audio, sin instalar códecs.
+> 播放任何视频或音频，无需安装解码器。
+
+< Graba tu pantalla o transmite en vivo. Gratis y sin marca de agua.
+> 录制屏幕或直播。免费且无水印。
+
+< Graba y edita audio. Sirve para podcasts.
+> 录制和编辑音频。适合做播客。
+
+< Editor de fotos avanzado y gratis. Alternativa a Photoshop.
+> 高级免费图片编辑器。Photoshop 的替代品。
+
+< Para dibujar y pintar con tableta.
+> 用数位板绘画。
+
+< Modelado 3D, animación y renders. Gratis y muy completo.
+> 3D 建模、动画和渲染。免费且功能全面。
+
+< Comprime o convierte videos.
+> 压缩或转换视频。
+
+< Capturas y grabación de pantalla con flechas, texto y atajos.
+> 截图和录屏，支持箭头、文字和快捷键。
+
+< Más que Paint, menos que Photoshop. Para ediciones rápidas.
+> 比画图强，比 Photoshop 简单。适合快速编辑。
+
+< Visor de fotos ligero, para reemplazar el de Windows.
+> 轻量图片查看器，可替代 Windows 自带的。
+
+< Controla el volumen de cada programa por separado desde la barra.
+> 在任务栏上分别控制每个程序的音量。
+
+< La tienda de juegos más grande para PC.
+> 最大的 PC 游戏商店。
+
+< Tienda de Fortnite; regala juegos todas las semanas.
+> 堡垒之夜所在的商店；每周赠送游戏。
+
+< Para EA FC, Battlefield, Los Sims y Apex.
+> 用于 EA FC、战地、模拟人生和 Apex。
+
+< Para Assassin's Creed, Rainbow Six y Far Cry.
+> 用于刺客信条、彩虹六号和孤岛惊魂。
+
+< Juegos sin protección anticopia; junta tus bibliotecas.
+> 没有 DRM 的游戏；可汇集你的游戏库。
+
+< Para Overwatch, Diablo, WoW y Call of Duty.
+> 用于守望先锋、暗黑破坏神、魔兽世界和使命召唤。
+
+< Junta los juegos de todas tus tiendas en una sola pantalla.
+> 把所有商店的游戏汇集到一个界面。
+
+< Abre juegos de Epic, GOG y Amazon con una app más ligera.
+> 用更轻量的应用打开 Epic、GOG 和 Amazon 游戏。
+
+< Para tener varios Minecraft con mods distintos.
+> 用于管理多个带不同模组的 Minecraft。
+
+< Juega por internet en un PC de NVIDIA. Útil en una laptop sin gráfica; si la tuya es buena, no lo necesitas.
+> 在 NVIDIA 的电脑上在线玩游戏。适合没有独立显卡的笔记本；如果你的显卡不错，就不需要。
+
+< Abre y crea .zip, .rar y .7z. Imprescindible.
+> 打开和创建 .zip、.rar 和 .7z。必备。
+
+< 7-Zip adaptado al clic derecho de Windows 11. Elige uno de los dos.
+> 适配 Windows 11 右键菜单的 7-Zip。两者选一个即可。
+
+< Encuentra cualquier archivo por su nombre al instante, en todo el PC.
+> 按名称瞬间找到整台电脑上的任何文件。
+
+< Extras oficiales de Microsoft: ordenar ventanas, copiar texto de imágenes, renombrar en grupo.
+> Microsoft 官方增强工具：排列窗口、复制图片中的文字、批量重命名。
+
+< Muestra en segundos qué carpetas ocupan tu disco.
+> 几秒内显示哪些文件夹占满了磁盘。
+
+< Desinstala varios programas de una vez y borra sus restos.
+> 一次卸载多个程序并清除残留。
+
+< Guarda tus contraseñas y las rellena solo, en PC y teléfono.
+> 保存密码并自动填写，支持电脑和手机。
+
+< Contraseñas en un archivo tuyo, sin internet. Más seguro, menos cómodo.
+> 密码保存在你自己的离线文件中。更安全，但不太方便。
+
+< Tus archivos de Drive como si fueran un disco más.
+> 像使用另一个磁盘一样使用云端硬盘文件。
+
+< Carpeta sincronizada en la nube.
+> 与云端同步的文件夹。
+
+< Pasa archivos entre teléfono y PC por Wi-Fi, como AirDrop.
+> 通过 Wi-Fi 在手机和电脑之间传文件，类似 AirDrop。
+
+< Descarga torrents, sin publicidad.
+> 下载种子，没有广告。
+
+< Controla otro PC a distancia. Nunca lo abras si te lo pide alguien por teléfono.
+> 远程控制另一台电脑。如果有人打电话让你打开，千万不要照做。
+
+< Escritorio remoto de baja demora, bueno para jugar.
+> 低延迟远程桌面，适合玩游戏。
+
+< Prepara una memoria USB para instalar Windows o Linux.
+> 制作用于安装 Windows 或 Linux 的 U 盘。
+
+< Una memoria USB con varios instaladores: solo copias las imágenes adentro.
+> 一个 U 盘放多个安装程序：只需把映像复制进去。
+
+< Ventana para instalar y actualizar programas con winget y otros.
+> 用 winget 等工具安装和更新程序的窗口。
+
+< Ajusta la gráfica y muestra FPS y temperaturas en el juego.
+> 调节显卡，并在游戏中显示 FPS 和温度。
+
+< Todos los sensores del PC: temperaturas, voltajes y consumo.
+> 电脑的所有传感器：温度、电压和功耗。
+
+< Ficha técnica de tu procesador, placa y RAM.
+> 处理器、主板和内存的技术参数。
+
+< Ficha técnica de tu gráfica.
+> 显卡的技术参数。
+
+< Dice si tu disco está sano o por fallar.
+> 告诉你磁盘是否健康或即将损坏。
+
+< Mide la velocidad de tu disco.
+> 测量磁盘速度。
+
+< Borra por completo el driver de video. Úsalo si cambias de marca de gráfica o el driver quedó dañado.
+> 彻底删除显卡驱动。更换显卡品牌或驱动损坏时使用。
+
+< Muestra absolutamente todo lo que se inicia con Windows. Para expertos.
+> 显示所有随 Windows 启动的内容。适合高级用户。
+
+< Administrador de tareas avanzado, de Microsoft.
+> Microsoft 的高级任务管理器。
+
+< Similar a Process Explorer, con más detalle y gráficos.
+> 类似 Process Explorer，细节和图表更多。
+
+< Controla las luces de varias marcas desde una sola app.
+> 用一个应用控制多个品牌的灯光。
+
+< Piezas que piden muchos juegos y programas. Instálalo si te sale un error de VCRUNTIME.
+> 许多游戏和程序需要的组件。出现 VCRUNTIME 错误时安装。
+
+< Lo mismo, para programas de 32 bits. Conviene tener los dos.
+> 同上，用于 32 位程序。建议两个都装。
+
+< Pieza que piden algunos programas. Solo si uno te la pide.
+> 部分程序需要的组件。仅在程序要求时安装。
+
+< Lo mismo, versión 9. Solo si un programa te la pide.
+> 同上，版本 9。仅在程序要求时安装。
+
+< Lo mismo, versión 10. Solo si un programa te la pide.
+> 同上，版本 10。仅在程序要求时安装。
+
+< Privacidad
+> 隐私
+
+< Rendimiento
+> 性能
+
+< Interfaz
+> 外观
+
+< Sistema
+> 系统
+
+< uv (entornos Python)
+> uv（Python 环境）
+
+< " ya está en la lista.
+> " 已在列表中。
+
+< 3 (manual)
+> 3（手动）
+
+< 4 (desactivado)
+> 4（禁用）
+
+< encendida
+> 已开启
+
+< apagada
+> 已关闭
+
+< 1 ajuste
+> 1 项调整
+
+< ". Prueba con otra palabra.
+> "。请换个词试试。
+
+< \nTemporales de esa carpeta: 
+> \n该文件夹的临时文件： 
+
+< Paso 1 de 2: DISM
+> 第 1 步，共 2 步：DISM
+
+< " en internet.
+> "。
+
+< "Finalizar tarea" en la barra
+> 任务栏显示“结束任务”
+
+< Pantalla de inicio
+> 启动器
+
+< Servicios
+> 服务
+
+< Dispositivos
+> 设备管理器
+
+< Reproducir / pausa
+> 播放/暂停
+
+< Windows: servicios
+> Windows:服务
+
+< Windows: audio
+> Windows:音频
+
+< Verde claro
+> 浅绿
+
+< Verde noche
+> 夜绿
+
+< Azul claro
+> 浅蓝
+
+< Azul noche
+> 夜蓝
+
+< Celeste
+> 天蓝
+
+< Océano
+> 海洋
+
+< Lavanda
+> 薰衣草
+
+< Morado noche
+> 夜紫
+
+< Rosa
+> 粉色
+
+< Rosa noche
+> 夜粉
+
+< Rojo claro
+> 浅红
+
+< Vino
+> 酒红
+
+< Arena
+> 沙色
+
+< Café
+> 咖啡
+
+< Gris claro
+> 浅灰
+
+< Grafito
+> 石墨
+
+< Turquesa
+> 绿松石
+
+< Laguna
+> 潟湖
+
+< Índigo
+> 靛蓝
+
+< Medianoche
+> 午夜
+
+< Mantequilla
+> 奶油黄
+
+< Dorado noche
+> 夜金
+
+< Lima
+> 青柠
+
+< Bosque
+> 森林
+
+< Malva
+> 淡紫
+
+< Ciruela
+> 梅紫
+
+< Albaricoque
+> 杏色
+
+< Brasa
+> 余烬
+
+< Niebla
+> 薄雾
+
+< Acero
+> 钢青
+
+< Consultar
+> 检查
+
+< Reloj
+> 时钟
+
+< Apps
+> 应用
+
+< Midiendo: quedan {0} segundos. No abras nada mientras tanto.
+> 正在测量：还剩 {0} 秒。期间请不要打开任何东西。
+
+< Sin cambio apreciable
+> 无明显变化
+
+< Memoria en uso
+> 已用内存
+
+< Procesos
+> 进程
+
+< Servicios funcionando
+> 正在运行的服务
+
+< Programas que abren con Windows
+> 随 Windows 启动的程序
+
+< Arranque hasta quedar en calma
+> 开机至系统稳定
+
+< Falta reiniciar
+> 需要重启
+
+< Windows no lo registró
+> Windows 没有记录
+
+< Espacio libre
+> 可用空间
+
+< Una de las mediciones se hizo antes de 5 minutos de encendido, cuando Windows todavía está cargando cosas.
+> 其中一次测量在开机后 5 分钟内进行，那时 Windows 还在加载内容。
+
+< Una se hizo recién encendido y la otra después de horas de uso. Para comparar bien, mide las dos unos minutos después de reiniciar.
+> 一次是刚开机时测的，另一次是使用几小时后测的。为了公平比较，请都在重启几分钟后测量。
+
+< El procesador estaba trabajando durante la medición. Cierra tus programas y repite.
+> 测量期间处理器正忙。请关闭程序后重新测量。
+
+< Windows se actualizó entre las dos mediciones, así que parte del cambio puede venir de ahí.
+> 两次测量之间 Windows 更新过，部分变化可能由此产生。
+
+< Medir antes cómo está el PC, para comparar después (30 segundos)
+> 先测量电脑状态，以便之后比较（30 秒）
+
+< Volver a medir el antes (30 segundos); reemplaza tus mediciones guardadas
+> 重新测量“之前”（30 秒）；会替换已保存的测量
+
+< No marcaste nada, así que no se cambió nada.
+> 你没有勾选任何项目，因此没有更改。
+
+< Medición guardada.
+> 测量已保存。
+
+< Windows no aceptó el cambio, así que quedó como estaba.
+> Windows 没有接受此更改，已保持原样。
+
+< Se aplicó 1 ajuste.
+> 已应用 1 项调整。
+
+< Se aplicaron {0} ajustes.
+> 已应用 {0} 项调整。
+
+< Ya estaban activos de antes: {0}.
+> 之前就已开启：{0}。
+
+< No se aplicaron: {0}
+> 未应用：{0}
+
+< Para saber si sirvió: reinicia, espera 5 minutos sin abrir nada, entra a Diagnóstico y mide el después.
+> 想知道是否有效：重启，等 5 分钟且不打开任何东西，然后到“诊断”测量“之后”。
+
+< Se aplicaron {0} de {1} ajustes
+> 已应用 {0} / {1} 项调整
+
+< Ir a Diagnóstico
+> 前往诊断
+
+< Ver Historial
+> 查看历史记录
+
+< ¿Quitar 1 app?
+> 移除 1 个应用？
+
+< ¿Quitar {0} apps?
+> 移除 {0} 个应用？
+
+< Perfil guardado: {0} ajustes y {1} apps.
+> 配置已保存：{0} 项调整和 {1} 个应用。
+
+< Pierdes también los clips de Game Bar.
+> 还会失去 Game Bar 回放片段。
+
+< Un disco avisa que está fallando
+> 有一块磁盘提示即将故障
+
+< Respalda tus archivos hoy, antes de seguir probando cosas. Después, cambia ese disco.
+> 请今天就备份文件，先别做其他尝试。然后更换这块磁盘。
+
+< Windows está en un disco mecánico
+> Windows 安装在机械硬盘上
+
+< Suele ser lo que más frena a un PC: todo espera a que el disco gire y busque. Cambiarlo por un SSD se nota mucho más que cualquier ajuste.
+> 这通常是最拖慢电脑的原因：一切都要等磁盘转动和寻找。换成 SSD 的效果远比任何调整都明显。
+
+< Queda poco espacio: {0} libres
+> 空间不足：剩余 {0}
+
+< Windows necesita espacio para trabajar y actualizarse. Con el disco casi lleno, todo se pone lento y las actualizaciones fallan.
+> Windows 需要空间来运行和更新。磁盘快满时，一切都会变慢，更新也会失败。
+
+< Ir a Limpieza
+> 前往清理
+
+< Todavía alcanza, pero conviene liberar algo antes de la próxima actualización grande.
+> 目前还够用，但最好在下次大更新前腾出一些空间。
+
+< Hay poca memoria: {0} GB
+> 内存较少：{0} GB
+
+< Windows ocupa buena parte solo para funcionar. Ayuda usar el modo PC modesto y pocas pestañas; agregar memoria ayuda más, si tu equipo lo permite.
+> Windows 光是运行就会占用其中一大部分。使用“低配电脑”模式、少开标签页会有帮助；如果电脑支持，加内存更有效。
+
+< Lo que más ocupa ahora: {0}.
+> 目前占用最多的：{0}。
+
+< Ver qué la usa
+> 查看占用情况
+
+< La memoria está casi llena: {0} %
+> 内存几乎已满：{0}%
+
+< Cuando se acaba, Windows usa el disco en su lugar, que es mucho más lento.
+> 内存用完后，Windows 会改用磁盘，而磁盘慢得多。
+
+< El procesador está ocupado: {0} %
+> 处理器正忙：{0}%
+
+< El que más lo usa ahora es {0}.
+> 目前占用最多的是 {0}。
+
+< Si acabas de encender el PC o se está actualizando, espera unos minutos y revisa de nuevo.
+> 如果刚开机或正在更新，请等几分钟再检查。
+
+< Ver qué lo usa
+> 查看占用情况
+
+< Tu pantalla está a {0} Hz y puede llegar a {1}
+> 你的屏幕当前为 {0} Hz，最高可达 {1}
+
+< Más Hz son más imágenes por segundo: el mouse, las ventanas y los juegos se ven más fluidos. En una laptop, también gasta más batería.
+> Hz 越高，每秒画面越多：鼠标、窗口和游戏看起来更流畅。在笔记本上也会更耗电。
+
+< Cambiarlo
+> 更改
+
+< Falta el driver de la gráfica
+> 缺少显卡驱动
+
+< Windows está usando uno básico, sin aceleración. Descarga el correcto desde la página de NVIDIA, AMD, Intel o de la marca de tu equipo.
+> Windows 正在使用没有加速的基本驱动。请从 NVIDIA、AMD、Intel 或电脑品牌的网站下载正确的驱动。
+
+< Buscar en Windows Update
+> 在 Windows 更新中查找
+
+< Hay más de un antivirus instalado
+> 安装了多个杀毒软件
+
+< Revisan lo mismo dos veces y a veces se estorban. Deja uno solo; el que trae Windows es suficiente para la mayoría.
+> 它们会重复检查同样的内容，有时还会互相干扰。只保留一个即可；对大多数人来说 Windows 自带的就够了。
+
+< Ver programas
+> 查看程序
+
+< {0} programas se abren junto con Windows
+> 有 {0} 个程序随 Windows 启动
+
+< Compiten por el disco y la memoria justo al encender. Apaga los que no necesitas al instante; los podrás abrir igual.
+> 它们在开机时争用磁盘和内存。关闭不需要立即使用的程序；你仍然可以随时打开它们。
+
+< Ir a Arranque
+> 前往启动项
+
+< Windows espera un reinicio
+> Windows 正在等待重启
+
+< Hay cambios a medio aplicar. Reinicia antes de sacar conclusiones sobre la velocidad.
+> 有些更改只完成了一半。请先重启，再判断速度。
+
+< Lleva {0} días sin reiniciar
+> 已经 {0} 天没有重启
+
+< Apagar no siempre cuenta: con Inicio rápido, Windows guarda su estado. Usa Reiniciar para empezar limpio.
+> 关机不一定算数：启用快速启动时，Windows 会保存状态。请使用“重启”来重新开始。
+
+< Está activo el plan de ahorro de energía
+> 当前使用的是节能电源计划
+
+< Limita el procesador a propósito. Sirve con batería; enchufado, conviene Equilibrado.
+> 它会有意限制处理器。用电池时有用；接通电源时建议使用“平衡”。
+
+< Cambiar el plan
+> 更改计划
+
+< disco SSD
+> SSD
+
+< espacio libre
+> 可用空间
+
+< memoria
+> 内存
+
+< procesador
+> 处理器
+
+< pantalla
+> 屏幕
+
+< programas al inicio
+> 启动程序
+
+< reinicios
+> 重启情况
+
+< Windows no devolvió este valor: 
+> Windows 没有恢复这个值： 
+
+< Windows se actualizó y tus ajustes siguen como los dejaste ({0}).
+> Windows 已更新，你的调整仍保持原样（{0}）。
+
+< Volvió 1 app que habías quitado
+> 你移除过的 1 个应用又回来了
+
+< Volvieron {0} apps que habías quitado
+> 你移除过的 {0} 个应用又回来了
+
+< 1 ajuste ya no está como lo dejaste
+> 有 1 项调整已不是你设置的样子
+
+< {0} ajustes ya no están como los dejaste
+> 有 {0} 项调整已不是你设置的样子
+
+< También volvió 1 app que habías quitado.
+> 你移除过的 1 个应用也回来了。
+
+< También volvieron {0} apps que habías quitado.
+> 你移除过的 {0} 个应用也回来了。
+
+< En estos días Windows pasó de la versión {0} a la {1}, y pudo ser eso.
+> Windows 最近从版本 {0} 变为 {1}，可能与此有关。
+
+< Pudo ser una actualización, otro programa o tú.
+> 可能是更新、其他程序或你自己改的。
+
+< Ver qué cambió
+> 查看变化
+
+< no existe
+> 不存在
+
+< Marca lo que quieras volver a dejar como estaba. Lo que desmarques se queda como está ahora y no te lo vuelvo a avisar.
+> 勾选你想恢复的项目。取消勾选的会保持现状，以后不再提醒。
+
+< {0}: quedó en {1}, ahora {2}
+> {0}：设置时为 {1}，现在为 {2}
+
+< Apps que volvieron
+> 又回来的应用
+
+< Márcala para quitarla otra vez, con sus datos locales.
+> 勾选即可再次移除，包括其本地数据。
+
+< Qué cambió desde que lo activaste
+> 开启之后发生了哪些变化
+
+< Guardar decisión
+> 保存选择
+
+< Volver a activar
+> 重新开启
+
+< Revisando tu PC…
+> 正在检查你的电脑…
+
+< Revisar de nuevo
+> 重新检查
+
+< Qué puede estar frenando tu PC, y si los cambios sirvieron de algo.
+> 哪些因素可能拖慢你的电脑，以及更改是否真的有用。
+
+< Antes y después
+> 之前与之后
+
+< Seguridad que puede costar rendimiento
+> 可能影响性能的安全功能
+
+< No encontré nada que explique lentitud
+> 没有发现能解释变慢的原因
+
+< Si igual lo sientes lento, fíjate cuándo pasa: solo con un programa, solo en internet o cuando se calienta.
+> 如果仍觉得慢，请留意出现的时机：只在某个程序里、只在上网时，还是在发热时。
+
+< Revisado y en orden: {0}.
+> 已检查且正常：{0}。
+
+< Encendida
+> 已开启
+
+< Apagada
+> 已关闭
+
+< Windows no lo informa
+> Windows 未提供信息
+
+< Integridad de memoria
+> 内存完整性
+
+< Protege el corazón de Windows de drivers maliciosos. Puede restar algunos FPS; en el uso diario casi no se nota.
+> 保护 Windows 核心免受恶意驱动影响。可能损失少量 FPS；日常使用几乎察觉不到。
+
+< Esta protección está apagada. Encenderla es más seguro y algunos juegos en línea la exigen; puede restar algunos FPS.
+> 此保护已关闭。开启更安全，而且部分网络游戏要求开启；可能损失少量 FPS。
+
+< Puedes verla en Seguridad de Windows > Seguridad del dispositivo > Aislamiento del núcleo.
+> 可在 Windows 安全中心 > 设备安全性 > 内核隔离 中查看。
+
+< Abrir Seguridad de Windows
+> 打开 Windows 安全中心
+
+< Medir el equipo
+> 测量电脑
+
+< Mide antes de cambiar nada
+> 在更改之前先测量
+
+< Reinicia, espera 5 minutos y mide. Después de aplicar tus cambios, repites lo mismo y Nítido compara.
+> 重启，等 5 分钟后测量。应用更改后再做一次同样的步骤，Nítido 会进行比较。
+
+< Medir ahora (30 segundos)
+> 立即测量（30 秒）
+
+< Ya tienes la medición de antes
+> 已有“之前”的测量
+
+< Del {0}: {1} de memoria en uso y {2} procesos.
+> {0}：已用内存 {1}，{2} 个进程。
+
+< Aplica tus cambios, reinicia, espera 5 minutos y mide otra vez.
+> 应用你的更改，重启，等 5 分钟后再测量一次。
+
+< Medir el después
+> 测量“之后”
+
+< Empezar de nuevo
+> 重新开始
+
+< Antes
+> 之前
+
+< Después
+> 之后
+
+< Diferencia
+> 差异
+
+< Menos memoria y menos procesos no significan más FPS. Esto muestra qué cambió en Windows, no en tus juegos.
+> 内存和进程减少并不代表 FPS 更高。这里显示的是 Windows 的变化，而不是游戏的变化。
+
+< Copiar resultado
+> 复制结果
+
+< Resultado copiado.
+> 结果已复制。
+
+< Repetir el después
+> 重新测量“之后”
+
+< ¿Empezar de nuevo?
+> 重新开始？
+
+< Se borran las dos mediciones y se toma una nueva de antes.
+> 将删除两次测量，并重新测量“之前”。
+
+< Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
+> 每次开启一项调整，Nítido 都会记下它留下的值。打开时会重新读取这些值并进行比较，如有不同就告诉你。它无法知道是谁改的：可能是 Windows 更新、其他程序，或你在设置中改的。
+
+< Nada se repone solo. Si vuelves a activar uno, después podrás apagarlo y regresará al valor que tenías antes de usar Nítido.
+> 不会自动恢复任何内容。如果重新开启某项，之后仍可关闭，并回到使用 Nítido 之前的值。
+
+< Durante 30 segundos, Nítido lee la memoria y el procesador una vez por segundo y se queda con el valor del medio, para que un salto suelto no engañe. También cuenta procesos, servicios y programas de inicio. El tiempo de arranque lo anota Windows por su cuenta; en algunos equipos no existe.
+> 在 30 秒内，Nítido 每秒读取一次内存和处理器，并取中间值，以免偶然的波动造成误导。它还会统计进程、服务和启动程序。开机时间由 Windows 自己记录；有些电脑上没有。
+
+< Para que la comparación sea justa, reinicia, espera 5 minutos sin abrir nada y recién ahí mide, las dos veces igual. Los cambios pequeños aparecen como "sin cambio apreciable", porque dos mediciones del mismo PC nunca salen idénticas.
+> 为了公平比较，请重启，等 5 分钟且不打开任何东西，然后再测量，两次都一样。小的变化会显示为“无明显变化”，因为同一台电脑的两次测量不可能完全相同。
+
+< Lee datos que Windows ya tiene: tipo y salud del disco, espacio, memoria, programas de inicio, reinicios pendientes, plan de energía, antivirus y pantalla. Los compara con límites simples. No cambia nada ni envía nada.
+> 它读取 Windows 已有的数据：磁盘类型和健康状况、空间、内存、启动程序、待重启、电源计划、杀毒软件和屏幕，并与简单的界限比较。不会更改或发送任何内容。
+
+< No puede ver la temperatura, el polvo, una memoria dañada ni un mal cable. Si todo sale bien y el PC sigue lento, revisa eso primero.
+> 它看不到温度、灰尘、损坏的内存或有问题的线缆。如果一切正常但电脑仍然很慢，请先检查这些。
+
+< Windows puede usar la virtualización del procesador para revisar los drivers en un lugar apartado, donde un programa malicioso no llega. Eso es la integridad de memoria. Cada revisión cuesta un poco de tiempo del procesador.
+> Windows 可以利用处理器的虚拟化功能，在恶意程序无法触及的独立区域检查驱动。这就是内存完整性。每次检查都会占用一点处理器时间。
+
+< En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
+> 在 2021 至 2023 年发布的测试中，游戏损失从几乎没有到约 15% 不等，在一款高端显卡上平均接近 5%。一些网络游戏的反作弊要求开启它。Nítido 会显示其状态，但不会关闭它：这是真正的保护，由你决定。
+
+< Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
+> 这台电脑由 {0} 管理。这些限制由其 IT 部门设置，因此 Nítido 不会更改。
+
+< No encontré bloqueos de otros programas.
+> 没有发现其他程序留下的限制。
+
+< Servicio {0}: desactivado
+> 服务 {0}:已禁用
+
+< automático
+> 自动
+
+< se enciende cuando hace falta
+> 需要时启动
+
+< Tarea {0}: apagada
+> 任务 {0}:已关闭
+
+< se borra
+> 删除
+
+< Nítido no puede saber quién los puso: pudo ser otro optimizador, un antivirus o tú. Revisa antes de aplicar. Todo queda en Historial y se puede deshacer.
+> Nítido 无法知道是谁设置的：可能是其他优化工具、杀毒软件，或你自己。应用前请先检查。一切都会记录在历史记录中，并可撤销。
+
+< Conviene quitarlos
+> 建议移除
+
+< Pueden estar así a propósito
+> 可能是有意设置的
+
+< Qué va a cambiar
+> 将更改的内容
+
+< y {0} más
+> 还有 {0} 项
+
+< Este equipo también tiene reglas en el Editor de directivas de grupo. Las que vengan de ahí van a volver: hay que quitarlas en gpedit.msc.
+> 这台电脑在组策略编辑器中也有规则。来自那里的限制会再次出现：需要在 gpedit.msc 中移除。
+
+< Encontré 1 bloqueo
+> 发现 1 项限制
+
+< Encontré {0} bloqueos
+> 发现 {0} 项限制
+
+< Quitar los marcados
+> 移除所选
+
+< Quitando bloqueos
+> 正在移除限制
+
+< Reparado: 
+> 已修复： 
+
+< Quedó a medias: 
+> 部分完成： 
+
+<  bloqueos quitados.
+>  项限制已移除。
+
+< Listo. Reinicia el equipo para que Windows lo note.
+> 完成。请重启电脑让 Windows 生效。
+
+< Windows protege algunos de sus servicios incluso del administrador. Reinicia y vuelve a buscar: varios se arreglan solos cuando Windows Update revive.
+> Windows 会保护部分服务，连管理员也无法更改。请重启后再搜索一次：Windows Update 恢复后，有几项会自行修复。
+
+< Se repararon {0} de {1}
+> 已修复 {0} / {1}
+
+< Buscando actualizaciones
+> 正在搜索更新
+
+< Preguntando a Windows Update…
+> 正在询问 Windows Update…
+
+< No hay actualizaciones pendientes.
+> 没有待安装的更新。
+
+< Encontradas: {0}
+> 找到：{0}
+
+< Windows no tiene nada pendiente ni bloqueado en este momento.
+> 目前 Windows 没有待安装或已阻止的更新。
+
+< Marca las que no quieres que se instalen. Desmárcalas cuando el problema esté resuelto.
+> 勾选你不想安装的更新。问题解决后再取消勾选。
+
+< Windows no permite bloquear esta
+> Windows 不允许阻止此更新
+
+< Driver
+> 驱动程序
+
+< Bloqueada
+> 已阻止
+
+< Seguridad
+> 安全
+
+< Las mensuales traen parches de seguridad: bloquéalas solo mientras Microsoft arregla el error. La del mes siguiente incluye lo mismo y llega como una actualización nueva.
+> 每月更新包含安全补丁：只在 Microsoft 修复问题期间阻止它。下个月的更新包含同样的内容，并会作为新的更新出现。
+
+< ¿No aparece la que buscas? Puede que ya esté descargada o instalada. En ese caso, pausa las actualizaciones unos días desde Configuración.
+> 没看到你要找的更新？它可能已经下载或安装。这种情况下，请在设置中暂停更新几天。
+
+< Bloquear una actualización de Windows
+> 阻止某一个 Windows 更新
+
+< Abrir Windows Update
+> 打开 Windows Update
+
+< No cambiaste nada.
+> 你没有更改任何内容。
+
+< Guardando bloqueos de actualizaciones
+> 正在保存更新阻止设置
+
+< Desbloqueada: 
+> 已取消阻止： 
+
+< Bloqueada: 
+> 已阻止： 
+
+< {0} dice que lo administra una organización
+> {0} 显示由组织管理
+
+< Incluye extensiones instaladas a la fuerza, que tú no puedes quitar desde el navegador. Es típico de programas no deseados.
+> 其中包括强制安装的扩展，你无法在浏览器中移除。这是流氓软件的典型特征。
+
+< Otro programa cambió opciones del navegador con directivas. Suelen ser de privacidad.
+> 其他程序通过策略更改了浏览器选项。通常与隐私有关。
+
+< Windows no permitió cambiar: {0}
+> Windows 不允许更改：{0}
+
+< Windows Update no respondió. 
+> Windows Update 没有响应。 
+
+< Actualización bloqueada: 
+> 已阻止更新： 
+
+< Actualización desbloqueada: 
+> 已取消阻止更新： 
+
+< Windows ya no ofrece esa actualización.
+> Windows 已不再提供该更新。
+
+< Quitarlas también de las cuentas nuevas de este PC, para que no vuelvan con una versión nueva de Windows
+> 同时从这台电脑的新账户中移除，避免升级到新版 Windows 后再次出现
+
+< Las otras cuentas que ya existen no cambian.
+> 其他已有的账户不受影响。
+
+< Destrabar una descarga de Windows Update
+> 解决 Windows Update 下载卡住
+
+< Reinicia sus servicios y su carpeta de descargas cuando una actualización se queda a medias.
+> 更新卡在一半时，重启其服务并重置下载文件夹。
+
+< Destrabar
+> 解决
+
+< Quitar lo que dejó otro optimizador
+> 清除其他优化工具留下的限制
+
+< Busca bloqueos que quedaron puestos: Windows Update apagado, opciones en gris, servicios desactivados. Tú eliges cuáles quitar.
+> 查找仍然存在的限制：Windows Update 被关闭、选项变灰、服务被禁用。由你选择移除哪些。
+
+< Solo la que te da problemas; las demás siguen llegando. Buscar puede tardar un par de minutos.
+> 只阻止有问题的那一个，其他更新照常。搜索可能需要几分钟。
+
+< Reparar Windows
+> 修复 Windows
+
+< Claro
+> 浅色
+
+< Oscuro
+> 深色
+
+< Igual que Windows
+> 跟随 Windows
+
+< Puro
+> 纯色
+
+< Modo
+> 模式
+
+< "Igual que Windows" cambia solo entre claro y oscuro.
+> “跟随 Windows”会自动在浅色和深色之间切换。
+
+< Fondo
+> 背景
+
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
+> 彩色会给背景加一点淡淡的颜色。纯色使用纯白或纯黑。
+
+< Color
+> 颜色
+
+< Solo apaga la IA: Copilot, Recall, Click to Do, el servicio de IA, y la de Edge, Chrome, el Bloc de notas y Paint.
+> 只关闭 AI:Copilot、Recall、Click to Do、AI 服务，以及 Edge、Chrome、记事本和画图中的 AI。
+
+< Pierdes la barra lateral de Edge. La app Copilot se desinstala aparte: Apps > Quitar apps de Windows.
+> 你会失去 Edge 侧边栏。Copilot 应用需另外卸载：应用 > 移除 Windows 应用。
+
+< Quedó un bloqueo puesto por otro programa
+> 其他程序留下了 1 项限制
+
+< Quedaron {0} bloqueos puestos por otros programas
+> 其他程序留下了 {0} 项限制
+
+< Afectan a Windows Update, la protección u otras partes importantes de Windows. Puedes ver cuáles son y quitarlos.
+> 它们影响 Windows Update、安全防护或 Windows 的其他重要部分。你可以查看并移除。
+
+< Ver cuáles
+> 查看详情
+
+< Quita Cocreador, el creador de imágenes, el relleno y borrado generativos y la opción de quitar fondos.
+> 移除画图的 Cocreator、图像生成、生成式填充和擦除，以及移除背景功能。
+
+< Que Copilot no vuelva solo
+> 不让 Copilot 自己回来
+
+< Impide que Windows lo ofrezca, lo fije en la barra o lo instale en cuentas nuevas. También quita "Preguntar a Copilot" del clic derecho.
+> 阻止 Windows 推荐它、把它固定到任务栏或安装到新账户。同时移除右键菜单中的“询问 Copilot”。
+
+< Servicio de IA solo cuando se pida
+> AI 服务仅在需要时运行
+
+< El servicio de IA de Windows deja de encenderse junto con el equipo. Si una app lo necesita, todavía puede llamarlo.
+> Windows 的 AI 服务不再随电脑启动。如果有应用需要，仍然可以调用它。
+
+< Edge sin IA
+> 无 AI 的 Edge
+
+< Quita Copilot, la barra lateral, la redacción con IA y el modelo que Edge descarga a tu disco. Edge mostrará "administrado por tu organización": es normal.
+> 移除 Copilot、侧边栏、AI 写作，以及 Edge 下载到磁盘的模型。Edge 会显示“由你的组织管理”:这是正常的。
+
+< Chrome sin IA
+> 无 AI 的 Chrome
+
+< Quita Gemini, el modo IA de la barra de direcciones, la ayuda para escribir y el modelo que Chrome descarga a tu disco. Chrome mostrará "administrado por tu organización": es normal.
+> 移除 Gemini、地址栏的 AI 模式、写作帮助，以及 Chrome 下载到磁盘的模型。Chrome 会显示“由你的组织管理”:这是正常的。
+
+< Quitar la app la borra de tu usuario, pero Windows puede volver a ofrecerla. Una directiva le prohíbe traer desde internet los íconos y apps que Microsoft elige para Inicio y la barra. Dos marcas le dicen al instalador automático que Copilot ya pasó por aquí. El resto apaga sus avisos y su opción del clic derecho.
+> 移除应用会将它从你的账户中删除，但 Windows 可能会再次推荐它。一条策略禁止 Windows 从网上获取 Microsoft 为开始菜单和任务栏挑选的图标和应用。两个标记告诉自动安装程序 Copilot 已经装过。其余的关闭它的提示和右键选项。
+
+< Copilot deja de aparecer por su cuenta. Las cuentas nuevas parten con una barra más vacía. Si lo quieres de vuelta, igual puedes instalarlo desde la Store.
+> Copilot 不再自己出现。新账户的任务栏会更空。如果你想要它，仍可从 Store 安装。
+
+< WSAIFabricSvc es el servicio que reparte las funciones de IA de Windows. De fábrica arranca con el equipo. Con el valor 3, queda en espera y solo se enciende si algo lo llama.
+> WSAIFabricSvc 是提供 Windows AI 功能的服务。默认随电脑启动。设为 3 后，它处于待命状态，只有被调用时才启动。
+
+< Un proceso menos al encender. Solo existe en versiones recientes de Windows 11; si no lo tienes, este ajuste no aparece.
+> 开机时少一个进程。它只存在于较新的 Windows 11 版本；如果你的电脑没有，这项调整不会显示。
+
+< Son directivas de Edge, las mismas que usan las empresas. Cada una apaga una función: el botón de Copilot, que lea la página abierta, la ayuda para escribir, la búsqueda con IA en tu historial y los temas generados. La última impide que descargue su propio modelo de IA.
+> 这些是 Edge 的策略，与企业使用的相同。每一条关闭一项功能：Copilot 按钮、读取当前页面、写作帮助、历史记录中的 AI 搜索和生成的主题。最后一条阻止它下载自己的 AI 模型。
+
+< Desaparecen el botón de Copilot y toda la barra lateral, también si la usabas para otras apps. Si el modelo ya estaba descargado, Edge lo borra.
+> Copilot 按钮和整个侧边栏会消失，即使你用它打开其他应用。如果模型已经下载，Edge 会将其删除。
+
+< Son directivas de Chrome, las mismas que usan las empresas. Cada una apaga una función: Gemini, el modo IA, la ayuda para escribir, la búsqueda con IA en tu historial y los temas generados. Otra impide que descargue su propio modelo de IA.
+> 这些是 Chrome 的策略，与企业使用的相同。每一条关闭一项功能：Gemini、AI 模式、写作帮助、历史记录中的 AI 搜索和生成的主题。另一条阻止它下载自己的 AI 模型。
+
+< Desaparecen esos botones y Chrome deja de descargar un modelo que ocupa unos 4 GB. Si no usas Chrome, no cambia nada.
+> 这些按钮会消失，Chrome 也不再下载约占 4 GB 的模型。如果你不用 Chrome，则没有任何变化。
+
+< Paint consulta cinco directivas al abrirse, una por cada función de IA. En 1, esa función no se carga.
+> 画图打开时会检查五条策略，每项 AI 功能一条。设为 1 时，该功能不会加载。
+
+< Menos íconos y, en algunas, menos actividad de fondo. Ocupan poco disco. Si marcas la opción de cuentas nuevas, Windows anota que no debe reponerlas al cambiar de versión; aun así Microsoft puede ofrecer alguna otra vez.
+> 图标更少，部分应用的后台活动也更少。它们占用的磁盘空间很小。如果勾选新账户选项，Windows 会记下在升级版本时不要恢复它们；即便如此，Microsoft 仍可能再次推荐某个应用。
+
+< Muchos optimizadores escriben directivas, que son las reglas que usan las empresas para bloquear opciones. Al desinstalarlos, esas reglas quedan. Nítido compara una lista de reglas, servicios y tareas conocidas con lo que Windows trae de fábrica, y te muestra lo que sobra. Lo que activaste en Nítido no aparece: eso se apaga en su propio interruptor.
+> 许多优化工具会写入策略，也就是企业用来锁定选项的规则。卸载这些工具后，规则仍会留下。Nítido 将一份已知的规则、服务和任务清单与 Windows 的默认状态比较，并显示多出来的部分。你在 Nítido 中开启的内容不会出现：请用它们各自的开关关闭。
+
+< Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
+> 变灰的选项会恢复，“由你的组织管理”会消失，Windows Update 也会恢复工作。如果移除隐私规则，Windows 会恢复默认的数据发送。它不能恢复已删除的应用或系统文件：那请使用“修复 Windows 文件”。
+
+< Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
+> Windows Update 为每个更新保存一个“隐藏”标记。Nítido 询问有哪些待安装的更新，并给你选择的更新加上该标记，与 Microsoft 官方的隐藏更新工具相同。
+
+< Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
+> 该更新不再自动安装，其他更新照常。当 Microsoft 发布替代它的更新时，新的更新仍会到来。
+
+< Sin color
+> 无颜色
+
+< Azul
+> 蓝色
+
+< Verde
+> 绿色
+
+< Rojo
+> 红色
+
+< Morado
+> 紫色
+
+< Naranja
+> 橙色
+
+< Windows Update está bloqueado
+> Windows Update 被阻止
+
+< Sin él no llegan los parches de seguridad. Al quitar esto, Windows vuelve a buscar actualizaciones.
+> 没有它就收不到安全补丁。移除后，Windows 会重新检查更新。
+
+< Actualizaciones en pausa por más de 2 meses
+> 更新已暂停超过 2 个月
+
+< Algún programa puso una fecha muy lejana. Windows solo permite 35 días por vez, y puedes volver a pausar desde Configuración.
+> 某个程序设置了很远的日期。Windows 每次只允许暂停 35 天，你可以在设置中再次暂停。
+
+< Windows está fijado en una versión
+> Windows 被固定在某个版本
+
+< Cuando esa versión deje de tener soporte, tu equipo se quedará sin parches.
+> 当该版本停止支持后，你的电脑将收不到补丁。
+
+< La protección de Windows está apagada
+> Windows 的安全防护已关闭
+
+< Son directivas que apagan Windows Defender o SmartScreen. Si usas otro antivirus, Windows igual los coordina solo.
+> 这些策略关闭了 Windows Defender 或 SmartScreen。如果你使用其他杀毒软件，Windows 也会自行协调。
+
+< Windows no te pregunta antes de dar permisos de administrador
+> Windows 授予管理员权限前不会询问
+
+< Con el Control de cuentas apagado, cualquier programa que abras puede cambiar todo el equipo sin avisar.
+> 关闭用户账户控制后，你打开的任何程序都可以在没有提示的情况下更改整台电脑。
+
+< Restaurar sistema está apagado
+> 系统还原已关闭
+
+< No se pueden crear ni usar puntos de restauración.
+> 无法创建或使用还原点。
+
+< Hay partes de Windows ocultas o prohibidas
+> Windows 的某些部分被隐藏或禁止
+
+< Impiden abrir herramientas como el Administrador de tareas, el Panel de control o el Editor del registro.
+> 它们会阻止你打开任务管理器、控制面板或注册表编辑器等工具。
+
+< La Microsoft Store está bloqueada
+> Microsoft Store 被阻止
+
+< Por eso no se pueden instalar ni actualizar apps como Fotos, Paint o la Calculadora.
+> 因此无法安装或更新照片、画图或计算器等应用。
+
+< Actualizaciones aplazadas o con restricciones
+> 更新被推迟或受限
+
+< Parches que llegan más tarde, drivers excluidos o reinicios limitados. Muchas personas lo dejan así a propósito.
+> 补丁延后到达、排除驱动程序或限制重启。很多人是有意这样设置的。
+
+< Directivas de privacidad
+> 隐私策略
+
+< Telemetría, ubicación, permisos de apps y sugerencias. Suelen estar puestas a propósito: quítalas solo si alguna opción de Configuración te aparece bloqueada y la necesitas.
+> 遥测、位置、应用权限和建议。通常是有意设置的：只有当设置中某个选项被锁定且你需要它时才移除。
+
+< Directivas contra la IA de Windows
+> 针对 Windows AI 的策略
+
+< Copilot, Recall y Click to Do. Suelen estar puestas a propósito.
+> Copilot、Recall 和 Click to Do。通常是有意设置的。
+
+< Directivas de Inicio, la búsqueda y la barra de juegos
+> 开始菜单、搜索和游戏栏的策略
+
+< Resultados web, Widgets, grabación de juegos y pantalla de bloqueo.
+> 网页结果、小组件、游戏录制和锁屏。
+
+< No se puede imprimir
+> 无法打印
+
+< El servicio de impresión está desactivado.
+> 打印服务已被禁用。
+
+< El Bluetooth está desactivado
+> 蓝牙已被禁用
+
+< Su servicio no puede encenderse. Si no usas Bluetooth, puede quedarse así.
+> 它的服务无法启动。如果你不用蓝牙，可以保持这样。
+
+< El Wi-Fi está desactivado
+> Wi-Fi 已被禁用
+
+< Su servicio no puede encenderse. Si usas cable, puede quedarse así.
+> 它的服务无法启动。如果你使用网线，可以保持这样。
+
+< El sonido está desactivado
+> 声音已被禁用
+
+< El servicio de audio no puede encenderse.
+> 音频服务无法启动。
+
+< Las notificaciones están desactivadas
+> 通知已被禁用
+
+< El servicio que las entrega no puede encenderse.
+> 负责推送通知的服务无法启动。
+
+< La búsqueda de Windows está desactivada
+> Windows 搜索已被禁用
+
+< Buscar en Inicio y en el Explorador funciona lento o no encuentra archivos.
+> 在开始菜单和文件资源管理器中搜索会很慢，或找不到文件。
+
+< La carga anticipada de programas está desactivada
+> 程序预加载已被禁用
+
+< En un disco mecánico ayuda a abrir más rápido. En un SSD casi no se nota.
+> 在机械硬盘上有助于更快打开程序。在 SSD 上几乎感觉不到。
+
+< Los temas de Windows están desactivados
+> Windows 主题已被禁用
+
+< Windows no puede aplicar colores ni fondos.
+> Windows 无法应用颜色和壁纸。
+
+< Algunas cámaras no funcionan
+> 部分摄像头无法使用
+
+< El servicio que comparte la cámara entre apps está desactivado.
+> 在应用之间共享摄像头的服务已被禁用。
+
+< La huella y la cara no funcionan
+> 指纹和人脸登录无法使用
+
+< El servicio de Windows Hello está desactivado.
+> Windows Hello 服务已被禁用。
+
+< Los solucionadores de problemas están desactivados
+> 疑难解答已被禁用
+
+< Windows no puede diagnosticar fallas por su cuenta.
+> Windows 无法自行诊断故障。
+
+< El servicio de ubicación está desactivado
+> 位置服务已被禁用
+
+< Mapas y el clima no pueden ubicarte. Puede ser a propósito.
+> 地图和天气无法定位你。可能是有意设置的。
+
+< Dorado
+> 金色
+
+< Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
+> 这台电脑上的 Windows Update 已关闭，因此没有可阻止的更新。如果是其他程序关闭的，可以在该程序中或在“修复”中重新开启。

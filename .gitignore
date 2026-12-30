@@ -1,0 +1,7 @@
+Nitido.exe
+NitidoPruebas.exe
+self.txt
+*.zip
+*.sha256
+paquete/
+__pycache__/

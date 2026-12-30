@@ -1,0 +1,4182 @@
+# Nítido - 日本語 (Japanese)
+# Traducción hecha con IA, pendiente de revisión por una persona nativa. / AI translation, pending review by a native speaker.
+# < texto original en español (no lo cambies)   |   > traducción
+
+< Algo falló: 
+> 問題が発生しました： 
+
+< Reportar
+> 報告
+
+< Inicio
+> ホーム
+
+< Ajustes de Windows
+> Windows の調整
+
+< Limpieza
+> クリーンアップ
+
+< Arranque
+> スタートアップ
+
+< Red
+> ネットワーク
+
+< Reparar
+> 修復
+
+< Inicio y teclas
+> ランチャーとキー
+
+< Historial
+> 履歴
+
+< Opciones
+> オプション
+
+< Buscar un ajuste
+> 調整項目を検索
+
+< Minimizar
+> 最小化
+
+< Maximizar
+> 最大化
+
+< Cerrar
+> 閉じる
+
+< Ver detalle
+> 詳細を表示
+
+< Abierto sin permisos de administrador: solo puedes cambiar lo de tu usuario.
+> 管理者権限なしで開いています。変更できるのは現在のユーザーの設定だけです。
+
+< Reabrir como administrador
+> 管理者として開き直す
+
+< Todavía está en curso: 
+> 実行中： 
+
+< Si cierras ahora, ese trabajo puede quedar a medias
+> 今閉じると、この作業が途中で終わる可能性があります
+
+<  y el que está en espera no se hará.
+>  。待機中の 1 件は実行されません。
+
+<  y los 
+>  。待機中の 
+
+<  que están en espera no se harán.
+>  件は実行されません。
+
+< Cerrar igual
+> それでも閉じる
+
+< Qué puede saber Microsoft de ti y cuánta publicidad te muestra Windows.
+> Microsoft があなたについて知り得ることと、Windows が表示する広告の量。
+
+< Cada interruptor se aplica al momento. Apagarlo devuelve lo que tenías antes.
+> 各スイッチはすぐに反映されます。オフにすると以前の状態に戻ります。
+
+< Cancelar
+> キャンセル
+
+< Todo listo
+> すべて完了
+
+< Terminado, con 1 falla
+> 完了、失敗 1 件
+
+< Terminado, con 
+> 完了、失敗 
+
+<  fallas
+>  件
+
+<  trabajos
+>  件の作業
+
+< Trabajando…
+> 処理中…
+
+< Falló: 
+> 失敗： 
+
+< Listo.
+> 完了しました。
+
+< En espera
+> 待機中
+
+< En curso
+> 実行中
+
+< Sacar
+> 取り消す
+
+< Hay cambios que se verán al reiniciar el Explorador.
+> エクスプローラーを再起動すると反映される変更があります。
+
+< Hay cambios que se verán al cerrar sesión y volver a entrar.
+> サインアウトして入り直すと反映される変更があります。
+
+< Hay cambios que se verán al reiniciar el equipo.
+> PC を再起動すると反映される変更があります。
+
+< Reiniciar Explorador
+> エクスプローラーを再起動
+
+< Avanzado
+> 上級者向け
+
+< Recomendado
+> おすすめ
+
+< Windows no dejó cambiar "
+> Windows が変更を許可しませんでした："
+
+< Necesita permisos de administrador
+> 管理者権限が必要です
+
+<  Requiere reiniciar.
+>  再起動が必要です。
+
+<  Se ve al volver a iniciar sesión.
+>  次回サインイン時に反映されます。
+
+< no existe, manda el de fábrica
+> 未設定（Windows の既定値を使用）
+
+< vacío
+> 空
+
+< Qué cambia exactamente
+> 具体的な変更内容
+
+< Valor
+> 値
+
+< (Predeterminado)
+> （既定）
+
+< Ahora dice
+> 現在の値
+
+< Si lo apagas, vuelve a
+> オフにすると戻る値
+
+< Si lo activas, dirá
+> オンにすると変わる値
+
+< Ver en el Editor del registro
+> レジストリ エディターで表示
+
+< Copiar ruta
+> パスをコピー
+
+< Ruta copiada.
+> パスをコピーしました。
+
+< 2 (automático)
+> 2（自動）
+
+< no está en este equipo
+> この PC にはありません
+
+< Servicio
+> サービス
+
+< Inicio ahora
+> 現在のスタートアップの種類
+
+< Si lo activas, quedará
+> オンにすると変わる値
+
+< Ver en Servicios
+> サービスで表示
+
+< Tarea programada
+> タスク スケジューラのタスク
+
+< Ahora está
+> 現在の状態
+
+< Comando al activar
+> オンにするときのコマンド
+
+< Comando al apagar
+> オフにするときのコマンド
+
+< Se ve 
+> 反映のタイミング： 
+
+< al momento o al abrir de nuevo el programa.
+> すぐに、またはプログラムを次に開いたとき。
+
+< al reiniciar el Explorador.
+> エクスプローラーの再起動後。
+
+< al cerrar sesión y volver a entrar, porque Windows lee este valor una sola vez, al iniciar.
+> サインアウトして入り直した後。Windows はこの値をサインイン時に一度だけ読み込むためです。
+
+< al reiniciar el equipo, porque Windows lee este valor una sola vez, al encender.
+> PC の再起動後。Windows はこの値を起動時に一度だけ読み込むためです。
+
+< Carpeta\nAcceso directo
+> フォルダー\nショートカット
+
+< Nuevo  (
+> 新規作成  (
+
+< Pruébalo aquí
+> ここで試す
+
+< Pasa el mouse por cada uno y compara la espera.
+> それぞれにマウスを合わせて、待ち時間を比べてください。
+
+< ¿Qué es lo que cambia Nítido?
+> Nítido は実際に何を変更しますか？
+
+< Casi siempre, un número en el registro de Windows. Léelo una vez y el resto se entiende solo.
+> ほとんどの場合、Windows のレジストリにある数値ひとつです。一度読めば、あとは自然に理解できます。
+
+<  de 
+>  / 
+
+<  recomendados activos
+>  件のおすすめがオン
+
+< Según tu gusto
+> お好みで
+
+< Avanzado: lee antes de activar
+> 上級者向け：オンにする前にお読みください
+
+< Activar recomendados
+> おすすめをオンにする
+
+< Sin resultados
+> 結果なし
+
+<  ajustes
+>  件の調整
+
+< Ningún ajuste menciona "
+> 次の語を含む調整はありません："
+
+< Que mencionan "
+> 次の語を含む調整："
+
+< Ya está todo activo: no hay nada que cambiar.
+> すでにすべてオンです。変更するものはありません。
+
+< Desmarca lo que no quieras. Todo se puede deshacer después desde Historial.
+> 不要なものはチェックを外してください。後から「履歴」ですべて元に戻せます。
+
+< Crear antes un punto de restauración (tarda un minuto)
+> 先に復元ポイントを作成する（約 1 分）
+
+< Si la Protección del sistema está apagada, se enciende para la unidad de Windows.
+> システムの保護がオフの場合、Windows のドライブで有効になります。
+
+< Aplicar
+> 適用
+
+< Creando punto de restauración…
+> 復元ポイントを作成中…
+
+< Continúo de todos modos: cada cambio queda guardado en Historial y se puede deshacer.
+> このまま続行します。すべての変更は「履歴」に保存され、元に戻せます。
+
+< Aplicado: 
+> 適用しました： 
+
+< Windows no lo permitió: 
+> Windows が許可しませんでした： 
+
+< No se pudo: 
+> 適用できませんでした： 
+
+<  ajustes aplicados.
+>  件の調整を適用しました。
+
+< Todos los ajustes recomendados están activos.
+> おすすめの調整はすべてオンです。
+
+< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
+> 件のおすすめの調整がオン。線 1 本が 1 件です。マウスを合わせると内容が表示されます。
+
+< Sugerido para tu PC
+> この PC におすすめ
+
+< Procesador
+> プロセッサ
+
+< Memoria
+> メモリ
+
+< Disco C:
+> ドライブ C:
+
+<  libres de 
+>  空き / 全体 
+
+<  % en uso
+>  % 使用中
+
+< Liberar espacio
+> 空き容量を増やす
+
+< Crear punto de restauración
+> 復元ポイントを作成
+
+< Punto de restauración
+> 復元ポイント
+
+< Creando…
+> 作成中…
+
+< revisa el detalle
+> 詳細を確認してください
+
+< Deshacer todo
+> すべて元に戻す
+
+< Elige según lo que buscas
+> 目的に合わせて選ぶ
+
+< Antes de cambiar algo verás la lista completa y podrás desmarcar lo que no quieras.
+> 変更の前に一覧がすべて表示され、不要なものはチェックを外せます。
+
+< Ahora mismo
+> 現在の状態
+
+< encendido hace 
+> 起動からの経過時間： 
+
+<  min
+>  分
+
+< Gráfica
+> グラフィックス
+
+< Disco
+> ディスク
+
+< Finalizar
+> 終了する
+
+< ¿Finalizar 
+> 終了しますか： 
+
+< Se cierran 
+> 閉じる対象： 
+
+< su proceso
+> このプログラムのプロセス
+
+< sus 
+> このプログラムの 
+
+<  procesos
+>  個のプロセス
+
+<  y perderás lo que no hayas guardado en ese programa.
+>  。保存していない内容は失われます。
+
+<  finalizado.
+>  を終了しました。
+
+< Windows no dejó finalizar 
+> Windows が終了を許可しませんでした： 
+
+< Proceso esencial de Windows: no se puede finalizar desde aquí.
+> Windows の重要なプロセスのため、ここからは終了できません。
+
+< de 
+> 全体 
+
+< Subida: 
+> アップロード： 
+
+< Más memoria
+> メモリ使用順
+
+< Más procesador
+> プロセッサ使用順
+
+< Soltar memoria
+> メモリを解放
+
+< Se soltaron 
+> 解放した量： 
+
+< . Es un alivio momentáneo: Windows la volverá a llenar para ir más rápido, y está bien que así sea.
+> 。一時的な効果です。Windows は速く動くためにメモリをまた使い始めますが、それが正常です。
+
+< Útil solo si tienes poca RAM. No acelera el equipo por sí mismo.
+> RAM が足りないときだけ役立ちます。これだけで PC が速くなるわけではありません。
+
+< Plan de energía
+> 電源プラン
+
+< En un PC de escritorio moderno, Equilibrado (Balanced) rinde casi igual en juegos y consume menos electricidad. Los planes Ultimate con otro nombre suelen ser copias del mismo.
+> 最近のデスクトップ PC では、「バランス」でもゲーム性能はほぼ同じで、消費電力は少なくなります。別名の「Ultimate」プランは、たいてい同じプランのコピーです。
+
+< Este equipo solo ofrece un plan. Es normal en laptops modernas: el modo de energía se elige en Configuración > Sistema > Energía.
+> この PC で選べるプランは 1 つだけです。最近のノート PC では普通のことで、電源モードは 設定 > システム > 電源 で選びます。
+
+< Usar
+> 使用する
+
+< Plan de energía cambiado.
+> 電源プランを変更しました。
+
+< Calculando…
+> 計算中…
+
+< Vacío
+> 空
+
+< Limpiar
+> クリーンアップ
+
+< ¿Borrar 
+> 削除しますか： 
+
+< Esto no se puede deshacer.
+> この操作は元に戻せません。
+
+<  Incluye todo lo que hay en la Papelera.
+>  ごみ箱の中身もすべて含まれます。
+
+<  Los archivos en uso se saltan solos.
+>  使用中のファイルは自動的にスキップされます。
+
+< Se liberaron 
+> 解放した容量： 
+
+<  archivos estaban en uso y se saltaron.
+>  個のファイルは使用中のためスキップしました。
+
+< seleccionados para borrar
+> 削除対象として選択中
+
+< Ver cuánto ganaría
+> どれだけ減るか確認
+
+< Calcular cuánto se puede compactar
+> 圧縮できる容量を計算
+
+< Preguntándole a Windows. Tarda un par de minutos.
+> Windows に問い合わせています。数分かかります。
+
+< DISM no entregó el cálculo (código 
+> DISM が計算結果を返しませんでした(コード 
+
+< Podrías recuperar hasta 
+> 回収できる最大容量： 
+
+< Buscar
+> 検索
+
+< Recorriendo tu carpeta de usuario…
+> ユーザー フォルダーを調べています…
+
+< Archivos más pesados
+> サイズの大きいファイル
+
+< Lista los más grandes de tu carpeta de usuario. Solo los muestra; tú decides qué borrar.
+> ユーザー フォルダー内の大きいファイルを一覧表示します。表示するだけで、削除するかどうかはあなたが決めます。
+
+< Compactar componentes de Windows
+> Windows コンポーネントを圧縮
+
+< Borra versiones viejas de archivos del sistema. Primero te dice cuánto ganarías, y ahí decides.
+> システム ファイルの古いバージョンを削除します。先にどれだけ減るかを表示し、その後で決められます。
+
+< Más espacio
+> さらに空き容量を増やす
+
+< Vale la pena.
+> 実行する価値があります。
+
+<  Windows también lo recomienda.
+>  Windows も推奨しています。
+
+< Es poco: probablemente no vale la pena.
+> わずかな量です。おそらく実行する必要はありません。
+
+< Respaldos de versiones viejas: 
+> 古いバージョンのバックアップ： 
+
+< Es un máximo; lo real suele ser algo menos. Tarda 10 minutos o más y después no podrás desinstalar algunas actualizaciones antiguas.
+> これは最大値で、実際は少し下回るのが普通です。10 分以上かかり、その後は一部の古い更新プログラムをアンインストールできなくなります。
+
+< Compactar
+> 圧縮する
+
+< Compactar Windows
+> Windows を圧縮
+
+< Puede tardar 10 minutos o más.
+> 10 分以上かかることがあります。
+
+< DISM devolvió 
+> DISM の戻り値： 
+
+< Listo. Se recuperaron 
+> 完了しました。回収した容量： 
+
+< Listo. No quedaba casi nada por recuperar.
+> 完了しました。回収できるものはほとんどありませんでした。
+
+< No hay archivos de más de 50 MB
+> 50 MB を超えるファイルはありません
+
+< Abrir ubicación
+> 場所を開く
+
+< Leyendo…
+> 読み込み中…
+
+<  programa se abre
+>  個のプログラムが
+
+<  programas se abren
+>  個のプログラムが
+
+<  con Windows. Apagar uno no lo desinstala: solo deja de abrirse solo.
+>  Windows と同時に開きます。オフにしてもアンインストールはされず、自動で開かなくなるだけです。
+
+< No se pudo cambiar: 
+> 変更できませんでした： 
+
+< Borrar
+> 削除
+
+< ¿Borrar "
+> スタートアップから削除："
+
+< Windows intenta abrir un programa que ya no está en tu PC:
+> Windows は、もう PC にないプログラムを開こうとしています：
+
+< Se borra solo esa línea. Si te equivocas, la recuperas en Historial.
+> この項目だけを削除します。間違えた場合は「履歴」から戻せます。
+
+< Borrado del arranque: 
+> スタートアップから削除しました： 
+
+< No se pudo borrar: 
+> 削除できませんでした： 
+
+< El programa ya no existe: solo quedó la línea.  ·  
+> プログラムはもう存在せず、項目だけが残っています。  ·  
+
+< Huérfano
+> 残骸
+
+< Seguridad: mejor dejarlo
+> セキュリティ：そのままを推奨
+
+< Ningún programa se abre con Windows.
+> Windows と同時に開くプログラムはありません。
+
+< Ver apps de la Store que se abren con Windows
+> Windows と同時に開くストア アプリを表示
+
+< Instalar
+> インストール
+
+< Quitar apps de Windows
+> Windows のアプリを削除
+
+< Programas instalados
+> インストール済みプログラム
+
+< Falta winget, el instalador oficial de Microsoft.
+> Microsoft 公式のインストーラー winget がありません。
+
+< Se instala desde la Microsoft Store con el nombre "Instalador de aplicación".
+> Microsoft Store で「アプリ インストーラー」という名前で入手できます。
+
+< Abrir la Store
+> ストアを開く
+
+< ID de winget
+> winget ID
+
+< Buscar: PDF, contraseñas…
+> 検索：PDF、パスワード…
+
+< Instalar 
+> インストール： 
+
+< Ya instalada
+> インストール済み
+
+< Agregar
+> 追加
+
+< Un ID de winget se ve así: Mozilla.Firefox
+> winget ID の例：Mozilla.Firefox
+
+<  agregado a la lista.
+>  を一覧に追加しました。
+
+< Actualizar todo
+> すべて更新
+
+< ¿Actualizar todos los programas?
+> すべてのプログラムを更新しますか？
+
+< winget descarga e instala la última versión de todo lo que reconozca, y acepta las licencias de esos programas por ti. Cierra lo que estés usando antes.
+> winget が認識できるすべてのプログラムの最新版をダウンロードしてインストールし、それらのライセンスに代わりに同意します。先に使用中のプログラムを閉じてください。
+
+< Actualizar
+> 更新
+
+< Actualizando programas
+> プログラムを更新中
+
+< Actualización: 
+> 更新： 
+
+< ¿No está en la lista?
+> 一覧にありませんか？
+
+< Escribe su ID de winget (se ve así: Mozilla.Firefox) y presiona Agregar.
+> winget ID（例：Mozilla.Firefox）を入力して「追加」を押してください。
+
+< ¿Instalar 1 programa?
+> 1 個のプログラムをインストールしますか？
+
+< ¿Instalar 
+> インストールしますか： 
+
+<  programas?
+>  個のプログラム
+
+< Se descargan con winget desde el sitio de cada editor, y se aceptan sus licencias por ti.
+> winget で各発行元のサイトからダウンロードし、ライセンスに代わりに同意します。
+
+< Instalando
+> インストール中
+
+< Instalación terminada.
+> インストールが完了しました。
+
+< Con problemas: 
+> 問題があったもの： 
+
+< Buscando apps preinstaladas…
+> プリインストール アプリを検索中…
+
+< No queda ninguna app preinstalada de la lista. Ya está limpio.
+> 一覧にあるプリインストール アプリは残っていません。すでにきれいな状態です。
+
+< Quitar
+> 削除
+
+< Quitar 
+> 削除： 
+
+< Prescindible
+> なくても可
+
+< Se quitan de tu usuario junto con sus datos locales. Puedes reinstalarlas gratis desde la Microsoft Store.
+> ローカル データと一緒にあなたのユーザーから削除されます。Microsoft Store から無料で再インストールできます。
+
+< Quitando apps
+> アプリを削除中
+
+< Quitada: 
+> 削除しました： 
+
+< No se pudo quitar: 
+> 削除できませんでした： 
+
+<  apps quitadas.
+>  個のアプリを削除しました。
+
+< Marcar prescindibles
+> なくてもよいものを選択
+
+< Apps que Windows trae de fábrica y tienes instaladas.
+> Windows に最初から入っていて、この PC にインストールされているアプリです。
+
+< Desinstalar
+> アンインストール
+
+< Filtrar
+> 絞り込み
+
+<  programas
+>  個のプログラム
+
+< ¿Desinstalar 
+> アンインストールしますか： 
+
+< Se abre el desinstalador del propio programa; ahí confirmas o cancelas.
+> プログラム自身のアンインストーラーが開きます。続行かキャンセルかはそこで選びます。
+
+< Abrir desinstalador
+> アンインストーラーを開く
+
+< Por nombre
+> 名前順
+
+< Por tamaño
+> サイズ順
+
+< En uso
+> 使用中
+
+< Cambiando DNS a 
+> DNS を変更中： 
+
+< . Si alguna página no abre, vuelve a Automático.
+> 。開けないページがある場合は「自動」に戻してください。
+
+< Medir velocidad
+> 速度を測定
+
+< sin respuesta
+> 応答なし
+
+< El más rápido desde tu conexión es 
+> この接続で最も速いのは： 
+
+< . Diferencias de menos de 10 ms no se notan.
+> 。10 ms 未満の差は体感できません。
+
+< Vaciar caché de DNS
+> DNS キャッシュをクリア
+
+< Cuando un sitio cambió de dirección y a ti no te abre.
+> サイトのアドレスが変わり、自分だけ開けないときに使います。
+
+< Vaciar
+> クリア
+
+< Caché de DNS
+> DNS キャッシュ
+
+< Restablecer la red
+> ネットワークをリセット
+
+< Para cuando nada conecta. Reinicia Winsock y TCP/IP; borra IP fijas y proxies. Requiere reiniciar.
+> 何も接続できないときに使います。Winsock と TCP/IP を初期化し、固定 IP とプロキシを消去します。再起動が必要です。
+
+< Restablecer
+> リセット
+
+< ¿Restablecer la red?
+> ネットワークをリセットしますか？
+
+< Perderás configuraciones manuales como IP fija o VPN mal instaladas. Las claves de Wi-Fi se mantienen.
+> 固定 IP などの手動設定や、正しく入っていない VPN の設定は失われます。Wi-Fi のパスワードは残ります。
+
+< Restableciendo la red
+> ネットワークをリセット中
+
+< Listo. Reinicia el equipo.
+> 完了しました。PC を再起動してください。
+
+< Ver tu configuración de red
+> ネットワーク設定を表示
+
+< Dirección IP, puerta de enlace y adaptadores.
+> IP アドレス、ゲートウェイ、アダプター。
+
+< Ver
+> 表示
+
+< Configuración de red
+> ネットワーク設定
+
+< El DNS traduce nombres de sitios a direcciones. Cambiarlo puede acelerar el primer clic y bloquear sitios, pero no aumenta tu velocidad de descarga.
+> DNS はサイト名をアドレスに変換します。変更すると最初の表示が速くなったり、サイトをブロックできたりしますが、ダウンロード速度は上がりません。
+
+< Servidor DNS
+> DNS サーバー
+
+< Herramientas
+> ツール
+
+< Reparar archivos de Windows
+> Windows のファイルを修復
+
+< Corre DISM y luego SFC, en el orden que recomienda Microsoft. Entre 10 y 30 minutos.
+> Microsoft が推奨する順に DISM、SFC を実行します。10 ~ 30 分かかります。
+
+< Reparando Windows
+> Windows を修復中
+
+< DISM terminó con código 
+> DISM が終了しました。コード 
+
+< . Paso 2 de 2: SFC
+> 。手順 2 / 2: SFC
+
+< Revisión terminada. Si reparó algo, reinicia.
+> 確認が完了しました。修復があった場合は再起動してください。
+
+< Terminó con avisos (DISM 
+> 警告付きで終了しました(DISM 
+
+< , SFC 
+> 、SFC 
+
+< ). Revisa el detalle.
+> )。詳細を確認してください。
+
+< Reparar winget
+> winget を修復
+
+< Vuelve a registrar el instalador de Microsoft cuando no responde.
+> Microsoft のインストーラーが応答しないときに再登録します。
+
+< abre la Store y actualiza "Instalador de aplicación"
+> ストアを開いて「アプリ インストーラー」を更新してください
+
+< Reconstruir caché de íconos
+> アイコン キャッシュを再構築
+
+< Si ves íconos en blanco o equivocados. La pantalla parpadea un segundo.
+> アイコンが白い、または違うものになっている場合に使います。画面が一瞬ちらつきます。
+
+< Reconstruir
+> 再構築
+
+< Caché de íconos
+> アイコン キャッシュ
+
+<  archivos de caché borrados; Windows los rehace solo.
+>  個のキャッシュ ファイルを削除しました。Windows が自動で作り直します。
+
+< Informe de batería
+> バッテリー レポート
+
+< Capacidad original contra la actual. Solo en laptops.
+> 本来の容量と現在の容量の比較。ノート PC のみ。
+
+< Generar
+> 作成
+
+< Informe de energía
+> 電力レポート
+
+< Observa 60 segundos y te resume qué gasta procesador y qué impide suspender.
+> 60 秒間観察し、プロセッサを使っているものとスリープを妨げているものをまとめます。
+
+< Revisar el disco
+> ディスクを確認
+
+< Estado de salud de tus unidades y revisión de errores en C:, sin reiniciar.
+> ドライブの状態と C: のエラーを、再起動せずに確認します。
+
+< Revisar
+> 確認
+
+< Sin errores en C:.
+> C: にエラーはありません。
+
+< chkdsk terminó con código 
+> chkdsk が終了しました。コード 
+
+< . Revisa el detalle.
+> 。詳細を確認してください。
+
+< Panel de control
+> コントロール パネル
+
+< Programas y características
+> プログラムと機能
+
+< Conexiones de red
+> ネットワーク接続
+
+< Sonido clásico
+> 従来のサウンド設定
+
+< Propiedades del sistema
+> システムのプロパティ
+
+< Administrar discos
+> ディスクの管理
+
+< Visor de eventos
+> イベント ビューアー
+
+< Características de Windows
+> Windows の機能
+
+< Restaurar sistema
+> システムの復元
+
+< Editor del registro
+> レジストリ エディター
+
+< Herramientas oficiales de Windows, con el resultado a la vista.
+> Windows の公式ツールを、結果が見える形で使えます。
+
+< Diagnóstico
+> 診断
+
+< Paneles clásicos
+> 従来のパネル
+
+< Observando 60 segundos…
+> 60 秒間観察しています…
+
+< Generando…
+> 作成中…
+
+< Windows no generó el informe (código 
+> Windows がレポートを作成しませんでした(コード 
+
+< Informe listo.
+> レポートの準備ができました。
+
+< Lo que más usó el procesador en ese minuto
+> この 1 分間にプロセッサを最も使ったもの
+
+< Ningún programa gastó lo suficiente como para aparecer. Excelente.
+> 目立ってプロセッサを使ったプログラムはありません。とても良い状態です。
+
+< Programas que no dejan dormir al PC
+> PC のスリープを妨げているプログラム
+
+< Ninguno.
+> なし。
+
+< . Es normal en juegos, videollamadas y videos abiertos. Si aparece algo que no usas, ciérralo.
+> 。ゲーム、ビデオ通話、動画の再生中は正常です。使っていないものがあれば閉じてください。
+
+< El informe completo habla de ahorro de energía. Que diga "errores" no significa que algo esté dañado.
+> 完全なレポートは省電力に関するものです。「エラー」とあっても、故障という意味ではありません。
+
+< Mostrar el archivo en su carpeta
+> ファイルをフォルダーで表示
+
+< Tu informe de energía
+> 電力レポート
+
+< Ver informe completo
+> 完全なレポートを表示
+
+< Carpeta de descargas renovada.
+> ダウンロード フォルダーを新しくしました。
+
+< Listo. En la ventana que se abrió, presiona "Buscar actualizaciones".
+> 完了しました。開いた画面で「更新プログラムのチェック」を押してください。
+
+< Pequeño
+> 小
+
+< Mediano
+> 中
+
+< Grande
+> 大
+
+< Ninguna
+> なし
+
+< Volver a mostrar 
+> 再表示： 
+
+< Todas las apps vuelven a verse en el inicio.
+> すべてのアプリがランチャーに再び表示されます。
+
+< Inicio a pantalla completa
+> 全画面ランチャー
+
+< Todas tus apps en una grilla, con buscador, calculadora y anclados. Clic derecho en una app para anclarla u ocultarla.
+> すべてのアプリをグリッドで表示し、検索、電卓、ピン留めが使えます。右クリックでピン留めや非表示ができます。
+
+< Abrir con la tecla Windows
+> Windows キーで開く
+
+< Las combinaciones como Win+E siguen igual. El botón de la barra y Ctrl+Esc abren el menú Inicio normal.
+> Win+E などの組み合わせはそのまま使えます。タスク バーのボタンと Ctrl+Esc では通常のスタート メニューが開きます。
+
+< Abrir con Alt + Espacio
+> Alt + Space で開く
+
+< Columnas
+> 列数
+
+< Tamaño de los íconos
+> アイコンのサイズ
+
+< Mostrar nombres
+> 名前を表示
+
+< Ordenar por uso
+> 使用回数順に並べる
+
+< Primero las que más abres. Este conteo se queda en tu equipo.
+> よく開くものが先頭に並びます。回数はこの PC の中だけに保存されます。
+
+< Apps ocultas
+> 非表示のアプリ
+
+< Usar un esquema típico
+> 一般的な配置を使う
+
+< Dar otra función a las teclas F
+> F キーに別の機能を割り当てる
+
+< Volumen, música o brillo sin mantener Fn. Con Ctrl, Alt o Shift siguen siendo las F de siempre (Alt+F4, Ctrl+F5).
+> Fn を押さずに音量、音楽、明るさを操作できます。Ctrl、Alt、Shift と一緒なら通常の F キーのままです（Alt+F4、Ctrl+F5）。
+
+< Programas donde no cambian
+> 変更しないプログラム
+
+< Ahí las F funcionan normal, para no romper atajos como F3 y F8 en AutoCAD.
+> ここでは F キーが通常どおり動くため、AutoCAD の F3 や F8 などのショートカットに影響しません。
+
+< Probar ahora
+> 今すぐ試す
+
+< Actívalo primero con el interruptor de arriba.
+> 先に上のスイッチをオンにしてください。
+
+< Teclas F
+> F キー
+
+< Mantener activo
+> 常に動作させる
+
+< Un proceso ligero se inicia con Windows, sin permisos de administrador. Queda un ícono junto al reloj para pausarlo o salir.
+> 管理者権限のない軽いプロセスが Windows と同時に起動します。時計の横のアイコンから一時停止や終了ができます。
+
+< No hay cambios que deshacer.
+> 元に戻す変更はありません。
+
+< ¿Deshacer 
+> 元に戻しますか： 
+
+< el cambio
+> この変更
+
+< los 
+> すべての 
+
+<  cambios
+>  件の変更
+
+< Cada valor vuelve exactamente a como estaba antes de usar Nítido. No recupera archivos borrados ni apps quitadas.
+> 各値は Nítido を使う前とまったく同じ状態に戻ります。削除したファイルやアプリは戻りません。
+
+< Deshaciendo
+> 元に戻しています
+
+<  cambios deshechos.
+>  件の変更を元に戻しました。
+
+< Deshecho
+> 元に戻し済み
+
+< Deshacer
+> 元に戻す
+
+< Deshecho: 
+> 元に戻しました： 
+
+<   ·  1 valor
+>   ·  値 1 件
+
+<  valores
+>  件の値
+
+< Qué cambió Nítido y qué había antes.
+> Nítido が変更した内容と、変更前の状態。
+
+< Todavía no has cambiado nada.
+> まだ何も変更していません。
+
+< Tema 
+> テーマ 
+
+< , en uso
+> 、使用中
+
+< Idioma
+> 言語
+
+< Espera a que termine el trabajo en curso.
+> 実行中の作業が終わるまでお待ちください。
+
+< No se pudo consultar la última versión. 
+> 最新バージョンを確認できませんでした。 
+
+< Hay una versión nueva: {0}. Tú tienes la {1}.
+> 新しいバージョンがあります：{0}。現在は {1} です。
+
+< Ver qué trae
+> 変更点を見る
+
+< Ya tienes la última versión.
+> 最新バージョンです。
+
+< Tu mensaje
+> メッセージ
+
+< ¿Qué hiciste, qué esperabas y qué pasó?
+> 何をして、どうなると思い、実際にはどうなりましたか？
+
+< ¿Qué te gustaría que hiciera Nítido y para qué lo usarías?
+> Nítido にどんな機能がほしいですか？何に使いますか？
+
+< ¿Qué texto está mal y cómo debería decir?
+> どの文章が間違っていて、どう書くべきですか？
+
+< Reuniendo datos…
+> データを集めています…
+
+< Datos técnicos incluidos
+> 含まれる技術情報
+
+< Incluir estos datos técnicos (sin tu nombre, correo ni IP)
+> この技術情報を含める（名前、メール、IP は含まれません）
+
+< Falla
+> 不具合
+
+< Idea
+> アイデア
+
+< Traducción
+> 翻訳
+
+< Se copia el texto y se abre la página del proyecto en GitHub: pégalo ahí con Ctrl+V. Necesitas una cuenta gratis, y lo que publiques lo verá cualquiera.
+> 文章がコピーされ、プロジェクトの GitHub ページが開きます。Ctrl+V で貼り付けてください。無料のアカウントが必要で、投稿は誰でも見られます。
+
+< Se copia el texto para que lo pegues en un correo o un chat.
+> 文章がコピーされるので、メールやチャットに貼り付けられます。
+
+< El reporte está vacío.
+> 報告が空です。
+
+< Otro programa está usando el portapapeles. Inténtalo de nuevo.
+> 別のプログラムがクリップボードを使用しています。もう一度お試しください。
+
+< Reporte copiado. Pégalo en la página que se abrió.
+> 報告をコピーしました。開いたページに貼り付けてください。
+
+< Reporte copiado. Pégalo donde quieras enviarlo.
+> 報告をコピーしました。送りたい場所に貼り付けてください。
+
+< Cuéntanos qué pasó
+> 何が起きたか教えてください
+
+< Copiar y abrir GitHub
+> コピーして GitHub を開く
+
+< Copiar reporte
+> 報告をコピー
+
+< Con color
+> 色付き
+
+< Guardar
+> 保存
+
+< Perfil de Nítido (*.json)|*.json
+> Nítido プロファイル (*.json)|*.json
+
+< Abrir
+> 開く
+
+< Ese archivo no es un perfil de Nítido.
+> このファイルは Nítido のプロファイルではありません。
+
+< Aplicar perfil
+> プロファイルを適用
+
+< Guardar mi configuración
+> 自分の設定を保存
+
+< Un archivo con tus ajustes activos y tus apps, para dejar otro equipo igual.
+> オンにした調整とアプリをまとめたファイルです。別の PC を同じ状態にできます。
+
+< Aplicar una configuración guardada
+> 保存した設定を適用
+
+< Primero ves la lista de cambios; tú confirmas.
+> 先に変更の一覧が表示され、その後で確認します。
+
+< Registro de la app
+> アプリのログ
+
+< Todo lo que Nítido hizo, línea por línea.
+> Nítido が行ったことすべてを 1 行ずつ記録しています。
+
+< Aún no hay registro.
+> ログはまだありません。
+
+< Lo que no vas a encontrar aquí
+> ここにはないもの
+
+< Nada que apague Windows Defender, el firewall o Windows Update para siempre: el equipo queda expuesto y no corre más rápido. Tampoco "limpiadores" del registro ni trucos de FPS sin evidencia.
+> Windows Defender、ファイアウォール、Windows Update を完全に止める機能はありません。PC が危険にさらされ、速くもなりません。レジストリの「クリーナー」や根拠のない FPS 向上の裏技もありません。
+
+< Sobre Nítido
+> Nítido について
+
+< Versión {0}. Sin cuentas, sin publicidad, sin telemetría. Solo usa internet cuando instalas programas, mides el DNS o buscas una versión nueva. Es de código abierto: cualquiera puede revisar qué hace.
+> バージョン {0}。アカウント、広告、テレメトリはありません。インターネットを使うのは、プログラムのインストール、DNS の測定、新しいバージョンの確認のときだけです。オープン ソースなので、何をしているか誰でも確認できます。
+
+< Nítido se cierra y se vuelve a abrir para cambiarlo.
+> 変更すると Nítido が閉じて開き直します。
+
+< Reportar una falla o proponer una idea
+> 不具合の報告やアイデアの提案
+
+< Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
+> 起きたことを書き、含まれるデータをその場で確認できます。Nítido が勝手に送信することはありません。
+
+< Escribir
+> 書く
+
+< Buscar versión nueva
+> 新しいバージョンを確認
+
+< Pregunta a GitHub cuál es la última. Si hay una, tú la descargas.
+> GitHub に最新版を問い合わせます。ある場合は自分でダウンロードします。
+
+< Avisarme de versiones nuevas al abrir
+> 起動時に新しいバージョンを知らせる
+
+< Apagado de fábrica. GitHub verá tu dirección IP, como al visitar cualquier página.
+> 既定ではオフです。普通のサイトを見るときと同じように、GitHub に IP アドレスが伝わります。
+
+< Página del proyecto
+> プロジェクト ページ
+
+< Código fuente, versiones y problemas conocidos.
+> ソース コード、バージョン、既知の問題。
+
+< Comentarios y versiones
+> ご意見とバージョン
+
+< Tema
+> テーマ
+
+< Tu configuración
+> あなたの設定
+
+< Inicio a pantalla completa y teclas de Nítido
+> Nítido の全画面ランチャーとキー
+
+< Silenciar
+> ミュート
+
+< Bajar volumen
+> 音量を下げる
+
+< Subir volumen
+> 音量を上げる
+
+< Canción anterior
+> 前の曲
+
+< Canción siguiente
+> 次の曲
+
+< Bajar brillo
+> 明るさを下げる
+
+< Subir brillo
+> 明るさを上げる
+
+< Recorte de pantalla
+> 画面の切り取り
+
+< Calculadora
+> 電卓
+
+< Abrir el inicio
+> ランチャーを開く
+
+< Nítido · Inicio
+> Nítido · ランチャー
+
+< Busca una app o escribe una cuenta
+> アプリを検索、または計算式を入力
+
+< Cargando tus apps…
+> アプリを読み込み中…
+
+< No tienes ninguna app con ese nombre.\nEnter busca "
+> この名前のアプリはありません。\nEnter でウェブ検索："
+
+<    (copiado)
+>    （コピー済み）
+
+< Desanclar
+> ピン留めを外す
+
+< Anclar arriba
+> 先頭にピン留め
+
+< Volver a mostrar
+> 再表示する
+
+< Ocultar
+> 非表示
+
+< Abrir Nítido
+> Nítido を開く
+
+< Pausar teclas y atajos
+> キーとショートカットを一時停止
+
+< Salir
+> 終了
+
+< Temporales de tus programas
+> プログラムの一時ファイル
+
+< Solo lo que lleva más de un día sin tocarse.
+> 1 日以上使われていないものだけ。
+
+< Temporales de Windows
+> Windows の一時ファイル
+
+< Restos de instaladores y actualizaciones, de más de un día.
+> インストーラーや更新の残り。1 日以上前のもの。
+
+< Informes de errores y volcados
+> エラー レポートとダンプ
+
+< Reportes de fallas que ya no sirven.
+> もう役に立たないクラッシュ レポート。
+
+< Registros antiguos de Windows
+> 古い Windows ログ
+
+< Archivos de registro de más de 30 días.
+> 30 日より前のログ ファイル。
+
+< Miniaturas
+> サムネイル
+
+< Windows las vuelve a crear al abrir cada carpeta.
+> フォルダーを開くと Windows が作り直します。
+
+< Caché de navegadores
+> ブラウザーのキャッシュ
+
+< No borra contraseñas, historial ni sesiones. Cierra el navegador antes; la primera visita a cada sitio será más lenta.
+> パスワード、履歴、ログイン状態は消えません。先にブラウザーを閉じてください。各サイトの初回表示は遅くなります。
+
+< Caché de sombreadores
+> シェーダー キャッシュ
+
+< Útil si un juego se ve corrupto tras cambiar de driver. Los juegos darán tirones mientras se regenera.
+> ドライバーの変更後にゲームの表示が乱れるときに役立ちます。作り直す間はカクつきます。
+
+< Descargas de Windows Update
+> Windows Update のダウンロード
+
+< Instaladores ya usados. Si hay una actualización pendiente, se vuelve a descargar.
+> 使用済みのインストーラー。保留中の更新がある場合は再度ダウンロードされます。
+
+< Papelera de reciclaje
+> ごみ箱
+
+< Revísala antes: esto no tiene vuelta atrás.
+> 先に中身を確認してください。元に戻せません。
+
+< Puedes borrarlo
+> 削除できます
+
+< No a mano
+> 手動での削除は不可
+
+< Tú decides
+> あなたが判断
+
+< Tu usuario
+> あなたのユーザー
+
+< Todo el equipo
+> PC 全体
+
+< El programa ya no existe
+> プログラムはもう存在しません
+
+< Editor desconocido
+> 発行元不明
+
+< Arranque: 
+> スタートアップ： 
+
+< Arranque huérfano borrado: 
+> スタートアップの残骸を削除： 
+
+< ID no válido: 
+> 無効な ID: 
+
+< ya estaba al día
+> 最新です
+
+< ya estaba instalado
+> インストール済みです
+
+< no se encontró en winget
+> winget に見つかりません
+
+< la descarga no coincide con la firma esperada; no se instaló
+> ダウンロードした内容が想定の署名と一致しないため、インストールしませんでした
+
+< instalado, falta reiniciar
+> インストール済み、再起動が必要です
+
+< falló (código 0x
+> 失敗しました(コード 0x
+
+< Automático
+> 自動
+
+< El que entrega tu router o compañía de internet.
+> ルーターやプロバイダーが提供するもの。
+
+< Rápido y con buena política de privacidad.
+> 高速で、プライバシー ポリシーも良好。
+
+< Muy estable. Google ve tus consultas.
+> とても安定。Google が問い合わせ内容を見られます。
+
+< Bloquea dominios maliciosos.
+> 悪意のあるドメインをブロックします。
+
+< Bloquea publicidad y rastreadores en todo el equipo.
+> PC 全体で広告とトラッカーをブロックします。
+
+< Cloudflare más bloqueo de sitios peligrosos.
+> Cloudflare に危険なサイトのブロックを加えたもの。
+
+< No hay una conexión activa.
+> 有効な接続がありません。
+
+< Adaptador no válido
+> 無効なアダプター
+
+< DNS no válido: 
+> 無効な DNS: 
+
+< No se pudo abrir 
+> 開けませんでした： 
+
+< Servicio 
+> サービス 
+
+<  devolvió 
+>  の戻り値： 
+
+< el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
+> 履歴に Nítido が認識できない変更が含まれているため、適用しませんでした
+
+< Apagado: 
+> オフにしました： 
+
+< No se pudo deshacer 
+> 元に戻せませんでした： 
+
+< Punto de restauración creado.
+> 復元ポイントを作成しました。
+
+< No se pudo crear el punto de restauración: 
+> 復元ポイントを作成できませんでした： 
+
+< ¿Cómo funciona?
+> しくみを見る
+
+< Cerrar explicación
+> 説明を閉じる
+
+< Qué pasa por dentro
+> 内部で起きること
+
+< Tipos de cambio
+> 変更の種類
+
+< Qué vas a notar
+> 体感できる変化
+
+<  — activo
+>  — オン
+
+<  — pendiente
+>  — 未適用
+
+< Disco virtual de Google Play Games: ahí viven tus juegos de Android. Se recupera desinstalando el juego o Play Games.
+> Google Play Games の仮想ディスクです。Android ゲームはここにあります。ゲームか Play Games をアンインストールすると容量が戻ります。
+
+< Disco virtual de Docker. Se limpia desde Docker.
+> Docker の仮想ディスクです。Docker から整理してください。
+
+< Archivos de un juego de Riot. Se va al desinstalarlo.
+> Riot のゲームのファイルです。アンインストールすると消えます。
+
+< Archivos de un juego de Steam. Desinstálalo desde Steam.
+> Steam のゲームのファイルです。Steam からアンインストールしてください。
+
+< Archivos de un juego de Epic. Desinstálalo desde Epic.
+> Epic のゲームのファイルです。Epic からアンインストールしてください。
+
+< Archivos de Minecraft. Cuidado: tus mundos están en esa carpeta.
+> Minecraft のファイルです。注意：ワールドはこのフォルダーにあります。
+
+< Parte de Anaconda (Python). Se va al desinstalar Anaconda.
+> Anaconda(Python)の一部です。Anaconda をアンインストールすると消えます。
+
+< Parte de Miniconda (Python). Se va al desinstalarlo.
+> Miniconda(Python)の一部です。アンインストールすると消えます。
+
+< Entornos y paquetes de Conda (Python).
+> Conda(Python)の環境とパッケージです。
+
+< Modelo de IA descargado con Ollama. Bórralo desde Ollama.
+> Ollama でダウンロードした AI モデルです。Ollama から削除してください。
+
+< Modelo de IA descargado. Si lo borras, se vuelve a descargar cuando un programa lo necesite.
+> ダウンロード済みの AI モデルです。削除しても、必要になればプログラムが再度ダウンロードします。
+
+< Temporal de un programa. Se va con Limpieza.
+> プログラムの一時ファイルです。「クリーンアップ」で消えます。
+
+< Caché de sombreadores. Se regenera al jugar.
+> シェーダー キャッシュです。プレイすると作り直されます。
+
+< Caché o datos de NVIDIA. La caché se limpia en Limpieza.
+> NVIDIA のキャッシュまたはデータです。キャッシュは「クリーンアップ」で消せます。
+
+< Datos de un navegador. Usa la limpieza de caché; a mano podrías perder sesiones.
+> ブラウザーのデータです。キャッシュのクリーンアップを使ってください。手動ではログイン状態を失うことがあります。
+
+< Archivos de Autodesk (AutoCAD, Revit). No los borres a mano.
+> Autodesk（AutoCAD、Revit）のファイルです。手動で削除しないでください。
+
+< Descarga hecha con XDM.
+> XDM でダウンロードしたファイルです。
+
+< Está en OneDrive: si lo borras aquí, también se borra en la nube.
+> OneDrive にあります。ここで削除するとクラウドからも消えます。
+
+< Disco virtual que usa 
+> 仮想ディスク。使用元： 
+
+< Datos que usa 
+> データ。使用元： 
+
+< . Si no usas ese programa, desinstálalo; no lo borres a mano.
+> 。使わないプログラムならアンインストールしてください。手動では削除しないでください。
+
+< Instalador descargado. Si ya instalaste el programa, sobra.
+> ダウンロードしたインストーラーです。インストール済みなら不要です。
+
+< Programa o instalador.
+> プログラムまたはインストーラーです。
+
+< Imagen de disco (instalador de Windows, Linux o un juego). Si ya la usaste, sobra.
+> ディスク イメージ（Windows、Linux、ゲームのインストーラー）です。使用済みなら不要です。
+
+< Archivo comprimido. Si ya lo extrajiste, sobra.
+> 圧縮ファイルです。展開済みなら不要です。
+
+< Datos de un juego o programa. Bórralo solo si es la carpeta de un instalador que ya usaste.
+> ゲームやプログラムのデータです。使用済みインストーラーのフォルダーにある場合だけ削除してください。
+
+< Video.
+> 動画です。
+
+< Proyecto de Revit. Los que terminan en .0001, .0002 son respaldos automáticos.
+> Revit のプロジェクトです。.0001、.0002 で終わるものは自動バックアップです。
+
+< Plano o modelo 3D.
+> 図面または 3D モデルです。
+
+< Imagen en alta calidad.
+> 高画質の画像です。
+
+< Buzón de Outlook. No lo borres a mano.
+> Outlook のメール データです。手動で削除しないでください。
+
+< Audio sin comprimir.
+> 非圧縮の音声です。
+
+< Disco de una máquina virtual.
+> 仮想マシンのディスクです。
+
+< Documento.
+> 文書です。
+
+< Descarga que quedó a medias.
+> 途中で止まったダウンロードです。
+
+< Archivo 
+> あなたの 
+
+<  tuyo.
+>  ファイルです。
+
+< Archivo sin tipo conocido.
+> 種類が不明なファイルです。
+
+< Cliente de League of Legends
+> League of Legends クライアント
+
+< Vanguard (antitrampas de Riot)
+> Vanguard（Riot のチート対策）
+
+< Windows: dibujo de ventanas
+> Windows: ウィンドウの描画
+
+< Windows: núcleo y drivers
+> Windows: カーネルとドライバー
+
+< Windows: escritorio y barra
+> Windows: デスクトップとタスク バー
+
+< Windows: indexado de búsqueda
+> Windows: 検索のインデックス作成
+
+< Ventana web de otra app (WebView2)
+> 別のアプリのウェブ画面（WebView2）
+
+< GitHub no entregó un número de versión válido.
+> GitHub から有効なバージョン番号が返りませんでした。
+
+< Reducir telemetría al mínimo
+> テレメトリを最小限にする
+
+< Pide a Windows enviar lo menos posible. En Home y Pro Microsoft igual conserva los datos "requeridos"; cero absoluto solo existe en Enterprise.
+> Windows に、送信をできるだけ減らすよう求めます。Home と Pro では、Microsoft は「必須」データを残します。完全なゼロは Enterprise だけです。
+
+< Apagar el servicio de telemetría
+> テレメトリ サービスをオフ
+
+< Desactiva "Experiencias del usuario y telemetría asociadas" (DiagTrack).
+> 「Connected User Experiences and Telemetry」(DiagTrack)を無効にします。
+
+< Apagar tareas de recolección
+> データ収集タスクをオフ
+
+< Desactiva las tareas programadas que inventarían tu equipo y lo reportan. También suelen causar disco al 100 % en equipos lentos.
+> PC の情報を調べて報告するスケジュール タスクを無効にします。遅い PC でディスク使用率が 100% になる原因にもなりがちです。
+
+< Quitar el ID de publicidad
+> 広告 ID を削除
+
+< Las apps ya no pueden usar un identificador único para seguirte.
+> アプリが固有の識別子であなたを追跡できなくなります。
+
+< Sin anuncios según tus datos de diagnóstico
+> 診断データに基づく広告なし
+
+< Windows deja de usar tu diagnóstico para sugerirte productos.
+> Windows が診断データを使って製品をすすめなくなります。
+
+< No guardar historial de actividad
+> アクティビティ履歴を保存しない
+
+< Windows no registra ni sube qué apps y documentos abres.
+> 開いたアプリや文書を Windows が記録もアップロードもしなくなります。
+
+< Sin reconocimiento de voz en la nube
+> オンライン音声認識なし
+
+< Tu voz no se envía a Microsoft. El dictado con Win+H deja de funcionar.
+> 声が Microsoft に送信されなくなります。Win+H の音声入力は使えなくなります。
+
+< No aprender de lo que escribes
+> 入力内容から学習しない
+
+< Desactiva la recolección de escritura, entrada de lápiz y contactos.
+> キー入力、手書き入力、連絡先の収集をオフにします。
+
+< No pedir tu opinión
+> 意見を求めない
+
+< Windows deja de mostrar encuestas y solicitudes de comentarios.
+> アンケートやフィードバックの依頼が表示されなくなります。
+
+< Búsqueda sin Bing
+> Bing なしの検索
+
+< Al buscar en Inicio aparecen solo tus cosas, no resultados web. Además se siente más rápido.
+> スタートで検索すると、ウェブの結果ではなく自分のものだけが表示されます。動作も速く感じます。
+
+< Desactivar Copilot integrado
+> 内蔵 Copilot をオフ
+
+< Quita el botón y la integración del sistema. La app Copilot se desinstala aparte, en Apps.
+> ボタンとシステムへの統合を取り除きます。Copilot アプリは「アプリ」で別にアンインストールします。
+
+< Bloquear Recall y Click to Do
+> Recall と Click to Do をブロック
+
+< Impide las capturas periódicas de pantalla con IA. Solo existe en equipos Copilot+, pero queda bloqueado por si llega.
+> AI による定期的な画面の保存を防ぎます。Copilot+ PC だけの機能ですが、念のためブロックします。
+
+< Sin apps instaladas a escondidas
+> 勝手にアプリを入れさせない
+
+< Evita que Windows instale juegos y apps promocionales por su cuenta.
+> Windows が宣伝用のゲームやアプリを勝手にインストールするのを防ぎます。
+
+< Sin consejos ni sugerencias
+> ヒントや提案なし
+
+< Apaga las notificaciones de "consejos" y las sugerencias dentro de Configuración.
+> 「ヒント」の通知と、「設定」内の提案をオフにします。
+
+< Sin "termina de configurar tu equipo"
+> 「デバイスのセットアップを完了」を表示しない
+
+< Quita la pantalla que insiste con Microsoft 365, OneDrive y Edge después de actualizar.
+> 更新後に Microsoft 365、OneDrive、Edge をすすめる画面をなくします。
+
+< Pantalla de bloqueo sin avisos
+> お知らせのないロック画面
+
+< Mantiene la foto, pero sin textos ni promociones encima.
+> 画像は残し、上に重なる文章や宣伝をなくします。
+
+< Explorador sin publicidad
+> 広告のないエクスプローラー
+
+< Quita los avisos de OneDrive y Microsoft 365 dentro del Explorador.
+> エクスプローラー内の OneDrive と Microsoft 365 のお知らせをなくします。
+
+< Menú Inicio sin recomendaciones promocionales
+> 宣伝のないスタート メニュー
+
+< Quita las apps sugeridas y los avisos de cuenta Microsoft.
+> おすすめアプリと Microsoft アカウントのお知らせをなくします。
+
+< No mostrar tu lista de idiomas a sitios web
+> 言語一覧をサイトに見せない
+
+< Un dato menos para identificarte en internet.
+> ネット上であなたを特定できる情報がひとつ減ります。
+
+< No compartir actualizaciones con otros equipos
+> 更新を他の PC と共有しない
+
+< Windows deja de usar tu conexión para repartir actualizaciones a otros PC.
+> Windows があなたの回線を使って他の PC に更新を配らなくなります。
+
+< Desactivar Asistencia remota
+> リモート アシスタンスをオフ
+
+< Cierra una puerta de acceso antigua que casi nadie usa. No afecta a AnyDesk ni a Escritorio remoto.
+> ほとんど使われていない古い入口を閉じます。AnyDesk やリモート デスクトップには影響しません。
+
+< Reducir telemetría de Office
+> Office のテレメトリを減らす
+
+< Office deja de enviar datos de diagnóstico opcionales y requeridos.
+> Office が任意および必須の診断データを送信しなくなります。
+
+< Edge sin extras
+> 余計な機能のない Edge
+
+< Quita compras, recompensas, noticias, recomendaciones y diagnóstico de Edge. Edge mostrará "administrado por tu organización": es normal.
+> Edge の買い物、特典、ニュース、おすすめ、診断をなくします。「組織によって管理されています」と表示されますが、正常です。
+
+< Bloc de notas sin IA
+> AI なしのメモ帳
+
+< Quita el botón de Copilot del Bloc de notas.
+> メモ帳から Copilot ボタンをなくします。
+
+< Paint sin IA
+> AI なしのペイント
+
+< No enviar informes de errores
+> エラー レポートを送信しない
+
+< Windows deja de reportar los programas que fallan. A Microsoft le será más difícil detectar y corregir esa falla.
+> 異常終了したプログラムを Windows が報告しなくなります。Microsoft がその不具合を見つけて直すのは難しくなります。
+
+< Bloquear la ubicación
+> 位置情報をブロック
+
+< Ninguna app podrá ubicarte. Deja de funcionar "Encontrar mi dispositivo": piénsalo bien si es una laptop.
+> どのアプリも位置を取得できなくなります。「デバイスを探す」も使えなくなるので、ノート PC ではよく考えてください。
+
+< No contar qué apps abres
+> 開いたアプリを数えない
+
+< Se pierden las listas de "más usadas" y el historial de Ejecutar.
+> 「よく使うアプリ」の一覧と「ファイル名を指定して実行」の履歴がなくなります。
+
+< Modo Juego activado
+> ゲーム モードをオン
+
+< Prioriza el juego en primer plano y frena tareas de fondo mientras juegas.
+> 手前のゲームを優先し、プレイ中はバックグラウンドの作業を抑えます。
+
+< Quitar la espera artificial al iniciar
+> 起動時の人工的な待ち時間をなくす
+
+< Windows demora a propósito tus programas de inicio; esto elimina esa pausa. Mejor no, si tienes disco mecánico.
+> Windows は起動プログラムをわざと遅らせています。その待ち時間をなくします。ハード ディスク（HDD）の場合はおすすめしません。
+
+< Menús que abren más rápido
+> メニューをより速く開く
+
+< Windows espera casi medio segundo antes de abrir un submenú. Esto acorta esa espera de 400 a 100 milisegundos.
+> Windows はサブメニューを開く前に約 0.5 秒待ちます。この待ち時間を 400 ミリ秒から 100 ミリ秒に縮めます。
+
+< Apagar grabación de juegos en segundo plano
+> バックグラウンドのゲーム録画をオフ
+
+< Libera GPU y RAM. Pierdes los clips con Win+Alt+G de Xbox Game Bar.
+> GPU と RAM の負荷を減らします。Xbox Game Bar の Win+Alt+G による録画は使えなくなります。
+
+< Apps de la Store sin segundo plano
+> ストア アプリをバックグラウンドで動かさない
+
+< Útil con 8 GB de RAM. Correo, WhatsApp y Alarmas pueden dejar de avisarte si están cerradas.
+> RAM が 8 GB の場合に便利です。閉じている間、メール、WhatsApp、アラームの通知が届かないことがあります。
+
+< Sin transparencias
+> 透明効果なし
+
+< Alivia la gráfica integrada.
+> 内蔵グラフィックスの負荷を減らします。
+
+< Sin animaciones de ventanas
+> ウィンドウのアニメーションなし
+
+< Todo aparece de golpe: se siente más rápido en equipos modestos.
+> すべてが一瞬で表示されます。性能の低い PC では速く感じます。
+
+< Programación de GPU por hardware
+> ハードウェア アクセラレータによる GPU スケジューリング
+
+< Requisito para DLSS Frame Generation. En gráficas antiguas puede no cambiar nada o empeorar.
+> DLSS フレーム生成に必要です。古い GPU では変化がないか、悪化することがあります。
+
+< Mouse sin aceleración
+> マウスの加速なし
+
+< El puntero se mueve siempre igual para la misma distancia. Preferible para juegos de disparos.
+> 同じ距離を動かせば、ポインターも常に同じだけ動きます。シューティング ゲーム向きです。
+
+< Apagado completo de verdad
+> 本当の完全シャットダウン
+
+< Desactiva el Inicio rápido. Arregla equipos que se despiertan solos o periféricos que fallan; el encendido tarda un poco más.
+> 高速スタートアップをオフにします。勝手に起動する PC や周辺機器の不具合に効果があります。起動は少し遅くなります。
+
+< Mapas sin conexión solo cuando los uses
+> オフライン マップは使うときだけ
+
+< Deja en manual el servicio que actualiza mapas descargados. Casi nadie los usa en un PC.
+> ダウンロードしたマップを更新するサービスを手動にします。PC で使う人はほとんどいません。
+
+< Agrupar los servicios de Windows
+> Windows のサービスをまとめる
+
+< Verás muchos menos procesos "svchost" y se libera algo de RAM. Es más orden que velocidad: no sube los FPS.
+> 「svchost」プロセスが大幅に減り、RAM が少し空きます。速さよりも整理のためで、FPS は上がりません。
+
+< Apagar el servicio de impresión
+> 印刷サービスをオフ
+
+< Solo si nunca imprimes desde este PC. También deja de funcionar "Imprimir en PDF".
+> この PC から一切印刷しない場合だけにしてください。「PDF に出力」も使えなくなります。
+
+< Eliminar la hibernación
+> 休止状態をなくす
+
+< Recupera varios GB en C:. No lo uses en una laptop: con batería agotada perderías lo que tenías abierto.
+> C: の容量が数 GB 戻ります。ノート PC では使わないでください。バッテリーが切れると、開いていた作業が失われます。
+
+< Apagar el indexado de búsqueda
+> 検索のインデックス作成をオフ
+
+< Solo si tienes disco duro mecánico y siempre está al 100 %. Las búsquedas de archivos quedan mucho más lentas.
+> HDD の使用率が常に 100% の場合だけにしてください。ファイル検索はかなり遅くなります。
+
+< Mostrar extensiones de archivo
+> ファイルの拡張子を表示
+
+< Ves si algo es .pdf o .pdf.exe. También es una medida de seguridad.
+> .pdf なのか .pdf.exe なのかがわかります。安全対策にもなります。
+
+< Explorador abre en "Este equipo"
+> エクスプローラーを「PC」で開く
+
+< En vez de Inicio o Acceso rápido.
+> ホームやクイック アクセスの代わりに。
+
+< Clic derecho en una app bloqueada y la cierras ahí mismo, sin Administrador de tareas.
+> 固まったアプリを右クリックして、その場で終了できます。タスク マネージャーは不要です。
+
+< Quitar Widgets
+> ウィジェットをなくす
+
+< Quita el clima y las noticias de la barra, junto con sus procesos.
+> タスク バーの天気とニュースを、そのプロセスごとなくします。
+
+< Quitar Noticias e intereses
+> 「ニュースと関心事項」をなくす
+
+< Quita el clima y las noticias de la barra.
+> タスク バーの天気とニュースをなくします。
+
+< Sin aviso de Teclas especiales
+> 固定キー機能の確認を出さない
+
+< Presionar Shift cinco veces ya no abre el cuadro que te saca del juego.
+> Shift を 5 回押しても、ゲームを中断させる画面が出なくなります。
+
+< Tema oscuro
+> ダーク テーマ
+
+< Para Windows y las apps que lo respetan.
+> Windows と、対応するアプリに適用されます。
+
+< Menú contextual clásico
+> 従来の右クリック メニュー
+
+< El clic derecho muestra todo de una vez, sin "Mostrar más opciones".
+> 「その他のオプションを確認」を開かなくても、すべての項目が一度に表示されます。
+
+< Barra de tareas a la izquierda
+> タスク バーを左寄せ
+
+< Inicio vuelve a la esquina.
+> スタートが隅に戻ります。
+
+< Ocultar búsqueda de la barra
+> タスク バーの検索を隠す
+
+< Sigues buscando con la tecla Windows.
+> Windows キーで引き続き検索できます。
+
+< Ocultar Vista de tareas
+> タスク ビューを隠す
+
+< Win+Tab sigue funcionando.
+> Win+Tab はそのまま使えます。
+
+< Reloj con segundos
+> 時計に秒を表示
+
+< Gasta un poco más de batería.
+> バッテリーを少し多く使います。
+
+< Mostrar archivos ocultos
+> 隠しファイルを表示
+
+< Verás AppData, .git y similares.
+> AppData や .git などが見えるようになります。
+
+< Explorador en vista compacta
+> エクスプローラーをコンパクト表示
+
+< Menos espacio entre archivos.
+> ファイルの間隔が狭くなります。
+
+< Ocultar Galería e Inicio del Explorador
+> エクスプローラーのギャラリーとホームを隠す
+
+< Panel izquierdo más limpio.
+> 左側のパネルがすっきりします。
+
+< Inicio con más anclados
+> スタートのピン留めを増やす
+
+< Reduce "Recomendaciones" y deja más espacio a tus apps.
+> 「おすすめ」を小さくし、アプリの場所を広げます。
+
+< No bajar el volumen durante las llamadas
+> 通話中に音量を下げない
+
+< Windows baja la música y el juego cuando detecta una llamada. Esto lo evita.
+> Windows は通話を検出すると音楽やゲームの音量を下げます。それを防ぎます。
+
+< Sin sonido al encender
+> 起動音なし
+
+< Windows deja de sonar cada vez que enciendes el PC.
+> PC の電源を入れるたびに鳴る音がなくなります。
+
+< Fondo de pantalla sin compresión
+> 壁紙を圧縮しない
+
+< Windows comprime los JPG al 85 %. Se nota al volver a poner el fondo.
+> Windows は JPG を 85% に圧縮します。壁紙を設定し直すと違いがわかります。
+
+< Bloq Num encendido al iniciar
+> 起動時に Num Lock をオン
+
+< También en la pantalla de contraseña.
+> パスワード画面でも有効です。
+
+< Avisar antes de instalar actualizaciones
+> 更新のインストール前に知らせる
+
+< Windows descarga las actualizaciones y te avisa; tú decides cuándo instalarlas. No las dejes para siempre: traen parches de seguridad.
+> Windows が更新をダウンロードして知らせ、いつインストールするかはあなたが決めます。セキュリティ修正が含まれるので、いつまでも先延ばしにしないでください。
+
+< Actualizaciones con calma
+> 更新を急がない
+
+< Parches de seguridad 4 días después y versiones nuevas un año después: otros se topan antes con los errores. En Windows Home no tiene efecto.
+> セキュリティ修正は 4 日後、新しいバージョンは 1 年後にします。不具合には他の人が先に気づきます。Windows Home では効果がありません。
+
+< Drivers fuera de Windows Update
+> Windows Update からドライバーを除外
+
+< Evita que Windows reemplace tu driver de NVIDIA o AMD. Tendrás que actualizarlos tú.
+> NVIDIA や AMD のドライバーを Windows が置き換えるのを防ぎます。更新は自分で行います。
+
+< Bloquear apps automáticas de fabricantes
+> メーカーの自動アプリをブロック
+
+< Windows no descarga por su cuenta los programas de tu mouse, impresora o teclado.
+> マウス、プリンター、キーボードのソフトを Windows が勝手にダウンロードしなくなります。
+
+< Bloquear software incrustado en la BIOS
+> BIOS に組み込まれたソフトをブロック
+
+< Impide que la placa o la laptop reinstale programas del fabricante después de formatear.
+> 再インストール後に、マザーボードやノート PC がメーカーのソフトを入れ直すのを防ぎます。
+
+< Permitir rutas de más de 260 caracteres
+> 260 文字を超えるパスを許可
+
+< Útil con Python, Git o Node en carpetas profundas. Solo sirve en programas que lo soportan.
+> 深いフォルダーで Python、Git、Node を使うときに便利です。対応プログラムでのみ有効です。
+
+< Pantalla azul con detalles técnicos
+> 技術情報付きのブルー スクリーン
+
+< Muestra los parámetros del error, no solo la carita triste.
+> 悲しい顔だけでなく、エラーの詳細な値も表示します。
+
+< Mensajes detallados al encender y apagar
+> 起動と終了時に詳しいメッセージ
+
+< Dice qué está haciendo en vez de "Espere…". Sirve para encontrar qué demora.
+> 「お待ちください…」の代わりに、何をしているかを表示します。遅い原因を探すのに役立ちます。
+
+< Preferir IPv4 sobre IPv6
+> IPv6 より IPv4 を優先
+
+< Solo si tu conexión tiene IPv6 defectuoso (páginas que tardan en empezar a cargar). No lo desactiva.
+> IPv6 に問題がある回線（ページの読み込みがなかなか始まらない）の場合だけ。IPv6 は無効になりません。
+
+< Privacidad, menos ruido y mejoras que no rompen nada.
+> プライバシーを守り、わずらわしさを減らします。何も壊さない改善です。
+
+< Pierdes el dictado por voz, los Widgets y los resultados web de Inicio.
+> 音声入力、ウィジェット、スタートのウェブ検索結果は使えなくなります。
+
+< PC modesto
+> 低スペック PC
+
+< Para 8 GB de RAM o menos: lo recomendado, con menos efectos y menos apps de fondo.
+> RAM 8 GB 以下向け。おすすめの内容に加え、効果とバックグラウンド アプリを減らします。
+
+< Pierdes también transparencias, animaciones y avisos de apps de la Store cerradas.
+> さらに、透明効果、アニメーション、閉じたストア アプリの通知がなくなります。
+
+< Gamer
+> ゲーマー
+
+< Lo recomendado, sin grabación de fondo y con la GPU organizando su propio trabajo.
+> おすすめの内容に加え、バックグラウンド録画をなくし、GPU が自分で作業を管理します。
+
+< Máxima privacidad
+> 最大のプライバシー
+
+< Todo lo que limita telemetría, anuncios, IA y rastreo. No toca apariencia ni rendimiento.
+> テレメトリ、広告、AI、追跡を制限するものすべて。外観と性能は変えません。
+
+< Pierdes la ubicación, Encontrar mi dispositivo y la lista de apps más usadas.
+> 位置情報、「デバイスを探す」、よく使うアプリの一覧が使えなくなります。
+
+< Sin IA
+> AI なし
+
+< Menos procesos
+> プロセスを減らす
+
+< Solo apaga lo que trabaja de fondo sin que lo pidas: telemetría, Widgets, Edge y apps de la Store.
+> 頼んでいないのにバックグラウンドで動くものだけをオフにします。テレメトリ、ウィジェット、Edge、ストア アプリです。
+
+< Libera algo de RAM. No sube los FPS por sí solo.
+> RAM が少し空きます。これだけで FPS は上がりません。
+
+< Navegadores
+> ブラウザー
+
+< Comunicación
+> コミュニケーション
+
+< Estudio y documentos
+> 学習と文書
+
+< Desarrollo
+> 開発
+
+< Multimedia
+> マルチメディア
+
+< Juegos
+> ゲーム
+
+< Utilidades
+> ユーティリティ
+
+< Diagnóstico y hardware
+> 診断とハードウェア
+
+< Componentes
+> コンポーネント
+
+< El asistente de IA de Microsoft.
+> Microsoft の AI アシスタント。
+
+< Centro de opiniones
+> フィードバック Hub
+
+< Para enviar comentarios a Microsoft.
+> Microsoft に意見を送るためのアプリ。
+
+< Obtener ayuda
+> 問い合わせ
+
+< Ayuda oficial de Microsoft. Algunos solucionadores de problemas la abren.
+> Microsoft の公式ヘルプ。一部のトラブルシューティングで使われます。
+
+< Noticias (Bing)
+> ニュース（Bing）
+
+< Portal de noticias.
+> ニュース ポータル。
+
+< El Tiempo (Bing)
+> 天気（Bing）
+
+< El pronóstico del tiempo.
+> 天気予報。
+
+< Búsqueda de Bing
+> Bing 検索
+
+< Agrega Bing a la búsqueda de Windows.
+> Windows の検索に Bing を加えます。
+
+< Solitario
+> ソリティア
+
+< Juegos de cartas. Trae publicidad.
+> カード ゲーム。広告があります。
+
+< Acceso a Office en la web. No borra Word ni Excel.
+> ウェブ版 Office への入口。Word や Excel は消えません。
+
+< Editor de video simple.
+> 簡単な動画編集ソフト。
+
+< Panel para programadores.
+> 開発者向けのダッシュボード。
+
+< Automatiza tareas repetitivas.
+> 繰り返しの作業を自動化します。
+
+< Películas y TV
+> 映画とテレビ
+
+< Reproductor de video antiguo.
+> 古い動画プレーヤー。
+
+< Noticias para Widgets. Alimenta las noticias de Widgets.
+> ウィジェット用のニュース。ウィジェットのニュースはここから来ます。
+
+< Outlook nuevo
+> 新しい Outlook
+
+< Correo y calendario.
+> メールと予定表。
+
+< Reuniones y chat.
+> 会議とチャット。
+
+< Listas de tareas.
+> やることリスト。
+
+< Notas rápidas
+> 付箋
+
+< Notas adhesivas en el escritorio. Respalda tus notas antes.
+> デスクトップに貼るメモ。先にメモをバックアップしてください。
+
+< Enlace móvil
+> スマートフォン連携
+
+< Conecta tu teléfono: mensajes, fotos y llamadas.
+> スマートフォンとつなぎます。メッセージ、写真、通話。
+
+< Dispositivos móviles
+> モバイル デバイス
+
+< Complemento de Enlace móvil.
+> スマートフォン連携の追加機能。
+
+< Asistencia rápida
+> クイック アシスト
+
+< Deja que otra persona te ayude a distancia.
+> 離れた場所から他の人に手伝ってもらえます。
+
+< Grabadora de sonidos
+> サウンド レコーダー
+
+< Graba con el micrófono.
+> マイクで録音します。
+
+< Alarmas, cronómetro y temporizador.
+> アラーム、ストップウォッチ、タイマー。
+
+< Cámara
+> カメラ
+
+< Usa la webcam.
+> ウェブカメラを使います。
+
+< Tienda y juegos de Xbox. Necesaria para Game Pass.
+> Xbox のストアとゲーム。Game Pass に必要です。
+
+< Panel de Win+G: grabar y ver rendimiento. Sin ella, Win+G muestra un aviso.
+> Win+G のパネル。録画と性能表示。ないと、Win+G を押したときに案内が出ます。
+
+< Windows guarda miles de sus opciones en una base de datos interna llamada registro. Es como una libreta gigante: cada línea tiene una ubicación, un nombre y un valor. Windows y los programas leen esas líneas y actúan según lo que dicen. Muchas no tienen botón en Configuración, pero existen igual.\n\nNítido anota el valor que tienes, escribe uno nuevo y listo: no instala nada ni modifica archivos de Windows. Por eso se puede deshacer, basta con volver a escribir lo que decía antes.
+> Windows は何千もの設定を、レジストリという内部のデータベースに保存しています。巨大なノートのようなもので、各行に場所、名前、値があります。Windows やプログラムはその行を読み、書かれているとおりに動きます。「設定」にボタンがないものも多いのですが、確かに存在します。\n\nNítido は今の値を記録し、新しい値を書き込むだけです。何もインストールせず、Windows のファイルも変更しません。だから元に戻せます。前の内容を書き戻せばよいのです。
+
+< Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
+> 変更には 3 種類あります。レジストリの値は設定項目です。サービスは、Windows がバックグラウンドで動かし続ける、画面のないプログラムです。スケジュール タスクは、Windows が一定の間隔で自動実行するものです。パスに 「Policies」 とあればポリシーで、企業が PC を管理するのと同じしくみであり、「設定」の内容より優先されます。
+
+< Las partes de Windows que reportan datos consultan primero este valor para saber cuánto pueden enviar. El 0 pide el nivel más bajo. Windows Home y Pro no aceptan el cero total y lo tratan como "solo lo requerido": datos del equipo, versión y errores básicos.
+> データを報告する Windows の各部分は、まずこの値を見て、どこまで送ってよいかを確認します。0 は最も低いレベルです。Home と Pro は完全なゼロを受け付けず、「必須のみ」として扱います。デバイスの情報、バージョン、基本的なエラーです。
+
+< Nada en el día a día. Se envían menos datos y en Configuración esa opción aparecerá administrada.
+> 日常では変化ありません。送信されるデータが減り、「設定」ではその項目が管理対象と表示されます。
+
+< DiagTrack es el programa de fondo que junta los datos de diagnóstico, los empaqueta y los envía a Microsoft. Cada servicio tiene un número que dice cómo arranca: 2 es automático y 4 es desactivado. Al ponerlo en 4, Windows ya no lo inicia.
+> DiagTrack は、診断データを集めてまとめ、Microsoft に送るバックグラウンド プログラムです。各サービスには起動方法を示す数字があり、2 は自動、4 は無効です。4 にすると、Windows は起動しなくなります。
+
+< Un proceso menos y algo menos de uso de disco y red. No esperes un salto de velocidad.
+> プロセスが 1 つ減り、ディスクと通信の使用も少し減ります。大きな速度向上は期待しないでください。
+
+< Son tareas que Windows ejecuta por su cuenta cuando el PC está quieto. Una recorre tus programas y drivers para ver si sirven en la próxima versión de Windows y otra envía estadísticas de uso. Apagarlas es como quitar esas citas del calendario: el programa sigue ahí, pero nadie lo llama.
+> PC が使われていないときに Windows が自動で行うタスクです。1 つは、次の Windows で使えるかどうかプログラムとドライバーを調べ、もう 1 つは使用統計を送ります。オフにするのは、カレンダーから予定を消すようなものです。プログラムは残りますが、呼び出されなくなります。
+
+< En un disco mecánico se puede notar, porque leían muchos archivos. En un SSD, casi nada. Windows podría tardar más en ofrecerte la próxima versión.
+> 多くのファイルを読むため、HDD では違いを感じるかもしれません。SSD ではほとんど変わりません。次のバージョンの案内が遅れることがあります。
+
+< Windows crea un código único para tu usuario. Si dos apps lo leen, sus redes de publicidad saben que eres la misma persona y juntan lo que hiciste en ambas. Con el valor en 0, Windows no les entrega ese código.
+> Windows はユーザーごとに固有のコードを作ります。2 つのアプリがそれを読むと、広告ネットワークは同じ人だとわかり、両方での行動を結び付けます。0 にすると、Windows はそのコードを渡しません。
+
+< Verás la misma cantidad de anuncios, pero menos personalizados. No afecta a los anuncios del navegador, que usan otros métodos.
+> 広告の数は同じですが、個人に合わせたものではなくなります。ブラウザーの広告は別の方法を使うため影響しません。
+
+< Microsoft puede usar tus datos de diagnóstico para decidir qué sugerirte. Este permiso conecta ambas cosas y aquí se corta: los datos dejan de usarse para eso.
+> Microsoft は診断データを使って、何をすすめるかを決めることがあります。この許可が両者をつないでおり、ここで切り離します。データはその目的に使われなくなります。
+
+< Menos sugerencias a la medida. Nada más cambia.
+> 個人に合わせた提案が減ります。ほかは変わりません。
+
+< Windows puede llevar una lista de apps, archivos y sitios que abriste para mostrártela en tus otros equipos. Son dos permisos: uno para anotar y otro para subirlo a tu cuenta. Se apagan los dos.
+> Windows は、開いたアプリ、ファイル、サイトの一覧を記録し、他のデバイスで表示することができます。許可は 2 つで、記録するものとアカウントに送るものです。両方をオフにします。
+
+< Nada si no usabas esa función, que Microsoft fue retirando. Los archivos recientes del Explorador siguen igual.
+> この機能を使っていなければ影響ありません。Microsoft も段階的に廃止しています。エクスプローラーの最近使ったファイルは変わりません。
+
+< Para reconocer mejor lo que dices, Windows graba el audio y lo procesa en servidores de Microsoft. Ese permiso queda en "no aceptado", así que el audio no sale por esta vía.
+> 話した内容をより正確に認識するため、Windows は音声を録音して Microsoft のサーバーで処理します。その許可を「未承諾」にするので、この経路では音声が外に出ません。
+
+< Deja de funcionar el dictado de Win+H. El micrófono sigue normal en Zoom, Discord y juegos.
+> Win+H の音声入力が使えなくなります。マイクは Zoom、Discord、ゲームで通常どおり使えます。
+
+< Windows arma un diccionario personal mirando lo que escribes y tus contactos, para adivinar la próxima palabra. Los valores "Restrict" en 1 le prohíben juntar texto y trazos nuevos, y "HarvestContacts" en 0 le impide leer tus contactos.
+> Windows は入力内容と連絡先から個人用の辞書を作り、次の言葉を予測します。「Restrict」 の値を 1 にすると新しい文字や筆跡の収集を禁止し、「HarvestContacts」 を 0 にすると連絡先の読み取りを止めます。
+
+< Las sugerencias del teclado en pantalla serán menos personales. Con teclado físico no notas nada.
+> 画面キーボードの候補が個人向けではなくなります。普通のキーボードでは何も変わりません。
+
+< Windows revisa cuántas veces puede pedirte opinión en un período. Al dejar esa cuota en 0, nunca le toca preguntar.
+> Windows は、一定期間に何回意見を求めてよいかを確認します。その回数を 0 にすると、尋ねる番が来ません。
+
+< Desaparecen avisos del tipo "¿qué tan probable es que recomiendes Windows?".
+> 「Windows をすすめる可能性はどのくらいですか？」のような表示がなくなります。
+
+< Cada letra que escribes en la búsqueda de Inicio se envía a Bing para traer resultados web, y el panel espera esa respuesta. Los dos valores le dicen al buscador que se quede solo con lo que hay en tu PC.
+> スタートの検索に入力した文字は 1 文字ごとに Bing に送られ、ウェブの結果を取得します。画面はその返事を待ちます。この 2 つの値で、検索の対象を PC の中だけにします。
+
+< Este sí se nota: resultados más rápidos y sin páginas web que no pediste. Pierdes el clima y las cuentas rápidas que respondía Bing.
+> これは体感できます。結果が速く、頼んでいないウェブ ページも出ません。Bing が答えていた天気や簡単な計算は使えなくなります。
+
+< Una directiva le dice a Windows que no cargue su panel de Copilot, y el otro valor esconde el botón. En versiones nuevas Copilot pasó a ser una app común, y a esa la directiva no siempre le hace efecto.
+> ポリシーで Copilot パネルを読み込まないよう指示し、もう 1 つの値でボタンを隠します。新しいバージョンでは Copilot が普通のアプリになり、ポリシーが効かないこともあります。
+
+< Se va el botón. Si la app sigue ahí, quítala en Apps > Quitar apps de Windows.
+> ボタンがなくなります。アプリが残っている場合は、アプリ > Windows のアプリを削除 で削除してください。
+
+< Recall toma fotos de tu pantalla cada pocos segundos y las indexa con IA para que después busques lo que viste. Tres directivas lo bloquean: una impide guardar las capturas, otra no deja activar la función y la tercera apaga Click to Do, que analiza lo que hay en pantalla.
+> Recall は数秒ごとに画面を撮影し、AI で索引を作って、見たものを後で探せるようにします。3 つのポリシーで防ぎます。1 つは画像の保存を禁止し、もう 1 つは機能を有効にできなくし、3 つ目は画面の内容を分析する Click to Do をオフにします。
+
+< Hoy, nada: solo funciona en laptops Copilot+ con un chip especial. Es una precaución.
+> 今のところ変化はありません。専用チップを載せた Copilot+ ノート PC でのみ動く機能です。念のための対策です。
+
+< Windows tiene un "entregador de contenido" que descarga apps promocionales y pone sus íconos en Inicio. Estos valores son sus permisos, y en 0 deja de instalar cosas nuevas.
+> Windows には、宣伝用アプリをダウンロードしてスタートにアイコンを置く「コンテンツ配信」のしくみがあります。これらの値はその許可で、0 にすると新しいものを入れなくなります。
+
+< No aparecerán juegos ni apps que no instalaste. Las que ya llegaron se quitan en Apps.
+> 入れた覚えのないゲームやアプリが出てこなくなります。すでにあるものは「アプリ」で削除します。
+
+< El mismo entregador de contenido tiene canales numerados. Los que se apagan aquí son los de consejos en notificaciones y las sugerencias que aparecen dentro de Configuración.
+> 同じコンテンツ配信には番号付きのチャンネルがあります。ここでオフにするのは、通知のヒントと「設定」内の提案です。
+
+< Menos notificaciones inútiles. Se nota a los pocos días.
+> 不要な通知が減ります。数日で違いがわかります。
+
+< Después de algunas actualizaciones, Windows revisa dos permisos y, si están en 1, te muestra a pantalla completa la invitación a configurar OneDrive, Microsoft 365 y Edge. En 0, se salta ese paso.
+> 一部の更新後、Windows は 2 つの許可を確認し、1 なら OneDrive、Microsoft 365、Edge の設定をすすめる全画面を表示します。0 ならその手順を飛ばします。
+
+< No más pantalla azul de "terminemos de configurar" justo cuando ibas a usar el PC.
+> PC を使おうとしたときに「セットアップを完了しましょう」という画面が出なくなります。
+
+< La pantalla de bloqueo carga una foto y, encima, una capa de texto con datos y promociones. Se apaga solo esa capa.
+> ロック画面は画像を読み込み、その上に豆知識や宣伝の文字を重ねます。オフにするのはその文字の層だけです。
+
+< La foto se mantiene, sin textos encima.
+> 画像は残り、上に文字は出ません。
+
+< OneDrive y otros servicios de nube pueden poner avisos dentro del Explorador, y Microsoft usa ese espacio para ofrecer suscripciones. El valor en 0 cierra ese espacio.
+> OneDrive などのクラウド サービスはエクスプローラー内にお知らせを表示でき、Microsoft はその場所で定期購入をすすめます。0 にするとその場所を閉じます。
+
+< Sin franjas de publicidad en tus carpetas. También se ocultan avisos de sincronización legítimos, pero OneDrive sigue funcionando.
+> フォルダーに広告の帯が出なくなります。正当な同期のお知らせも隠れますが、OneDrive は動き続けます。
+
+< El menú Inicio reserva espacio para apps recomendadas de la Store y avisos de tu cuenta Microsoft. Son dos permisos separados, y se apagan ambos.
+> スタート メニューには、おすすめのストア アプリと Microsoft アカウントのお知らせの場所があります。許可は 2 つに分かれていて、両方をオフにします。
+
+< Inicio muestra solo tus archivos y apps recientes.
+> スタートには最近使ったファイルとアプリだけが表示されます。
+
+< Windows puede entregar a los sitios la lista de idiomas que tienes instalados. Sirve para mostrarte la página en tu idioma, pero sumado a otros datos ayuda a reconocer tu PC entre miles.
+> Windows は、インストールされている言語の一覧をサイトに渡すことができます。自分の言語でページを表示するためですが、他の情報と組み合わせると、何千台もの中からあなたの PC を見分ける手がかりになります。
+
+< Casi nada: tu navegador maneja su propia lista de idiomas.
+> ほとんどありません。ブラウザーは独自の言語一覧を使います。
+
+< Para ahorrar ancho de banda, Windows puede descargar actualizaciones desde otros PC y también repartir las que ya tienes. Según tu versión, eso ocurre solo dentro de tu red o también con equipos de internet. El modo 0 significa descargar solo desde los servidores de Microsoft, sin compartir.
+> 通信量を抑えるため、Windows は他の PC から更新を受け取ったり、自分の更新を配ったりできます。バージョンにより、自分のネットワーク内だけの場合と、インターネット上の PC も含む場合があります。モード 0 は Microsoft のサーバーからのみダウンロードし、共有しません。
+
+< Tu conexión no se usa para subir actualizaciones. Si tienes varios PC en casa, cada uno descarga lo suyo.
+> 回線が更新のアップロードに使われません。家に複数の PC がある場合は、それぞれが自分でダウンロードします。
+
+< Asistencia remota deja que otra persona vea y controle tu PC si la invitas. Al ponerlo en 0, Windows rechaza esas invitaciones.
+> リモート アシスタンスは、招待した相手があなたの PC を見たり操作したりできる機能です。0 にすると、Windows はその招待を拒否します。
+
+< Nada, salvo que la uses. AnyDesk, Parsec y Escritorio remoto son otra cosa y siguen igual.
+> 使っていなければ変化ありません。AnyDesk、Parsec、リモート デスクトップは別のもので、そのまま使えます。
+
+< Word, Excel y las demás apps de Office leen esta directiva antes de enviar datos de uso. Hay tres niveles: 1 envía lo requerido, 2 agrega lo opcional y 3 no envía ninguno de los dos.
+> Word、Excel などの Office アプリは、使用データを送る前にこのポリシーを読みます。3 段階あり、1 は必須のみ、2 は任意も追加、3 はどちらも送りません。
+
+< Nada en el uso diario. Office aún se conecta para validar tu licencia y usar OneDrive.
+> 日常の使用に変化はありません。ライセンスの確認と OneDrive のための接続は続きます。
+
+< Edge revisa una carpeta de directivas al abrirse, la misma que usan las empresas. Cada valor apaga una función: compras, puntos, recomendaciones y diagnóstico. Además se apagan dos que lo mantienen vivo cuando está cerrado: el arranque anticipado y las tareas de fondo.
+> Edge は起動時に、企業が使うのと同じポリシーのフォルダーを確認します。値ごとに買い物、ポイント、おすすめ、診断の機能をオフにします。さらに、閉じていても動き続ける原因となる事前起動とバックグラウンド処理もオフにします。
+
+< Edge más limpio y sin procesos cuando no lo usas, lo que ayuda con poca RAM. Tardará un poco más en abrir la primera vez y dirá que está administrado por una organización. Esa organización eres tú.
+> Edge がすっきりし、使わないときはプロセスも残りません。RAM が少ない PC に役立ちます。最初に開くときは少し遅くなり、組織に管理されていると表示されます。その組織とはあなたのことです。
+
+< El Bloc de notas consulta esta directiva al abrirse. Si está en 1, no carga sus funciones de IA.
+> メモ帳は起動時にこのポリシーを確認します。1 なら AI 機能を読み込みません。
+
+< Desaparece el botón de Copilot del Bloc de notas.
+> メモ帳から Copilot ボタンがなくなります。
+
+< Desaparecen esos botones de Paint. Dibujar, recortar y editar sigue igual.
+> ペイントからそれらのボタンがなくなります。描画、切り抜き、編集は変わりません。
+
+< Cuando un programa se cae, Windows arma un informe con lo que estaba haciendo y lo envía a Microsoft para buscar una solución. En 1, ese informe no se envía.
+> プログラムが異常終了すると、Windows はそのときの状況を報告書にまとめ、解決策を探すために Microsoft に送ります。1 にすると送信しません。
+
+< Después de una falla el programa se cierra más rápido. A cambio, si algo falla seguido tendrás menos pistas.
+> 異常終了後、プログラムがより早く閉じます。その代わり、同じ問題が続いたときの手がかりは減ります。
+
+< Cada permiso (cámara, micrófono, ubicación) se guarda como "Allow" o "Deny". Este es el permiso general de ubicación para todo el equipo: en "Deny", ninguna app recibe tu posición por Windows.
+> カメラ、マイク、位置情報などの許可は 「Allow」 か 「Deny」 で保存されます。これは PC 全体の位置情報の許可で、「Deny」 にすると、どのアプリも Windows から位置を受け取れません。
+
+< Mapas y clima te pedirán escribir la ciudad. No podrás encontrar el equipo si se pierde.
+> 地図や天気のアプリでは都市名の入力が必要になります。紛失した端末を探すことはできなくなります。
+
+< El Explorador lleva la cuenta de cada programa que abres para ordenar tus "más usadas". En 0, deja de contar.
+> エクスプローラーは「よく使うもの」を並べるため、開いたプログラムを数えています。0 にすると数えなくなります。
+
+< Inicio deja de sugerir tus apps frecuentes y Win+R no recuerda lo que escribiste.
+> スタートがよく使うアプリをすすめなくなり、Win+R も入力した内容を覚えません。
+
+< Cuando Windows detecta un juego en pantalla, le da prioridad en el procesador y evita que Windows Update instale drivers o pida reiniciar en ese momento.
+> Windows は画面にゲームを検出すると、プロセッサで優先し、その間 Windows Update によるドライバーのインストールや再起動の要求を防ぎます。
+
+< Lo más probable es que ya lo tuvieras activo, porque viene encendido. Ayuda a tener menos tirones si hay cosas corriendo de fondo; no sube los FPS por sí solo.
+> 初めからオンなので、すでに有効だった可能性が高いです。バックグラウンドで何か動いているときのカクつきを減らしますが、それだけで FPS は上がりません。
+
+< Al entrar a tu sesión, Windows no abre tus programas de inicio de inmediato: espera un tiempo fijo y además que el equipo esté desocupado, para que el escritorio responda primero. Son dos valores, uno para cada espera, y en 0 se las salta.
+> サインインしても、Windows は起動プログラムをすぐには開きません。一定時間待ち、さらに PC の手が空くのを待って、デスクトップを先に反応させます。それぞれに 1 つずつ、2 つの値があり、0 にすると待ちません。
+
+< Tus programas de inicio aparecen antes. El precio es que todo abre a la vez: con poca RAM o disco mecánico, los primeros segundos pueden sentirse más pesados. Microsoft no documenta estos valores, así que una actualización podría dejarlos sin efecto.
+> 起動プログラムが早く表示されます。その代わり、すべてが同時に開くので、RAM が少ない PC や HDD では最初の数秒が重く感じることがあります。Microsoft はこれらの値を公開していないため、更新で効かなくなる可能性があります。
+
+< Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
+> 矢印のある項目（デスクトップの「新規作成」など）にマウスを合わせても、Windows はすぐにはサブメニューを開きません。通り過ぎただけかもしれないので少し待ちます。その時間はミリ秒の数値で保存され、初期値は 400、約 0.5 秒です。Nítido はこれを 100 にします。PC が速くなるのではなく、待たなくなるだけです。
+
+< Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
+> 従来型のサブメニューが速く出ます。Windows 11 の新しいメニューや最近のアプリは独自の時間を持つため変わりません。0 にしないのは、意図せずサブメニューが開いてしまうからです。
+
+< Xbox Game Bar puede grabar todo el tiempo los últimos segundos de tu partida, por si quieres guardarlos. Eso exige codificar video sin parar. Los dos valores apagan esa captura.
+> Xbox Game Bar は、保存したくなったときのために、ゲームの直前の数秒を常に録画できます。そのためには動画を絶えず変換し続ける必要があります。2 つの値でこの録画をオフにします。
+
+< Algo menos de carga en juegos, sobre todo en equipos modestos. Si no tenías la grabación de fondo activa, no notarás diferencia.
+> ゲーム中の負荷が少し減ります。主に性能の低い PC で効果があります。もともと録画がオフなら違いはありません。
+
+< Las apps de la Store pueden seguir despiertas aunque las cierres, para actualizarse y avisarte. Este interruptor general les quita ese permiso a todas juntas.
+> ストア アプリは、閉じた後も更新や通知のために動き続けることができます。この一括スイッチで、すべてのアプリからその許可を取り消します。
+
+< Se libera algo de RAM y batería. Pueden dejar de llegar avisos de apps de la Store cerradas. No afecta a programas normales como Chrome o Steam.
+> RAM とバッテリーが少し節約できます。閉じたストア アプリの通知が届かなくなることがあります。Chrome や Steam などの普通のプログラムには影響しません。
+
+< El efecto de vidrio de la barra y los menús obliga a la gráfica a desenfocar lo que hay detrás cada vez que algo se mueve. En 0, Windows pinta un color sólido.
+> タスク バーやメニューのガラス効果では、何かが動くたびに GPU が背後をぼかします。0 にすると、Windows は単色で塗ります。
+
+< En una gráfica integrada puede sentirse más fluido. Con una dedicada es solo cuestión de gusto.
+> 内蔵グラフィックスでは動きが滑らかに感じられることがあります。専用 GPU なら好みの問題です。
+
+< Al minimizar o abrir una ventana, Windows dibuja una transición de un par de décimas de segundo. Estos valores le dicen que muestre directamente el resultado final.
+> ウィンドウを最小化したり開いたりすると、Windows は 0.数秒の動きを描きます。これらの値で、最終結果を直接表示させます。
+
+< Todo se siente más seco e inmediato. No libera recursos importantes: ahorra la espera de ver la animación.
+> すべてが機敏で直接的に感じられます。資源はほとんど節約されず、動きを待つ時間がなくなるだけです。
+
+< Normalmente el procesador ordena la fila de trabajos que hará la gráfica. Con esto, la gráfica administra su propia fila con un componente dedicado. El valor 2 es encendido y 1 apagado.
+> 通常は、GPU の作業の順番をプロセッサが管理します。これをオンにすると、GPU が専用の部品で自分の順番を管理します。2 がオン、1 がオフです。
+
+< Suele dar una diferencia mínima en FPS. Se usa sobre todo porque la generación de cuadros de NVIDIA lo exige. Si notas parpadeos o tirones, apágalo.
+> FPS の差はたいていわずかです。主に NVIDIA のフレーム生成に必要なため使われます。ちらつきやカクつきがあればオフにしてください。
+
+< Windows mueve el puntero más lejos si mueves el mouse rápido, aunque recorras la misma distancia en la mesa. Los dos umbrales y la velocidad controlan ese efecto; en 0 queda siempre proporcional. Es lo mismo que desmarcar "Mejorar la precisión del puntero".
+> 机の上で同じ距離を動かしても、速く動かすと Windows はポインターをより遠くへ進めます。2 つのしきい値と速度がこの効果を決め、0 にすると常に比例します。「ポインターの精度を高める」のチェックを外すのと同じです。
+
+< Los primeros días se siente raro y quizás tengas que ajustar la velocidad. Después la mano aprende distancias fijas. Muchos juegos ya ignoran la aceleración.
+> 最初の数日は違和感があり、速度の調整が必要かもしれません。その後は手が一定の距離を覚えます。加速をすでに無視するゲームも多くあります。
+
+< Con Inicio rápido, apagar el PC no lo apaga del todo: guarda en disco el corazón de Windows y sus drivers, y al encender lo recupera. Por eso un error de driver puede sobrevivir al apagado. En 0, cada encendido empieza desde cero.
+> 高速スタートアップでは、シャットダウンしても完全には終了しません。Windows の中核とドライバーをディスクに保存し、起動時に戻します。そのため、ドライバーの不具合がシャットダウン後も残ることがあります。0 にすると、毎回最初から起動します。
+
+< Encender tarda unos segundos más (poco en SSD). A cambio, apagar arregla lo mismo que reiniciar.
+> 起動に数秒余計にかかります（SSD ではわずか）。その代わり、シャットダウンで再起動と同じ問題が解決します。
+
+< MapsBroker es un servicio que mantiene al día los mapas descargados para verlos sin internet. De fábrica se inicia solo; en manual (3), Windows lo abre únicamente si una app lo pide.
+> MapsBroker は、オフラインで見るためにダウンロードしたマップを最新に保つサービスです。通常は自動で起動します。手動（3）にすると、アプリが求めたときだけ Windows が開きます。
+
+< Un servicio menos en segundo plano. Google Maps y otros mapas en el navegador no lo usan.
+> バックグラウンドのサービスが 1 つ減ります。ブラウザーの Google マップなどは使っていません。
+
+< Windows mete sus servicios dentro de procesos llamados svchost. Si el PC tiene más de unos 3,5 GB de RAM, le da un proceso propio a casi cada servicio, para que una falla no arrastre a los demás. Este número es ese límite: al subirlo por encima de tu RAM, Windows vuelve a agruparlos.
+> Windows はサービスを svchost というプロセスの中で動かします。RAM が約 3.5 GB を超えると、1 つの障害が他を巻き込まないよう、ほぼすべてのサービスに専用プロセスを割り当てます。この数値はその境目です。RAM より大きくすると、Windows は再びまとめます。
+
+< El Administrador de tareas muestra muchas líneas menos y se recupera algo de RAM. A cambio, si un servicio falla puede arrastrar a los de su grupo, y es más difícil saber cuál consume. Tener menos procesos no hace más rápido al PC por sí solo.
+> タスク マネージャーの行が大幅に減り、RAM が少し戻ります。その代わり、1 つのサービスが落ちると同じグループの他のサービスも巻き込まれることがあり、どれが資源を使っているかもわかりにくくなります。プロセスが減っただけで PC が速くなるわけではありません。
+
+< Spooler es el servicio que recibe lo que mandas a imprimir y lo pone en fila. En 4, Windows no lo inicia.
+> Spooler は、印刷する内容を受け取り、順番に並べるサービスです。4 にすると、Windows は起動しません。
+
+< Un proceso menos y una puerta menos: este servicio ha tenido fallas de seguridad graves. No podrás imprimir, ni en papel ni en PDF, hasta encenderlo de nuevo.
+> プロセスが 1 つ減り、入口も 1 つ減ります。このサービスでは深刻な脆弱性が見つかったことがあります。オンに戻すまで、紙にも PDF にも印刷できません。
+
+< Hibernar guarda toda la memoria en el archivo hiberfil.sys, que ocupa espacio en C: aunque no lo uses. El comando de Windows "powercfg /hibernate off" apaga la función y borra ese archivo.
+> 休止状態では、メモリの内容をすべて hiberfil.sys に保存します。使わなくても C: の容量を占めます。Windows のコマンド 「powercfg /hibernate off」 で機能をオフにし、そのファイルを削除します。
+
+< Recuperas varios GB, según cuánta RAM tengas. Desaparecen la opción Hibernar y el Inicio rápido.
+> RAM の量に応じて数 GB が戻ります。休止状態と高速スタートアップは使えなくなります。
+
+< Windows Search lee tus archivos poco a poco y arma un índice, como el de un libro, para encontrar cosas al instante. Al desactivar el servicio, ese índice no se actualiza más.
+> Windows Search はファイルを少しずつ読み、本の索引のようなものを作って、すぐに見つけられるようにします。サービスを無効にすると、索引は更新されなくなります。
+
+< Alivia un disco mecánico, pero buscar archivos o correos pasa de segundos a minutos. Con SSD no te conviene.
+> HDD の負担は減りますが、ファイルやメールの検索が数秒から数分になります。SSD ではおすすめしません。
+
+< El Explorador esconde el final del nombre de los archivos conocidos. Un virus puede llamarse "factura.pdf.exe" y tú verías "factura.pdf". En 0, muestra el nombre completo.
+> エクスプローラーは、既知のファイルの名前の末尾を隠します。ウイルスが 「invoice.pdf.exe」 という名前でも 「invoice.pdf」 としか見えません。0 にすると完全な名前を表示します。
+
+< Verás .docx, .pdf o .exe siempre. Al renombrar, cuida no borrar esa parte.
+> .docx、.pdf、.exe が常に見えます。名前を変えるときは、この部分を消さないよう注意してください。
+
+< Es un número que dice qué abrir con Win+E: 1 es "Este equipo", con tus discos, y 2 es la página de inicio con archivos recientes.
+> Win+E で何を開くかを示す数値です。1 はディスクが並ぶ「PC」、2 は最近使ったファイルが並ぶホームです。
+
+< Llegas directo a tus discos y carpetas.
+> ディスクとフォルダーに直接たどり着けます。
+
+< Windows ya trae esta opción, pero escondida entre las de programadores. El valor la hace visible en el menú de clic derecho de la barra.
+> Windows にはもともとこの項目がありますが、開発者向けの設定に隠れています。この値でタスク バーの右クリック メニューに表示されます。
+
+< Cuando algo se pega: clic derecho en su ícono, "Finalizar tarea". Cierra a la fuerza, así que pierdes lo no guardado.
+> 何かが固まったら、アイコンを右クリックして「タスクの終了」を選びます。強制終了なので、保存していない内容は失われます。
+
+< Es una directiva que desactiva el panel de Widgets completo. No solo esconde el botón: Windows deja de cargar los procesos que traen noticias y clima.
+> ウィジェットのパネル全体を無効にするポリシーです。ボタンを隠すだけでなく、ニュースや天気を取得するプロセスも読み込まれなくなります。
+
+< Se va el clima de la barra y se libera algo de RAM.
+> タスク バーから天気が消え、RAM が少し空きます。
+
+< Es una directiva que apaga el panel de noticias de Windows 10. Al no estar permitido, la barra no lo carga.
+> Windows 10 のニュース パネルを無効にするポリシーです。許可されないので、タスク バーは読み込みません。
+
+< Las opciones de Teclas especiales se guardan sumadas en un solo número. De fábrica es 510, y dentro de esa suma un 4 significa "activar con Shift cinco veces". 506 es lo mismo sin ese 4.
+> 固定キー機能の設定は、1 つの数値にまとめて保存されています。初期値は 510 で、その中の 4 が「Shift を 5 回押して有効にする」を意味します。506 はそこから 4 を引いたものです。
+
+< Puedes presionar Shift muchas veces sin que aparezca el cuadro. Si necesitas la función, sigue en Configuración > Accesibilidad.
+> Shift を何度押しても画面が出ません。必要な場合は、設定 > アクセシビリティ から引き続き使えます。
+
+< Hay dos valores: uno para las apps y otro para la barra, Inicio y menús. En 0 significan "no uses el tema claro". Es exactamente lo mismo que elegir Oscuro en Configuración.
+> 値は 2 つあり、1 つはアプリ用、もう 1 つはタスク バー、スタート、メニュー用です。0 は「明るいテーマを使わない」という意味です。「設定」でダークを選ぶのとまったく同じです。
+
+< Se ve al momento. Los programas antiguos siguen claros porque no consultan este valor.
+> すぐに反映されます。古いプログラムはこの値を見ないため、明るいままです。
+
+< El menú nuevo de Windows 11 es una pieza con un código propio, el que ves en la ruta. Al registrar ese mismo código vacío en tu usuario, Windows intenta cargar el menú nuevo, no encuentra nada y muestra el clásico, que nunca se fue.
+> Windows 11 の新しいメニューは、パスに見える固有のコードを持つ部品です。同じコードを自分のユーザーに空で登録すると、Windows は新しいメニューを読み込もうとして何も見つけられず、ずっと残っていた従来のメニューを表示します。
+
+< El clic derecho trae todo de una vez, igual que en Windows 10. Es un truco no oficial: una actualización podría dejarlo sin efecto, pero no rompe nada.
+> Windows 10 と同じように、右クリックですべてが一度に表示されます。非公式の方法なので更新で効かなくなる可能性はありますが、何も壊れません。
+
+< Un número indica la alineación de la barra: 0 es izquierda y 1 es centro. Es la misma opción que está en Configuración.
+> 数値がタスク バーの配置を示します。0 は左、1 は中央です。「設定」にある項目と同じです。
+
+< Los íconos se mueven al momento.
+> アイコンがすぐに移動します。
+
+< Un número dice cómo mostrar la búsqueda: 0 oculta, 1 solo ícono y 2 cuadro completo. Se esconde el botón, no la función.
+> 数値で検索の表示方法を決めます。0 は非表示、1 はアイコンのみ、2 は検索ボックスです。隠れるのはボタンで、機能ではありません。
+
+< Más espacio en la barra. Presiona Windows y escribe para buscar.
+> タスク バーが広くなります。Windows キーを押して入力すると検索できます。
+
+< El valor en 0 le dice a la barra que no dibuje ese botón. La función sigue cargada.
+> 0 にすると、タスク バーはこのボタンを表示しません。機能は残ります。
+
+< Un ícono menos en la barra.
+> タスク バーのアイコンが 1 つ減ります。
+
+< La barra actualiza el reloj una vez por minuto. Con este valor en 1, lo redibuja cada segundo.
+> タスク バーの時計は 1 分ごとに更新されます。1 にすると、毎秒描き直します。
+
+< Ves los segundos. En laptop gasta un poco más, porque el procesador despierta más seguido.
+> 秒が見えます。ノート PC では、プロセッサが頻繁に起きるため電力を少し多く使います。
+
+< Algunos archivos llevan una marca que dice "no me muestres". El valor 1 le pide al Explorador ignorarla y 2 respetarla.
+> 一部のファイルには「表示しない」という印が付いています。1 にするとエクスプローラーはその印を無視し、2 では従います。
+
+< Aparecen carpetas semitransparentes como AppData. Si no sabes qué es una, no la borres.
+> AppData などの半透明のフォルダーが現れます。何かわからないものは削除しないでください。
+
+< Windows 11 separó más las filas para usarlas con el dedo. En 1, usa el espaciado de antes.
+> Windows 11 は指で操作しやすいよう行の間隔を広げました。1 にすると以前の間隔に戻ります。
+
+< Caben más archivos en pantalla.
+> 画面に入るファイルが増えます。
+
+< Inicio y Galería no son carpetas reales, sino accesos con un código propio anclados al panel izquierdo. El valor en 0 los desancla para tu usuario.
+> ホームとギャラリーは本物のフォルダーではなく、固有のコードを持つ、左パネルに固定された入口です。0 にすると、あなたのユーザーでは固定が外れます。
+
+< Panel izquierdo más corto. Tus fotos siguen en Imágenes.
+> 左のパネルが短くなります。写真は「ピクチャ」に残っています。
+
+< Inicio tiene tres distribuciones: 0 normal, 1 con más anclados y 2 con más recomendaciones.
+> スタートには 3 つの配置があります。0 は標準、1 はピン留めが多め、2 はおすすめが多めです。
+
+< Una fila más para tus apps. En las versiones más nuevas, con el Inicio rediseñado, puede no cambiar nada.
+> アプリの行が 1 つ増えます。スタートが新しくなった最新バージョンでは変わらないことがあります。
+
+< Cuando una app avisa que empezó una llamada, Windows baja lo demás un 80 % para que escuches la voz. Son cuatro opciones numeradas, y 3 significa "no hacer nada".
+> アプリが通話の開始を知らせると、Windows は声が聞こえるように他の音を 80% 下げます。番号付きの選択肢が 4 つあり、3 は「何もしない」です。
+
+< El volumen del juego o la música no cambia al entrar a una llamada. Si te cuesta escuchar a los demás, apágalo.
+> 通話に入ってもゲームや音楽の音量は変わりません。相手の声が聞き取りにくい場合はオフにしてください。
+
+< Son dos valores: uno que Windows trae de fábrica y otro con tu elección en Configuración. En 1, no reproduce el sonido de bienvenida.
+> 値は 2 つあり、1 つは Windows の初期値、もう 1 つは「設定」での選択です。1 にすると起動音を鳴らしません。
+
+< Silencio al encender. No cambia ningún otro sonido.
+> 起動時が静かになります。他の音は変わりません。
+
+< Cuando pones una foto JPG de fondo, Windows guarda una copia comprimida al 85 % de calidad y muestra esa. Con 100, la copia casi no pierde detalle.
+> JPG の写真を壁紙にすると、Windows は画質 85% に圧縮したコピーを保存して表示します。100 にすると、コピーでも細部がほとんど失われません。
+
+< Solo se nota en fotos con degradados suaves o mucho detalle. Vuelve a poner el fondo para que se rehaga la copia.
+> なめらかなグラデーションや細部の多い写真でだけ違いがわかります。コピーを作り直すため、壁紙を設定し直してください。
+
+< Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
+> Windows は Num Lock の状態を 2 か所に記憶します。あなたのユーザーと、パスワード画面が使うプロファイルです。2 はオンを意味し、両方に書き込みます。
+
+< Puedes escribir un PIN con el teclado numérico en cuanto enciendes. Con Inicio rápido activo a veces no se respeta.
+> 起動してすぐ、テンキーで PIN を入力できます。高速スタートアップがオンだと効かないことがあります。
+
+< Windows Update tiene varios modos. El 3 significa "descarga, avisa y espera": no instala hasta que tú lo digas, y como no instala solo, tampoco llega al punto de reiniciar por su cuenta.
+> Windows Update にはいくつかのモードがあります。3 は「ダウンロードして知らせ、待つ」です。あなたが指示するまでインストールせず、勝手に再起動することもありません。
+
+< Verás el aviso de que hay actualizaciones listas. Si eliges instalarlas, ahí sí puede pedirte reiniciar. Hazlo al menos una vez al mes: traen parches de seguridad.
+> 更新の準備ができたという通知が出ます。インストールを選ぶと、再起動を求められることがあります。セキュリティ修正が含まれるので、少なくとも月に 1 回は行ってください。
+
+< Son directivas de empresa. Le dicen a Windows Update que ignore un parche de seguridad hasta que cumpla 4 días publicado y una versión nueva hasta que cumpla 365. Si un parche sale malo, Microsoft suele retirarlo en esos días.
+> 企業向けのポリシーです。セキュリティ修正は公開から 4 日、新しいバージョンは 365 日が過ぎるまで、Windows Update に無視させます。修正に問題があれば、Microsoft はたいていその数日のうちに取り下げます。
+
+< Menos probabilidad de recibir una actualización fallida. Requiere Pro o superior; en Home el valor queda escrito, pero Windows no lo mira.
+> 不具合のある更新を受け取る可能性が減ります。Pro 以上が必要です。Home では値は書き込まれますが、Windows は参照しません。
+
+< Junto con sus parches, Windows Update ofrece drivers. Esta directiva lo hace saltárselos y dejar los que tú instalaste.
+> Windows Update は修正と一緒にドライバーも提供します。このポリシーでそれを飛ばし、あなたが入れたものを残します。
+
+< Tu driver de video no cambia solo. Si conectas un dispositivo raro, quizás tengas que buscar su driver a mano.
+> GPU のドライバーが勝手に変わりません。珍しい機器をつないだときは、ドライバーを自分で探す必要があるかもしれません。
+
+< Al conectar un dispositivo, Windows consulta a Microsoft por su foto, su información y a veces la app del fabricante. La directiva corta esa consulta.
+> 機器をつなぐと、Windows はその画像や情報、ときにはメーカーのアプリを Microsoft に問い合わせます。このポリシーはその問い合わせを止めます。
+
+< Conectar un mouse ya no te instala su programa. El dispositivo funciona igual con el driver básico.
+> マウスをつないでも、専用ソフトがインストールされません。機器は基本ドライバーで動きます。
+
+< Algunos fabricantes graban un pequeño programa en la BIOS y Windows lo ejecuta en cada arranque, incluso después de formatear. Por ahí se reinstalan solos los asistentes de la marca. Con 1, Windows no lo ejecuta.
+> BIOS に小さなプログラムを入れているメーカーがあり、Windows は再インストール後も含めて起動のたびに実行します。メーカーのソフトが勝手に戻ってくるのはこのためです。1 にすると、Windows は実行しません。
+
+< Los programas del fabricante no vuelven a aparecer. En un PC armado normalmente no hay diferencia. En algunas laptops, el rastreo antirrobo depende de esto.
+> メーカーのソフトが戻ってこなくなります。自作 PC では普通は違いがありません。一部のノート PC では、盗難対策の追跡がこれに依存しています。
+
+< Por herencia de los años 90, una ruta completa no podía pasar de 260 caracteres. Windows ya sabe manejar más, pero viene con el permiso apagado. En 1, se activa.
+> 90 年代の名残で、完全なパスは 260 文字を超えられませんでした。今の Windows はより長いパスを扱えますが、初期状態ではオフです。1 にするとオンになります。
+
+< Evita errores de "ruta demasiado larga" en Python, Git o Node. Solo sirve en programas preparados para eso; Revit, AutoCAD y el propio Explorador pueden seguir con el límite.
+> Python、Git、Node の「パスが長すぎます」エラーを防ぎます。対応プログラムでのみ有効で、Revit、AutoCAD、エクスプローラー自体には制限が残ることがあります。
+
+< En una pantalla azul, Windows conoce el código del error y cuatro datos técnicos más, pero solo muestra el resumen. En 1, los escribe en pantalla.
+> ブルー スクリーンのとき、Windows はエラー コードと 4 つの技術的な値を知っていますが、要約しか表示しません。1 にすると画面に表示します。
+
+< Nada hasta que tengas una pantalla azul. Ahí una foto sirve mucho más para encontrar la causa.
+> ブルー スクリーンが出るまで変化はありません。そのときに写真を撮っておくと、原因を探すのに大いに役立ちます。
+
+< Al encender y apagar, Windows hace varios pasos y los resume en "Espere…". En 1, muestra cada paso por su nombre.
+> 起動と終了のとき、Windows は複数の手順を行い、「お待ちください…」とまとめて表示します。1 にすると手順ごとの名前を表示します。
+
+< Si el PC demora en apagarse, verás en qué paso está detenido. No lo hace más rápido.
+> 終了に時間がかかる場合、どの手順で止まっているかがわかります。速くはなりません。
+
+< Hay dos sistemas de direcciones en internet, y Windows prueba primero el nuevo (IPv6). Si tu compañía lo tiene mal configurado, espera a que falle antes de usar el antiguo. El valor 32 invierte ese orden.
+> インターネットには 2 つのアドレス方式があり、Windows は新しい IPv6 を先に試します。プロバイダーの設定に問題があると、失敗を待ってから古い方を使います。32 にするとその順番が逆になります。
+
+< Si las páginas tardaban en cargar por esta causa, mejora bastante. Si tu IPv6 funciona bien, no ganas nada.
+> これが原因でページの読み込みが遅かったなら、大きく改善します。IPv6 が正常なら効果はありません。
+
+< Los programas dejan archivos de trabajo en una carpeta temporal y muchas veces olvidan borrarlos. Nítido elimina los que nadie ha tocado en más de un día. Los que están en uso, Windows no deja borrarlos y se saltan.
+> プログラムは作業用ファイルを一時フォルダーに残し、消し忘れることがよくあります。Nítido は 1 日以上使われていないものを削除します。使用中のものは Windows が削除を許可しないため、スキップします。
+
+< Espacio libre. No acelera el PC, salvo que el disco estuviera casi lleno.
+> 空き容量が増えます。ディスクがほぼいっぱいの場合を除き、PC は速くなりません。
+
+< Es lo mismo, pero en la carpeta temporal del sistema, donde escriben los instaladores y Windows Update.
+> 同じことを、インストーラーや Windows Update が使うシステムの一時フォルダーで行います。
+
+< Espacio libre.
+> 空き容量が増えます。
+
+< Cuando un programa falla, Windows guarda una foto de la memoria de ese programa para analizarla. Pueden pesar cientos de MB cada una. Se borran las de más de una semana.
+> プログラムが異常終了すると、Windows は分析用にそのメモリの写しを保存します。1 つで数百 MB になることもあります。1 週間より前のものを削除します。
+
+< Espacio libre. Si estás investigando una falla, espera antes de limpiar.
+> 空き容量が増えます。異常終了を調べている場合は、まだ消さないでください。
+
+< Son diarios de texto que Windows escribe al instalar y reparar. Se borran los de más de 30 días.
+> Windows がインストールや修復のときに書く文字の記録です。30 日より前のものを削除します。
+
+< Espacio libre, normalmente poco.
+> 空き容量が増えますが、たいていわずかです。
+
+< Para no abrir cada foto cuando entras a una carpeta, Windows guarda copias en miniatura. Si se dañan, ves miniaturas en blanco o equivocadas; al borrarlas, las rehace.
+> フォルダーを開くたびに写真を 1 枚ずつ開かずに済むよう、Windows は縮小画像を保存します。壊れると空白や違う画像になります。削除すると作り直されます。
+
+< Las carpetas con fotos cargarán más lento la primera vez.
+> 写真のあるフォルダーは、初回の表示が遅くなります。
+
+< El navegador guarda copias de imágenes y código de los sitios para no descargarlos otra vez. Solo se borran esas copias. Contraseñas, historial y sesiones están en otros archivos que no se tocan.
+> ブラウザーは、同じものを再度ダウンロードしないようサイトの画像やコードのコピーを保存します。削除するのはそのコピーだけです。パスワード、履歴、ログイン状態は別のファイルにあり、触れません。
+
+< Libera espacio, pero los sitios cargan más lento la primera vez. Hazlo solo si necesitas espacio o una página se ve rota.
+> 容量は空きますが、サイトの初回表示が遅くなります。容量が必要なときや、ページの表示が崩れているときだけ行ってください。
+
+< Cada juego traduce sus efectos visuales al idioma de tu gráfica y guarda el resultado. Si el driver cambia, esas traducciones pueden quedar dañadas; al borrarlas, el juego las hace de nuevo.
+> 各ゲームは視覚効果を GPU 用に変換して保存します。ドライバーが変わると、その変換結果が壊れることがあります。削除するとゲームが作り直します。
+
+< Tirones en las primeras partidas mientras se rehacen. No lo uses como limpieza de rutina.
+> 作り直す間、最初の数回はカクつきます。日常的な掃除には使わないでください。
+
+< Después de instalar, Windows Update deja los paquetes descargados por un tiempo. Nítido detiene el servicio, borra la carpeta y lo vuelve a encender.
+> Windows Update は、インストール後もしばらくダウンロードしたファイルを残します。Nítido はサービスを止め、フォルダーを空にしてから、もう一度開始します。
+
+< Puede liberar varios GB justo después de una actualización grande.
+> 大きな更新の直後なら、数 GB 空くことがあります。
+
+< Al borrar un archivo, solo se mueve a la Papelera y sigue ocupando lo mismo. Vaciarla libera ese espacio de verdad.
+> ファイルを削除しても、ごみ箱に移るだけで使用量は変わりません。空にすると本当に容量が戻ります。
+
+< Espacio libre, pero ya no podrás restaurar esos archivos.
+> 空き容量が増えますが、それらのファイルは復元できなくなります。
+
+< Recorre tu carpeta de usuario, mide cada archivo y ordena los más grandes. Por la carpeta y el tipo deduce de qué programa es. No abre ni modifica ninguno.
+> ユーザー フォルダーを調べ、ファイルごとにサイズを測って大きい順に並べます。フォルダーと種類から、どのプログラムのものかを推定します。ファイルを開いたり変更したりはしません。
+
+< Suele ser la forma más efectiva de ganar espacio. "Puedes borrarlo" es seguro, "No a mano" significa que hay que desinstalar el programa dueño, y "Tú decides" son archivos tuyos.
+> 容量を増やすには、たいていこれが最も効果的です。「削除できます」は安全、「手動での削除は不可」は元のプログラムをアンインストールすべきもの、「あなたが判断」は自分のファイルです。
+
+< Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
+> Windows は更新時に、元に戻す場合に備えて各ファイルの前のバージョンを残します。Nítido はまず Microsoft のツール DISM に、そのバックアップの容量を問い合わせて表示します。同意した場合だけ、すでに置き換えられたものを削除します。
+
+< Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
+> たいていは、ほぼゼロから数 GB です。終わると実際に回収した容量を表示します。その後、一部の古い更新はアンインストールできなくなります。
+
+< Windows tiene varias listas de programas que abre al iniciar sesión. Apagar uno aquí no borra la línea: pone al lado una marca de "desactivado", la misma que usa el Administrador de tareas. Si lo enciendes, la marca cambia y vuelve a abrirse solo.
+> Windows には、サインイン時に開くプログラムの一覧がいくつかあります。ここでオフにしても項目は消えず、タスク マネージャーと同じ「無効」の印が付くだけです。オンにすると印が変わり、また自動で開きます。
+
+< Menos programas compitiendo al encender y más RAM libre. Es de lo que más se nota en un equipo con 8 GB.
+> 起動時に競い合うプログラムが減り、空き RAM が増えます。8 GB の PC では特に効果を感じやすい項目です。
+
+< Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
+> これらのアプリは、あなたのユーザーに最初から入っています。Nítido は、1 つずつ右クリック > アンインストール するのと同じように、Windows にアンインストールを依頼します。
+
+< winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
+> winget は Microsoft 公式のコマンド型インストーラーです。各プログラムのダウンロード先とファイルの指紋を載せた公開リストがあり、内容が指紋と一致しなければインストールしません。Nítido は、どれがほしいかを伝えるだけです。
+
+< Instalas varios programas de una vez, sin buscar cada página ni presionar Siguiente.
+> ページを 1 つずつ探したり「次へ」を押したりせずに、複数のプログラムを一度にインストールできます。
+
+< Piénsalo como una guía de teléfonos. Tu PC conoce los sitios por su nombre, pero para conectarse necesita su número. Cada vez que entras a un sitio, le pregunta ese número a una guía: el servidor DNS. Hoy usas la de tu compañía de internet; aquí puedes elegir otra. Las que bloquean publicidad o virus simplemente se niegan a dar el número de los sitios malos.\n\n"Medir velocidad" le hace cinco preguntas a cada guía y cronometra cuánto tarda en responder. Menos milisegundos es mejor, pero una diferencia de menos de 10 no se nota.
+> 電話帳のようなものだと考えてください。PC はサイトを名前で知っていますが、つなぐには番号が必要です。サイトを開くたびに、電話帳にその番号を尋ねます。それが DNS サーバーです。今はプロバイダーのものを使っていて、ここで別のものを選べます。広告やウイルスをブロックするものは、悪いサイトの番号を教えないだけです。\n\n「速度を測定」は、それぞれに 5 つの質問をして、答えるまでの時間を計ります。ミリ秒は少ないほど良いのですが、10 未満の差は体感できません。
+
+< Las páginas pueden empezar a cargar un poco antes. Tu velocidad de descarga y tu ping en juegos quedan iguales. Quien elijas verá qué sitios consultas, igual que hoy lo ve tu compañía. Si algo falla, vuelve a Automático.
+> ページの読み込みが、わずかに早く始まることがあります。ダウンロード速度やゲームの ping は変わりません。選んだ事業者は、今のプロバイダーと同じように、どのサイトを調べたかを見られます。問題があれば「自動」に戻してください。
+
+< Tu PC anota los números que ya preguntó, para no preguntar dos veces. Si un sitio cambió de número, puedes quedarte con el antiguo. Esto borra las anotaciones y obliga a preguntar de nuevo.
+> PC は、同じことを二度尋ねないよう、一度調べた番号を書き留めています。サイトの番号が変わると、古いままになることがあります。これはそのメモを消し、もう一度尋ねさせます。
+
+< Úsalo cuando una página no te abre en el PC pero sí en el teléfono. Si todo funciona bien, no ganas nada.
+> スマートフォンでは開けるのに PC では開けないページがあるときに使います。問題がなければ効果はありません。
+
+< Windows guarda en el registro cómo se conectan los programas a la red. VPN, antivirus y malware pueden dejar esa parte dañada. Los comandos netsh la reescriben con los valores de fábrica.
+> Windows は、プログラムがどのようにネットワークにつながるかをレジストリに保存しています。VPN、ウイルス対策ソフト、マルウェアがこの部分を壊すことがあります。netsh コマンドで初期値に書き直します。
+
+< Solo sirve si la conexión está fallando. Quizás tengas que reinstalar tu VPN.
+> 接続に問題があるときだけ役立ちます。VPN の再インストールが必要になることがあります。
+
+< Ejecuta "ipconfig /all", que lista tus adaptadores de red. Solo lee; no cambia nada.
+> ネットワーク アダプターを一覧表示する 「ipconfig /all」 を実行します。読み取るだけで、何も変更しません。
+
+< Útil para saber tu IP o cuando soporte técnico te la pide.
+> 自分の IP を知りたいときや、サポート窓口に求められたときに便利です。
+
+< Le pide a cada programa que suelte la memoria que no está usando en este instante. Windows la deja en espera, y cuando el programa la necesita, la vuelve a tomar.
+> 今使っていないメモリを手放すよう、各プログラムに求めます。Windows はそれを待機状態に置き、プログラムが必要になるとまた使います。
+
+< El número baja y al poco tiempo sube de nuevo. La RAM libre no hace más rápido al PC: Windows la llena a propósito.
+> 数値は下がりますが、しばらくするとまた上がります。空き RAM があっても PC は速くなりません。Windows はわざと埋めています。
+
+< Windows guarda una copia de referencia de sus propios archivos. Primero, DISM compara esa copia con la de Microsoft y descarga lo que esté dañado. Después, SFC revisa cada archivo de Windows contra la referencia y reemplaza los malos. Por eso el orden importa.
+> Windows は自分のファイルの基準となるコピーを持っています。まず DISM がそのコピーを Microsoft のものと比べ、壊れた部分をダウンロードします。次に SFC が各ファイルを基準と照らし合わせ、問題のあるものを置き換えます。だから順番が大切です。
+
+< Arregla errores extraños, cierres y actualizaciones que fallan. No toca tus archivos ni tus programas.
+> 原因不明のエラー、異常終了、失敗する更新を直します。あなたのファイルやプログラムには触れません。
+
+< A veces una descarga queda a medias y Windows Update insiste con el archivo dañado. Se detienen sus servicios, se cambia de nombre su carpeta de trabajo y se vuelven a encender: empieza con una carpeta limpia.
+> ダウンロードが途中で止まり、Windows Update が壊れたファイルを使い続けることがあります。サービスを止め、作業フォルダーの名前を変えて、もう一度開始します。新しいフォルダーで始まります。
+
+< Se vacía el historial visible de actualizaciones, pero siguen instaladas. La próxima búsqueda tarda más.
+> 表示される更新履歴は消えますが、更新はインストールされたままです。次の確認には時間がかかります。
+
+< winget es parte de una app de la Store. Si su registro en Windows se daña, el comando deja de responder. Esto la registra otra vez, sin descargarla.
+> winget はストア アプリの一部です。Windows への登録が壊れると、コマンドが応答しなくなります。ダウンロードせずに登録し直します。
+
+< Solo sirve si la sección Instalar no funciona.
+> 「インストール」が動かないときだけ役立ちます。
+
+< El Explorador guarda los íconos ya dibujados en unos archivos. Si se dañan, ves íconos blancos o cambiados. Se cierra el Explorador, se borran y se abre de nuevo.
+> エクスプローラーは描画済みのアイコンをいくつかのファイルに保存します。壊れると、白いアイコンや違うアイコンになります。エクスプローラーを閉じ、ファイルを削除して、もう一度開きます。
+
+< La barra desaparece unos segundos y vuelve. No se borra ningún acceso directo.
+> タスク バーが数秒消えて、また戻ります。ショートカットは消えません。
+
+< Windows anota cada carga y descarga. El informe junta esos datos y compara la capacidad de fábrica con la que tiene hoy la batería.
+> Windows は充電と放電を毎回記録しています。レポートはそのデータをまとめ、出荷時の容量と現在の容量を比べます。
+
+< Si "Full charge" está bajo la mitad de "Design capacity", conviene cambiarla.
+> 「Full charge」 が 「Design capacity」 の半分を下回っていたら、交換をおすすめします。
+
+< Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
+> Windows は 60 秒間、どのプログラムが動き、どれが PC のスリープを止めているかを観察します。終わると Nítido がまとめます。完全なレポートは、Windows の言語でウェブ ページとして保存されます。
+
+< Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
+> 気づかないうちにプロセッサを使っているものや、PC がスリープしない理由を探すのに役立ちます。レポートの「エラー」は電力消費のことで、故障ではありません。
+
+< Los discos llevan un registro de su propia salud, y Windows lo lee aquí. Luego chkdsk revisa que el índice de archivos de C: no tenga errores, sin reiniciar.
+> ドライブは自分の健康状態を記録していて、Windows がそれをここで読み取ります。その後 chkdsk が、C: のファイル索引に誤りがないかを再起動なしで確認します。
+
+< Si no dice "Healthy", respalda tus cosas cuanto antes.
+> 「Healthy」 と表示されない場合は、できるだけ早くバックアップしてください。
+
+< Windows guarda una copia de sus archivos importantes y del registro completo en un momento dado. Si algo sale mal, "Restaurar sistema" devuelve todo a ese punto.
+> Windows は、ある時点の重要なファイルとレジストリ全体のコピーを保存します。問題が起きたら、「システムの復元」でその時点に戻せます。
+
+< Es un segundo seguro, aparte del Historial de Nítido. No respalda tus documentos.
+> Nítido の「履歴」とは別の、二重の備えです。文書のバックアップにはなりません。
+
+< Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
+> キーボードに反応するには、入力を待つプログラムが必要です。画面なしで動く同じ Nitido.exe です。各キーは、設定したものかどうかを確認するだけで、入力内容を保存も送信もしません。スタートアップ フォルダーのショートカットで Windows と同時に起動します。
+
+< Usa algo de RAM mientras está activo. Si lo apagas, se cierra y se borra ese acceso directo.
+> 動作中は RAM を少し使います。オフにすると終了し、ショートカットも削除されます。
+
+< Windows abre su menú cuando sueltas la tecla Windows sin haber tocado otra. Nítido se da cuenta antes, abre su inicio y mete en medio una tecla que no existe, así Windows cree que hiciste una combinación y no abre el suyo.
+> 他のキーに触れずに Windows キーを離すと、Windows は自分のメニューを開きます。Nítido は先にそれに気づいてランチャーを開き、存在しないキーを差し込みます。Windows は組み合わせが押されたと判断し、自分のメニューを開きません。
+
+< Con una ventana de administrador al frente no funciona: Windows no deja que un programa común vea esas teclas.
+> 管理者権限のウィンドウが手前にあると動きません。Windows は、普通のプログラムにそのキーを見せないためです。
+
+< Cuando presionas una F configurada, Nítido la detiene antes de que llegue al programa y envía en su lugar la tecla multimedia, por ejemplo Subir volumen. Si tienes Ctrl, Alt o Shift presionados, o el programa está en la lista de excepciones, la deja pasar.
+> 設定した F キーを押すと、Nítido はプログラムに届く前に止め、代わりに「音量を上げる」などのメディア キーを送ります。Ctrl、Alt、Shift を押している場合や、例外の一覧にあるプログラムでは、そのまま通します。
+
+< En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
+> ノート PC では、BIOS に独自の設定があることが多いです（HP では 「Action Keys Mode」）。それを使う場合、この機能は不要です。
+
+< El navegador de Google. El más compatible, pero consume mucha RAM.
+> Google のブラウザーです。互換性は最高ですが、RAM を多く使います。
+
+< Navegador independiente, con buena privacidad.
+> プライバシーに配慮した独立系ブラウザーです。
+
+< Como Chrome, pero bloquea publicidad y rastreadores sin instalar nada.
+> Chrome と似ていますが、何も追加せずに広告とトラッカーをブロックします。
+
+< Navegador para personalizarlo todo: pestañas, paneles y atajos.
+> タブ、パネル、ショートカットまで何でもカスタマイズできるブラウザーです。
+
+< Basado en Firefox, con pestañas al costado y diseño minimalista.
+> Firefox ベース。横に並ぶタブとミニマルなデザイン。
+
+< Firefox sin telemetría y con la privacidad al máximo. Algunos sitios pueden fallar.
+> テレメトリなし、プライバシー最優先の Firefox です。一部のサイトが動かないことがあります。
+
+< Navegación anónima. Es lento; solo para cuando de verdad lo necesitas.
+> 匿名で閲覧できます。遅いので、本当に必要なときだけ使ってください。
+
+< Tus chats en el PC, con llamadas y archivos.
+> PC でチャット。通話とファイル送信に対応。
+
+< Chat de voz y texto por comunidades. El clásico para jugar.
+> コミュニティごとの音声とテキスト チャット。ゲームの定番です。
+
+< Mensajería con archivos grandes y canales.
+> 大きなファイルとチャンネルに対応したメッセージ アプリです。
+
+< Videollamadas y clases.
+> ビデオ通話とオンライン授業。
+
+< Reuniones y trabajo en grupo con una cuenta de estudios o de trabajo.
+> 学校や職場のアカウントで使う会議と共同作業。
+
+< Chat de equipos de trabajo, por canales.
+> チャンネル別の仕事用チーム チャット。
+
+< Mensajería privada: ni ellos pueden leer tus mensajes.
+> プライベートなメッセージ。運営側も内容を読めません。
+
+< Correo gratis para juntar varias cuentas. Alternativa a Outlook.
+> 複数のアカウントをまとめられる無料メール ソフト。Outlook の代わりに。
+
+< Notas enlazadas entre sí, guardadas en tu PC. Bueno para estudiar.
+> 互いにリンクできるノートを PC に保存。勉強に便利です。
+
+< Guarda papers y arma las citas y la bibliografía en Word.
+> 論文を保存し、Word で引用と参考文献を作成します。
+
+< Alternativa gratis a Word, Excel y PowerPoint.
+> Word、Excel、PowerPoint の無料の代替。
+
+< Otra alternativa gratis a Office; abre mejor los .docx y .xlsx.
+> もう一つの無料 Office 代替。.docx と .xlsx をよりきれいに開けます。
+
+< El lector de PDF oficial. Pesado, pero útil para firmar formularios.
+> 公式の PDF リーダー。重めですが、書類への署名に便利です。
+
+< Lector de PDF mínimo: abre al instante y casi no gasta.
+> 最小限の PDF リーダー。一瞬で開き、負荷もほとんどありません。
+
+< Une, divide, comprime y convierte PDF sin subirlos a internet.
+> PDF の結合、分割、圧縮、変換をネットに送らずに行えます。
+
+< Edita PDF gratis: texto, firmas y conversiones.
+> PDF を無料で編集。テキスト、署名、変換。
+
+< Notas sincronizadas y cifradas. Alternativa a Evernote.
+> 同期と暗号化に対応したノート。Evernote の代わりに。
+
+< Escribe a mano y marca PDF con lápiz o tableta.
+> ペンやタブレットで手書きし、PDF に書き込めます。
+
+< Asistente de IA para escribir, estudiar y programar.
+> 文章作成、学習、プログラミングのための AI アシスタント。
+
+< Editor de código para casi todos los lenguajes.
+> ほぼすべての言語に対応したコード エディター。
+
+< Guarda versiones de tu código. Lo piden muchas otras herramientas.
+> コードの履歴を保存します。多くのツールが必要とします。
+
+< Git con botones, sin escribir comandos.
+> コマンド不要、ボタンで使える Git。
+
+< El lenguaje Python solo. Si ya usas Anaconda, no lo necesitas.
+> Python 言語のみ。Anaconda を使っているなら不要です。
+
+< Instala librerías de Python muy rápido y separa cada proyecto.
+> Python ライブラリを高速にインストールし、プロジェクトごとに分離します。
+
+< Para ejecutar programas hechos en JavaScript.
+> JavaScript で作られたプログラムを実行します。
+
+< Bloc de notas con pestañas y colores. Ideal para archivos de configuración.
+> タブと色分け付きのメモ帳。設定ファイルの編集に最適です。
+
+< Corre programas dentro de cajas aisladas. Solo si programas; ocupa bastante.
+> 隔離された環境でプログラムを動かします。開発者向けで、容量を多く使います。
+
+< Versión moderna de la consola de Windows.
+> Windows コンソールの新しいバージョン。
+
+< Ventana con pestañas para tus consolas. Windows 11 ya la trae.
+> タブ付きのコンソール。Windows 11 には最初から入っています。
+
+< Claude programando desde la consola.
+> コンソールで Claude がプログラミングします。
+
+< Para probar conexiones entre programas (API). Solo si programas.
+> プログラム間の接続（API）を試すツール。開発者向けです。
+
+< Reproduce cualquier video o audio, sin instalar códecs.
+> コーデック不要で、ほぼすべての動画と音声を再生します。
+
+< Graba tu pantalla o transmite en vivo. Gratis y sin marca de agua.
+> 画面録画やライブ配信。無料で透かしもありません。
+
+< Graba y edita audio. Sirve para podcasts.
+> 音声の録音と編集。ポッドキャストに便利です。
+
+< Editor de fotos avanzado y gratis. Alternativa a Photoshop.
+> 高機能な無料の画像編集ソフト。Photoshop の代わりに。
+
+< Para dibujar y pintar con tableta.
+> ペン タブレットで絵を描くためのソフト。
+
+< Modelado 3D, animación y renders. Gratis y muy completo.
+> 3D モデリング、アニメーション、レンダリング。無料で非常に高機能。
+
+< Comprime o convierte videos.
+> 動画を圧縮、変換します。
+
+< Capturas y grabación de pantalla con flechas, texto y atajos.
+> 矢印、文字、ショートカット付きのスクリーンショットと画面録画。
+
+< Más que Paint, menos que Photoshop. Para ediciones rápidas.
+> ペイント以上、Photoshop 未満。手早い編集に。
+
+< Visor de fotos ligero, para reemplazar el de Windows.
+> Windows 標準の代わりになる軽い画像ビューアー。
+
+< Controla el volumen de cada programa por separado desde la barra.
+> タスク バーからプログラムごとに音量を調整します。
+
+< La tienda de juegos más grande para PC.
+> PC ゲーム最大のストア。
+
+< Tienda de Fortnite; regala juegos todas las semanas.
+> Fortnite のストア。毎週ゲームを無料配布しています。
+
+< Para EA FC, Battlefield, Los Sims y Apex.
+> EA FC、Battlefield、The Sims、Apex 用。
+
+< Para Assassin's Creed, Rainbow Six y Far Cry.
+> アサシン クリード、レインボーシックス、ファークライ用。
+
+< Juegos sin protección anticopia; junta tus bibliotecas.
+> DRM なしのゲーム。ライブラリもまとめられます。
+
+< Para Overwatch, Diablo, WoW y Call of Duty.
+> オーバーウォッチ、ディアブロ、WoW、Call of Duty 用。
+
+< Junta los juegos de todas tus tiendas en una sola pantalla.
+> すべてのストアのゲームを 1 つの画面にまとめます。
+
+< Abre juegos de Epic, GOG y Amazon con una app más ligera.
+> Epic、GOG、Amazon のゲームを軽いアプリで開きます。
+
+< Para tener varios Minecraft con mods distintos.
+> 異なる MOD を入れた複数の Minecraft を管理します。
+
+< Juega por internet en un PC de NVIDIA. Útil en una laptop sin gráfica; si la tuya es buena, no lo necesitas.
+> NVIDIA の PC を使ってオンラインで遊べます。専用 GPU のないノート PC に便利で、GPU が十分なら不要です。
+
+< Abre y crea .zip, .rar y .7z. Imprescindible.
+> .zip、.rar、.7z を開いて作成できます。必須です。
+
+< 7-Zip adaptado al clic derecho de Windows 11. Elige uno de los dos.
+> Windows 11 の右クリックに対応した 7-Zip。どちらか一方で十分です。
+
+< Encuentra cualquier archivo por su nombre al instante, en todo el PC.
+> PC 全体から、名前で瞬時にファイルを見つけます。
+
+< Extras oficiales de Microsoft: ordenar ventanas, copiar texto de imágenes, renombrar en grupo.
+> Microsoft 公式の便利ツール。ウィンドウ整理、画像からの文字コピー、一括での名前変更。
+
+< Muestra en segundos qué carpetas ocupan tu disco.
+> どのフォルダーが容量を使っているかを数秒で表示します。
+
+< Desinstala varios programas de una vez y borra sus restos.
+> 複数のプログラムをまとめてアンインストールし、残りも削除します。
+
+< Guarda tus contraseñas y las rellena solo, en PC y teléfono.
+> パスワードを保存して自動入力。PC とスマートフォンに対応。
+
+< Contraseñas en un archivo tuyo, sin internet. Más seguro, menos cómodo.
+> パスワードを自分のファイルにオフラインで保存。より安全ですが、少し不便です。
+
+< Tus archivos de Drive como si fueran un disco más.
+> Google ドライブのファイルを、もう 1 つのディスクのように使えます。
+
+< Carpeta sincronizada en la nube.
+> クラウドと同期するフォルダー。
+
+< Pasa archivos entre teléfono y PC por Wi-Fi, como AirDrop.
+> Wi-Fi でスマートフォンと PC の間でファイルを送ります。AirDrop のように使えます。
+
+< Descarga torrents, sin publicidad.
+> 広告なしで torrent をダウンロードします。
+
+< Controla otro PC a distancia. Nunca lo abras si te lo pide alguien por teléfono.
+> 別の PC を遠隔操作します。電話で頼まれても、絶対に開かないでください。
+
+< Escritorio remoto de baja demora, bueno para jugar.
+> 低遅延のリモート デスクトップ。ゲームにも向いています。
+
+< Prepara una memoria USB para instalar Windows o Linux.
+> Windows や Linux をインストールする USB メモリを作成します。
+
+< Una memoria USB con varios instaladores: solo copias las imágenes adentro.
+> 1 本の USB メモリに複数のインストーラー。イメージをコピーするだけです。
+
+< Ventana para instalar y actualizar programas con winget y otros.
+> winget などでプログラムをインストール、更新する画面。
+
+< Ajusta la gráfica y muestra FPS y temperaturas en el juego.
+> GPU を調整し、ゲーム中に FPS と温度を表示します。
+
+< Todos los sensores del PC: temperaturas, voltajes y consumo.
+> PC のすべてのセンサー。温度、電圧、消費電力。
+
+< Ficha técnica de tu procesador, placa y RAM.
+> プロセッサ、マザーボード、RAM の詳細。
+
+< Ficha técnica de tu gráfica.
+> GPU の詳細。
+
+< Dice si tu disco está sano o por fallar.
+> ディスクが健全か、故障しそうかを教えてくれます。
+
+< Mide la velocidad de tu disco.
+> ディスクの速度を測定します。
+
+< Borra por completo el driver de video. Úsalo si cambias de marca de gráfica o el driver quedó dañado.
+> GPU ドライバーを完全に削除します。メーカーを替えるときや、ドライバーが壊れたときに。
+
+< Muestra absolutamente todo lo que se inicia con Windows. Para expertos.
+> Windows と同時に起動するものをすべて表示します。上級者向け。
+
+< Administrador de tareas avanzado, de Microsoft.
+> Microsoft の高機能タスク マネージャー。
+
+< Similar a Process Explorer, con más detalle y gráficos.
+> Process Explorer に似ていますが、詳細とグラフが豊富です。
+
+< Controla las luces de varias marcas desde una sola app.
+> 複数メーカーのライトを 1 つのアプリで操作します。
+
+< Piezas que piden muchos juegos y programas. Instálalo si te sale un error de VCRUNTIME.
+> 多くのゲームやプログラムが必要とする部品。VCRUNTIME エラーが出たらインストールしてください。
+
+< Lo mismo, para programas de 32 bits. Conviene tener los dos.
+> 32 ビット プログラム用の同じ部品。両方入れておくと安心です。
+
+< Pieza que piden algunos programas. Solo si uno te la pide.
+> 一部のプログラムが必要とする部品。求められたときだけ入れてください。
+
+< Lo mismo, versión 9. Solo si un programa te la pide.
+> バージョン 9 の同じ部品。求められたときだけ入れてください。
+
+< Lo mismo, versión 10. Solo si un programa te la pide.
+> バージョン 10 の同じ部品。求められたときだけ入れてください。
+
+< Privacidad
+> プライバシー
+
+< Rendimiento
+> パフォーマンス
+
+< Interfaz
+> 外観
+
+< Sistema
+> システム
+
+< uv (entornos Python)
+> uv（Python 環境）
+
+< " ya está en la lista.
+> " はすでに一覧にあります。
+
+< 3 (manual)
+> 3（手動）
+
+< 4 (desactivado)
+> 4（無効）
+
+< encendida
+> オン
+
+< apagada
+> オフ
+
+< 1 ajuste
+> 1 件の調整
+
+< ". Prueba con otra palabra.
+> "。別の言葉で試してください。
+
+< \nTemporales de esa carpeta: 
+> \nそのフォルダーの一時ファイル： 
+
+< Paso 1 de 2: DISM
+> 手順 1 / 2: DISM
+
+< " en internet.
+> "。
+
+< "Finalizar tarea" en la barra
+> タスク バーに「タスクの終了」
+
+< Pantalla de inicio
+> ランチャー
+
+< Servicios
+> サービス
+
+< Dispositivos
+> デバイス マネージャー
+
+< Reproducir / pausa
+> 再生 / 一時停止
+
+< Windows: servicios
+> Windows: サービス
+
+< Windows: audio
+> Windows: オーディオ
+
+< Verde claro
+> 明るい緑
+
+< Verde noche
+> 夜の緑
+
+< Azul claro
+> 明るい青
+
+< Azul noche
+> 夜の青
+
+< Celeste
+> 空色
+
+< Océano
+> オーシャン
+
+< Lavanda
+> ラベンダー
+
+< Morado noche
+> 夜の紫
+
+< Rosa
+> ピンク
+
+< Rosa noche
+> 夜のピンク
+
+< Rojo claro
+> 明るい赤
+
+< Vino
+> ワイン
+
+< Arena
+> サンド
+
+< Café
+> コーヒー
+
+< Gris claro
+> 明るい灰色
+
+< Grafito
+> グラファイト
+
+< Turquesa
+> ターコイズ
+
+< Laguna
+> ラグーン
+
+< Índigo
+> インディゴ
+
+< Medianoche
+> ミッドナイト
+
+< Mantequilla
+> バター
+
+< Dorado noche
+> 夜の金
+
+< Lima
+> ライム
+
+< Bosque
+> フォレスト
+
+< Malva
+> モーブ
+
+< Ciruela
+> プラム
+
+< Albaricoque
+> アプリコット
+
+< Brasa
+> 残り火
+
+< Niebla
+> 霧
+
+< Acero
+> スチール
+
+< Consultar
+> 確認
+
+< Reloj
+> クロック
+
+< Apps
+> アプリ
+
+< Midiendo: quedan {0} segundos. No abras nada mientras tanto.
+> 測定中：残り {0} 秒。その間は何も開かないでください。
+
+< Sin cambio apreciable
+> 目立った変化なし
+
+< Memoria en uso
+> 使用中のメモリ
+
+< Procesos
+> プロセス
+
+< Servicios funcionando
+> 実行中のサービス
+
+< Programas que abren con Windows
+> Windows と同時に開くプログラム
+
+< Arranque hasta quedar en calma
+> 起動して落ち着くまで
+
+< Falta reiniciar
+> 再起動が必要
+
+< Windows no lo registró
+> Windows の記録なし
+
+< Espacio libre
+> 空き容量
+
+< Una de las mediciones se hizo antes de 5 minutos de encendido, cuando Windows todavía está cargando cosas.
+> 片方の測定は起動から 5 分以内に行われました。Windows がまだ読み込みをしている時間です。
+
+< Una se hizo recién encendido y la otra después de horas de uso. Para comparar bien, mide las dos unos minutos después de reiniciar.
+> 片方は起動直後、もう片方は数時間使った後の測定です。正しく比べるには、どちらも再起動の数分後に測定してください。
+
+< El procesador estaba trabajando durante la medición. Cierra tus programas y repite.
+> 測定中にプロセッサが動いていました。プログラムを閉じてやり直してください。
+
+< Windows se actualizó entre las dos mediciones, así que parte del cambio puede venir de ahí.
+> 2 回の測定の間に Windows が更新されたため、変化の一部はその影響かもしれません。
+
+< Medir antes cómo está el PC, para comparar después (30 segundos)
+> 後で比べるために、先に PC の状態を測定する（30 秒）
+
+< Volver a medir el antes (30 segundos); reemplaza tus mediciones guardadas
+> 「前」を測定し直す（30 秒）。保存済みの測定は置き換えられます
+
+< No marcaste nada, así que no se cambió nada.
+> 何も選択されていないため、変更はありません。
+
+< Medición guardada.
+> 測定結果を保存しました。
+
+< Windows no aceptó el cambio, así que quedó como estaba.
+> Windows が変更を受け付けなかったため、元のままです。
+
+< Se aplicó 1 ajuste.
+> 1 件の調整を適用しました。
+
+< Se aplicaron {0} ajustes.
+> {0} 件の調整を適用しました。
+
+< Ya estaban activos de antes: {0}.
+> すでにオンだったもの：{0} 件。
+
+< No se aplicaron: {0}
+> 適用されなかったもの：{0} 件
+
+< Para saber si sirvió: reinicia, espera 5 minutos sin abrir nada, entra a Diagnóstico y mide el después.
+> 効果を確かめるには、再起動して何も開かずに 5 分待ち、「診断」で「後」を測定してください。
+
+< Se aplicaron {0} de {1} ajustes
+> {1} 件中 {0} 件の調整を適用しました
+
+< Ir a Diagnóstico
+> 診断へ
+
+< Ver Historial
+> 履歴を見る
+
+< ¿Quitar 1 app?
+> 1 個のアプリを削除しますか？
+
+< ¿Quitar {0} apps?
+> {0} 個のアプリを削除しますか？
+
+< Perfil guardado: {0} ajustes y {1} apps.
+> プロファイルを保存しました：調整 {0} 件、アプリ {1} 個。
+
+< Pierdes también los clips de Game Bar.
+> さらに Game Bar の録画が使えなくなります。
+
+< Un disco avisa que está fallando
+> ディスクが故障の兆候を知らせています
+
+< Respalda tus archivos hoy, antes de seguir probando cosas. Después, cambia ese disco.
+> ほかのことを試す前に、今日中にファイルをバックアップしてください。その後、そのディスクを交換しましょう。
+
+< Windows está en un disco mecánico
+> Windows がハード ディスクに入っています
+
+< Suele ser lo que más frena a un PC: todo espera a que el disco gire y busque. Cambiarlo por un SSD se nota mucho más que cualquier ajuste.
+> PC を最も遅くしがちな原因です。ディスクが回転して探すのを、すべてが待つことになります。SSD に替えると、どの調整よりもはっきり違いが出ます。
+
+< Queda poco espacio: {0} libres
+> 空き容量が少なくなっています：残り {0}
+
+< Windows necesita espacio para trabajar y actualizarse. Con el disco casi lleno, todo se pone lento y las actualizaciones fallan.
+> Windows の動作と更新には空き容量が必要です。ディスクがほぼいっぱいだと全体が遅くなり、更新も失敗します。
+
+< Ir a Limpieza
+> クリーンアップへ
+
+< Todavía alcanza, pero conviene liberar algo antes de la próxima actualización grande.
+> まだ足りますが、次の大きな更新の前に少し空けておくと安心です。
+
+< Hay poca memoria: {0} GB
+> メモリが少なめです：{0} GB
+
+< Windows ocupa buena parte solo para funcionar. Ayuda usar el modo PC modesto y pocas pestañas; agregar memoria ayuda más, si tu equipo lo permite.
+> Windows は動くだけでその多くを使います。「低スペック PC」モードを使い、タブを減らすと楽になります。PC が対応していれば、メモリの増設がより効果的です。
+
+< Lo que más ocupa ahora: {0}.
+> 今いちばん使っているもの：{0}。
+
+< Ver qué la usa
+> 何が使っているか見る
+
+< La memoria está casi llena: {0} %
+> メモリがほぼいっぱいです：{0}%
+
+< Cuando se acaba, Windows usa el disco en su lugar, que es mucho más lento.
+> 足りなくなると、Windows は代わりにずっと遅いディスクを使います。
+
+< El procesador está ocupado: {0} %
+> プロセッサが忙しい状態です：{0}%
+
+< El que más lo usa ahora es {0}.
+> 今いちばん使っているのは {0} です。
+
+< Si acabas de encender el PC o se está actualizando, espera unos minutos y revisa de nuevo.
+> 起動直後や更新中の場合は、数分待ってからもう一度確認してください。
+
+< Ver qué lo usa
+> 何が使っているか見る
+
+< Tu pantalla está a {0} Hz y puede llegar a {1}
+> 画面は {0} Hz ですが、{1} Hz まで上げられます
+
+< Más Hz son más imágenes por segundo: el mouse, las ventanas y los juegos se ven más fluidos. En una laptop, también gasta más batería.
+> Hz が高いほど 1 秒あたりの画像が増え、マウス、ウィンドウ、ゲームがなめらかに見えます。ノート PC ではバッテリーの消費も増えます。
+
+< Cambiarlo
+> 変更する
+
+< Falta el driver de la gráfica
+> グラフィックのドライバーがありません
+
+< Windows está usando uno básico, sin aceleración. Descarga el correcto desde la página de NVIDIA, AMD, Intel o de la marca de tu equipo.
+> Windows は高速化のない基本ドライバーを使っています。NVIDIA、AMD、Intel、または PC メーカーのサイトから正しいものをダウンロードしてください。
+
+< Buscar en Windows Update
+> Windows Update で探す
+
+< Hay más de un antivirus instalado
+> 複数のウイルス対策ソフトが入っています
+
+< Revisan lo mismo dos veces y a veces se estorban. Deja uno solo; el que trae Windows es suficiente para la mayoría.
+> 同じものを二重に調べ、互いに邪魔をすることもあります。1 つだけ残しましょう。ほとんどの人には Windows 付属のもので十分です。
+
+< Ver programas
+> プログラムを見る
+
+< {0} programas se abren junto con Windows
+> {0} 個のプログラムが Windows と同時に開きます
+
+< Compiten por el disco y la memoria justo al encender. Apaga los que no necesitas al instante; los podrás abrir igual.
+> 起動時にディスクとメモリを取り合います。すぐに必要ないものはオフにしましょう。後から普通に開けます。
+
+< Ir a Arranque
+> スタートアップへ
+
+< Windows espera un reinicio
+> Windows が再起動を待っています
+
+< Hay cambios a medio aplicar. Reinicia antes de sacar conclusiones sobre la velocidad.
+> 途中までしか反映されていない変更があります。速さを判断する前に再起動してください。
+
+< Lleva {0} días sin reiniciar
+> {0} 日間再起動していません
+
+< Apagar no siempre cuenta: con Inicio rápido, Windows guarda su estado. Usa Reiniciar para empezar limpio.
+> シャットダウンでは不十分なことがあります。高速スタートアップでは Windows が状態を保存するためです。「再起動」を使うとまっさらな状態で始まります。
+
+< Está activo el plan de ahorro de energía
+> 省電力の電源プランが有効です
+
+< Limita el procesador a propósito. Sirve con batería; enchufado, conviene Equilibrado.
+> プロセッサをわざと制限します。バッテリー使用時には便利ですが、電源接続時は「バランス」が適しています。
+
+< Cambiar el plan
+> プランを変更
+
+< disco SSD
+> SSD
+
+< espacio libre
+> 空き容量
+
+< memoria
+> メモリ
+
+< procesador
+> プロセッサ
+
+< pantalla
+> 画面
+
+< programas al inicio
+> スタートアップ プログラム
+
+< reinicios
+> 再起動の状況
+
+< Windows no devolvió este valor: 
+> Windows が元に戻さなかった値： 
+
+< Windows se actualizó y tus ajustes siguen como los dejaste ({0}).
+> Windows が更新されましたが、調整はそのままです（{0} 件）。
+
+< Volvió 1 app que habías quitado
+> 削除したアプリ 1 個が戻っています
+
+< Volvieron {0} apps que habías quitado
+> 削除したアプリ {0} 個が戻っています
+
+< 1 ajuste ya no está como lo dejaste
+> 1 件の調整が設定時と変わっています
+
+< {0} ajustes ya no están como los dejaste
+> {0} 件の調整が設定時と変わっています
+
+< También volvió 1 app que habías quitado.
+> 削除したアプリ 1 個も戻っています。
+
+< También volvieron {0} apps que habías quitado.
+> 削除したアプリ {0} 個も戻っています。
+
+< En estos días Windows pasó de la versión {0} a la {1}, y pudo ser eso.
+> 最近 Windows がバージョン {0} から {1} になりました。それが原因かもしれません。
+
+< Pudo ser una actualización, otro programa o tú.
+> 更新、ほかのプログラム、またはあなた自身による変更かもしれません。
+
+< Ver qué cambió
+> 変化を見る
+
+< no existe
+> 存在しない
+
+< Marca lo que quieras volver a dejar como estaba. Lo que desmarques se queda como está ahora y no te lo vuelvo a avisar.
+> 元に戻したいものにチェックを入れてください。チェックを外したものは今のままにし、今後はお知らせしません。
+
+< {0}: quedó en {1}, ahora {2}
+> {0}: 設定時は {1}、現在は {2}
+
+< Apps que volvieron
+> 戻ってきたアプリ
+
+< Márcala para quitarla otra vez, con sus datos locales.
+> チェックすると、ローカル データごともう一度削除します。
+
+< Qué cambió desde que lo activaste
+> オンにしてから変わったもの
+
+< Guardar decisión
+> 選択を保存
+
+< Volver a activar
+> もう一度オンにする
+
+< Revisando tu PC…
+> PC を確認中…
+
+< Revisar de nuevo
+> もう一度確認
+
+< Qué puede estar frenando tu PC, y si los cambios sirvieron de algo.
+> PC を遅くしていそうな原因と、変更に効果があったかどうか。
+
+< Antes y después
+> 前と後
+
+< Seguridad que puede costar rendimiento
+> 性能に影響することがあるセキュリティ
+
+< No encontré nada que explique lentitud
+> 遅さの原因になりそうなものは見つかりませんでした
+
+< Si igual lo sientes lento, fíjate cuándo pasa: solo con un programa, solo en internet o cuando se calienta.
+> それでも遅いと感じるなら、いつ起きるかに注目してください。特定のプログラムだけか、ネットだけか、熱くなったときか。
+
+< Revisado y en orden: {0}.
+> 確認して問題なし：{0}。
+
+< Encendida
+> オン
+
+< Apagada
+> オフ
+
+< Windows no lo informa
+> Windows から情報なし
+
+< Integridad de memoria
+> メモリ整合性
+
+< Protege el corazón de Windows de drivers maliciosos. Puede restar algunos FPS; en el uso diario casi no se nota.
+> 悪意のあるドライバーから Windows の中核を守ります。FPS が少し下がることがありますが、普段の使用ではほとんど気づきません。
+
+< Esta protección está apagada. Encenderla es más seguro y algunos juegos en línea la exigen; puede restar algunos FPS.
+> この保護はオフです。オンにするとより安全で、必須としているオンライン ゲームもあります。FPS が少し下がることがあります。
+
+< Puedes verla en Seguridad de Windows > Seguridad del dispositivo > Aislamiento del núcleo.
+> Windows セキュリティ > デバイス セキュリティ > コア分離 で確認できます。
+
+< Abrir Seguridad de Windows
+> Windows セキュリティを開く
+
+< Medir el equipo
+> PC を測定
+
+< Mide antes de cambiar nada
+> 何かを変える前に測定しましょう
+
+< Reinicia, espera 5 minutos y mide. Después de aplicar tus cambios, repites lo mismo y Nítido compara.
+> 再起動して 5 分待ち、測定します。変更を適用した後に同じことをすると、Nítido が比べます。
+
+< Medir ahora (30 segundos)
+> 今すぐ測定（30 秒）
+
+< Ya tienes la medición de antes
+> 「前」の測定は済んでいます
+
+< Del {0}: {1} de memoria en uso y {2} procesos.
+> {0}: 使用中のメモリ {1}、プロセス {2} 個。
+
+< Aplica tus cambios, reinicia, espera 5 minutos y mide otra vez.
+> 変更を適用し、再起動して 5 分待ってからもう一度測定してください。
+
+< Medir el después
+> 「後」を測定
+
+< Empezar de nuevo
+> 最初からやり直す
+
+< Antes
+> 前
+
+< Después
+> 後
+
+< Diferencia
+> 差
+
+< Menos memoria y menos procesos no significan más FPS. Esto muestra qué cambió en Windows, no en tus juegos.
+> メモリやプロセスが減っても、FPS が上がるわけではありません。ここに表示されるのは Windows の変化で、ゲームの変化ではありません。
+
+< Copiar resultado
+> 結果をコピー
+
+< Resultado copiado.
+> 結果をコピーしました。
+
+< Repetir el después
+> 「後」を測定し直す
+
+< ¿Empezar de nuevo?
+> 最初からやり直しますか？
+
+< Se borran las dos mediciones y se toma una nueva de antes.
+> 2 つの測定を削除し、新しく「前」を測定します。
+
+< Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
+> 調整をオンにするたびに、Nítido は設定した値を記録します。起動時に同じ値を読み直して比べ、違っていれば表示します。誰が変えたのかはわかりません。Windows の更新、ほかのプログラム、または設定でのあなた自身の変更かもしれません。
+
+< Nada se repone solo. Si vuelves a activar uno, después podrás apagarlo y regresará al valor que tenías antes de usar Nítido.
+> 自動で戻すことはありません。もう一度オンにしても、後でオフにすれば Nítido を使う前の値に戻ります。
+
+< Durante 30 segundos, Nítido lee la memoria y el procesador una vez por segundo y se queda con el valor del medio, para que un salto suelto no engañe. También cuenta procesos, servicios y programas de inicio. El tiempo de arranque lo anota Windows por su cuenta; en algunos equipos no existe.
+> 30 秒間、Nítido はメモリとプロセッサを 1 秒ごとに読み取り、一時的な変動に惑わされないよう中央の値を使います。プロセス、サービス、スタートアップ プログラムの数も数えます。起動時間は Windows が自分で記録するもので、記録がない PC もあります。
+
+< Para que la comparación sea justa, reinicia, espera 5 minutos sin abrir nada y recién ahí mide, las dos veces igual. Los cambios pequeños aparecen como "sin cambio apreciable", porque dos mediciones del mismo PC nunca salen idénticas.
+> 正しく比べるには、再起動して何も開かずに 5 分待ってから、2 回とも同じように測定してください。小さな変化は「目立った変化なし」と表示されます。同じ PC でも測定値が完全に一致することはないからです。
+
+< Lee datos que Windows ya tiene: tipo y salud del disco, espacio, memoria, programas de inicio, reinicios pendientes, plan de energía, antivirus y pantalla. Los compara con límites simples. No cambia nada ni envía nada.
+> Windows がすでに持っているデータを読み取ります。ディスクの種類と状態、空き容量、メモリ、スタートアップ プログラム、保留中の再起動、電源プラン、ウイルス対策、画面です。簡単な基準と比べるだけで、変更も送信もしません。
+
+< No puede ver la temperatura, el polvo, una memoria dañada ni un mal cable. Si todo sale bien y el PC sigue lento, revisa eso primero.
+> 温度、ほこり、メモリの故障、ケーブルの不良はわかりません。すべて問題がないのに PC が遅い場合は、まずそこを確認してください。
+
+< Windows puede usar la virtualización del procesador para revisar los drivers en un lugar apartado, donde un programa malicioso no llega. Eso es la integridad de memoria. Cada revisión cuesta un poco de tiempo del procesador.
+> Windows はプロセッサの仮想化を使い、悪意のあるプログラムが届かない別の場所でドライバーを調べられます。これがメモリ整合性です。調べるたびにプロセッサの時間を少し使います。
+
+< En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
+> 2021 年から 2023 年に公開されたテストでは、ゲームへの影響はほぼゼロから約 15% までで、ハイエンドのグラフィックでの平均は 5% 前後でした。不正対策のためにオンを必須とするオンライン ゲームもあります。Nítido は状態を表示しますが、オフにはしません。本物の保護であり、決めるのはあなたです。
+
+< Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
+> この PC は {0} が管理しています。制限は管理部門が設定したものなので、Nítido は変更しません。
+
+< No encontré bloqueos de otros programas.
+> ほかのプログラムによる制限は見つかりませんでした。
+
+< Servicio {0}: desactivado
+> サービス {0}: 無効
+
+< automático
+> 自動
+
+< se enciende cuando hace falta
+> 必要なときに起動
+
+< Tarea {0}: apagada
+> タスク {0}: オフ
+
+< se borra
+> 削除
+
+< Nítido no puede saber quién los puso: pudo ser otro optimizador, un antivirus o tú. Revisa antes de aplicar. Todo queda en Historial y se puede deshacer.
+> だれが設定したかは Nítido にはわかりません。別の最適化ツール、ウイルス対策ソフト、またはあなた自身かもしれません。適用する前に確認してください。すべて履歴に残り、元に戻せます。
+
+< Conviene quitarlos
+> 外したほうがよいもの
+
+< Pueden estar así a propósito
+> わざと設定した可能性があるもの
+
+< Qué va a cambiar
+> 変更される内容
+
+< y {0} más
+> ほか {0} 件
+
+< Este equipo también tiene reglas en el Editor de directivas de grupo. Las que vengan de ahí van a volver: hay que quitarlas en gpedit.msc.
+> この PC にはグループ ポリシー エディターの規則もあります。そこから来るものは元に戻るため、gpedit.msc で外す必要があります。
+
+< Encontré 1 bloqueo
+> 制限が 1 件見つかりました
+
+< Encontré {0} bloqueos
+> 制限が {0} 件見つかりました
+
+< Quitar los marcados
+> 選んだものを外す
+
+< Quitando bloqueos
+> 制限を外しています
+
+< Reparado: 
+> 修復済み： 
+
+< Quedó a medias: 
+> 一部のみ完了： 
+
+<  bloqueos quitados.
+>  件の制限を外しました。
+
+< Listo. Reinicia el equipo para que Windows lo note.
+> 完了しました。Windows に反映するため、PC を再起動してください。
+
+< Windows protege algunos de sus servicios incluso del administrador. Reinicia y vuelve a buscar: varios se arreglan solos cuando Windows Update revive.
+> Windows は一部のサービスを管理者からも保護しています。再起動してからもう一度検索してください。Windows Update が復活すると、いくつかは自動的に直ります。
+
+< Se repararon {0} de {1}
+> {1} 件中 {0} 件を修復しました
+
+< Buscando actualizaciones
+> 更新プログラムを検索中
+
+< Preguntando a Windows Update…
+> Windows Update に確認中…
+
+< No hay actualizaciones pendientes.
+> 保留中の更新プログラムはありません。
+
+< Encontradas: {0}
+> 見つかった数：{0}
+
+< Windows no tiene nada pendiente ni bloqueado en este momento.
+> 今は、保留中の更新もブロック中の更新もありません。
+
+< Marca las que no quieres que se instalen. Desmárcalas cuando el problema esté resuelto.
+> インストールしたくないものにチェックを入れてください。問題が解決したらチェックを外します。
+
+< Windows no permite bloquear esta
+> これは Windows の仕様でブロックできません
+
+< Driver
+> ドライバー
+
+< Bloqueada
+> ブロック中
+
+< Seguridad
+> セキュリティ
+
+< Las mensuales traen parches de seguridad: bloquéalas solo mientras Microsoft arregla el error. La del mes siguiente incluye lo mismo y llega como una actualización nueva.
+> 毎月の更新にはセキュリティ修正が含まれます。Microsoft が不具合を直すまでの間だけブロックしてください。翌月分は同じ内容を含み、新しい更新として届きます。
+
+< ¿No aparece la que buscas? Puede que ya esté descargada o instalada. En ese caso, pausa las actualizaciones unos días desde Configuración.
+> 探している更新がありませんか？すでにダウンロードまたはインストール済みかもしれません。その場合は、設定で更新を数日間停止してください。
+
+< Bloquear una actualización de Windows
+> Windows の更新を 1 つだけブロック
+
+< Abrir Windows Update
+> Windows Update を開く
+
+< No cambiaste nada.
+> 何も変更していません。
+
+< Guardando bloqueos de actualizaciones
+> 更新のブロックを保存中
+
+< Desbloqueada: 
+> ブロックを解除： 
+
+< Bloqueada: 
+> ブロックしました： 
+
+< {0} dice que lo administra una organización
+> {0} に「組織によって管理されています」と表示される
+
+< Incluye extensiones instaladas a la fuerza, que tú no puedes quitar desde el navegador. Es típico de programas no deseados.
+> 強制的にインストールされた拡張機能が含まれ、ブラウザーからは削除できません。迷惑なプログラムによくある手口です。
+
+< Otro programa cambió opciones del navegador con directivas. Suelen ser de privacidad.
+> ほかのプログラムがポリシーでブラウザーの設定を変えました。多くはプライバシー関連です。
+
+< Windows no permitió cambiar: {0}
+> Windows が変更を許可しませんでした：{0}
+
+< Windows Update no respondió. 
+> Windows Update が応答しませんでした。 
+
+< Actualización bloqueada: 
+> 更新をブロックしました： 
+
+< Actualización desbloqueada: 
+> 更新のブロックを解除しました： 
+
+< Windows ya no ofrece esa actualización.
+> その更新は、もう Windows から提供されていません。
+
+< Quitarlas también de las cuentas nuevas de este PC, para que no vuelvan con una versión nueva de Windows
+> この PC の新しいアカウントからも削除し、Windows の新バージョンで戻らないようにする
+
+< Las otras cuentas que ya existen no cambian.
+> すでにあるほかのアカウントは変わりません。
+
+< Destrabar una descarga de Windows Update
+> 止まった Windows Update のダウンロードを直す
+
+< Reinicia sus servicios y su carpeta de descargas cuando una actualización se queda a medias.
+> 更新が途中で止まったときに、サービスとダウンロード用フォルダーをリセットします。
+
+< Destrabar
+> 直す
+
+< Quitar lo que dejó otro optimizador
+> 別の最適化ツールが残した制限を外す
+
+< Busca bloqueos que quedaron puestos: Windows Update apagado, opciones en gris, servicios desactivados. Tú eliges cuáles quitar.
+> 残っている制限を探します：止められた Windows Update、灰色の設定、無効なサービス。どれを外すかはあなたが選びます。
+
+< Solo la que te da problemas; las demás siguen llegando. Buscar puede tardar un par de minutos.
+> 問題のある 1 つだけです。ほかの更新は届きます。検索には数分かかることがあります。
+
+< Reparar Windows
+> Windows を修復
+
+< Claro
+> ライト
+
+< Oscuro
+> ダーク
+
+< Igual que Windows
+> Windows と同じ
+
+< Puro
+> 純色
+
+< Modo
+> モード
+
+< "Igual que Windows" cambia solo entre claro y oscuro.
+> 「Windows と同じ」は、ライトとダークを自動で切り替えます。
+
+< Fondo
+> 背景
+
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
+> 色付きは背景をうっすら染めます。純色は真っ白か真っ黒です。
+
+< Color
+> 色
+
+< Solo apaga la IA: Copilot, Recall, Click to Do, el servicio de IA, y la de Edge, Chrome, el Bloc de notas y Paint.
+> AI だけをオフにします：Copilot、Recall、Click to Do、AI サービス、そして Edge、Chrome、メモ帳、ペイントの AI。
+
+< Pierdes la barra lateral de Edge. La app Copilot se desinstala aparte: Apps > Quitar apps de Windows.
+> Edge のサイドバーが使えなくなります。Copilot アプリは別に削除します：アプリ > Windows のアプリを削除。
+
+< Quedó un bloqueo puesto por otro programa
+> ほかのプログラムの制限が 1 件残っています
+
+< Quedaron {0} bloqueos puestos por otros programas
+> ほかのプログラムの制限が {0} 件残っています
+
+< Afectan a Windows Update, la protección u otras partes importantes de Windows. Puedes ver cuáles son y quitarlos.
+> Windows Update や保護機能など、Windows の大事な部分に影響します。内容を確認して外せます。
+
+< Ver cuáles
+> 内容を見る
+
+< Quita Cocreador, el creador de imágenes, el relleno y borrado generativos y la opción de quitar fondos.
+> ペイントのコクリエイター、画像の作成、生成塗りつぶしと消去、背景の削除をなくします。
+
+< Que Copilot no vuelva solo
+> Copilot が勝手に戻らないようにする
+
+< Impide que Windows lo ofrezca, lo fije en la barra o lo instale en cuentas nuevas. También quita "Preguntar a Copilot" del clic derecho.
+> Windows が Copilot を勧めたり、タスク バーに固定したり、新しいアカウントに入れたりするのを防ぎます。右クリックの「Copilot に質問する」も消えます。
+
+< Servicio de IA solo cuando se pida
+> AI サービスは必要なときだけ
+
+< El servicio de IA de Windows deja de encenderse junto con el equipo. Si una app lo necesita, todavía puede llamarlo.
+> Windows の AI サービスが PC と一緒に起動しなくなります。必要なアプリは、今までどおり呼び出せます。
+
+< Edge sin IA
+> AI なしの Edge
+
+< Quita Copilot, la barra lateral, la redacción con IA y el modelo que Edge descarga a tu disco. Edge mostrará "administrado por tu organización": es normal.
+> Copilot、サイドバー、AI による文章作成、Edge がディスクに保存するモデルをなくします。Edge に「組織によって管理されています」と表示されますが、正常です。
+
+< Chrome sin IA
+> AI なしの Chrome
+
+< Quita Gemini, el modo IA de la barra de direcciones, la ayuda para escribir y el modelo que Chrome descarga a tu disco. Chrome mostrará "administrado por tu organización": es normal.
+> Gemini、アドレス バーの AI モード、文章作成の補助、Chrome がディスクに保存するモデルをなくします。Chrome に「組織によって管理されています」と表示されますが、正常です。
+
+< Quitar la app la borra de tu usuario, pero Windows puede volver a ofrecerla. Una directiva le prohíbe traer desde internet los íconos y apps que Microsoft elige para Inicio y la barra. Dos marcas le dicen al instalador automático que Copilot ya pasó por aquí. El resto apaga sus avisos y su opción del clic derecho.
+> アプリを削除するとあなたのアカウントからは消えますが、Windows がまた勧めてくることがあります。1 つのポリシーが、Microsoft が選んだスタートやタスク バー用のアイコンとアプリをネットから取り込むのを禁止します。2 つの印が、Copilot は導入済みだと自動インストーラーに伝えます。残りは通知と右クリックの項目をオフにします。
+
+< Copilot deja de aparecer por su cuenta. Las cuentas nuevas parten con una barra más vacía. Si lo quieres de vuelta, igual puedes instalarlo desde la Store.
+> Copilot が勝手に現れなくなります。新しいアカウントのタスク バーはすっきりします。また使いたくなったら、Store からインストールできます。
+
+< WSAIFabricSvc es el servicio que reparte las funciones de IA de Windows. De fábrica arranca con el equipo. Con el valor 3, queda en espera y solo se enciende si algo lo llama.
+> WSAIFabricSvc は Windows の AI 機能を提供するサービスです。初期状態では PC と一緒に起動します。値を 3 にすると待機し、呼び出されたときだけ起動します。
+
+< Un proceso menos al encender. Solo existe en versiones recientes de Windows 11; si no lo tienes, este ajuste no aparece.
+> 起動時のプロセスが 1 つ減ります。新しめの Windows 11 にだけあり、ない場合はこの項目は表示されません。
+
+< Son directivas de Edge, las mismas que usan las empresas. Cada una apaga una función: el botón de Copilot, que lea la página abierta, la ayuda para escribir, la búsqueda con IA en tu historial y los temas generados. La última impide que descargue su propio modelo de IA.
+> 企業が使うのと同じ、Edge のポリシーです。それぞれ機能を 1 つずつオフにします：Copilot ボタン、開いているページの読み取り、文章作成の補助、履歴の AI 検索、生成テーマ。最後の 1 つは、独自の AI モデルのダウンロードを防ぎます。
+
+< Desaparecen el botón de Copilot y toda la barra lateral, también si la usabas para otras apps. Si el modelo ya estaba descargado, Edge lo borra.
+> Copilot ボタンとサイドバー全体が消えます。ほかのアプリに使っていた場合も同じです。モデルがダウンロード済みなら、Edge が削除します。
+
+< Son directivas de Chrome, las mismas que usan las empresas. Cada una apaga una función: Gemini, el modo IA, la ayuda para escribir, la búsqueda con IA en tu historial y los temas generados. Otra impide que descargue su propio modelo de IA.
+> 企業が使うのと同じ、Chrome のポリシーです。それぞれ機能を 1 つずつオフにします：Gemini、AI モード、文章作成の補助、履歴の AI 検索、生成テーマ。別の 1 つは、独自の AI モデルのダウンロードを防ぎます。
+
+< Desaparecen esos botones y Chrome deja de descargar un modelo que ocupa unos 4 GB. Si no usas Chrome, no cambia nada.
+> これらのボタンが消え、Chrome は約 4 GB のモデルをダウンロードしなくなります。Chrome を使っていなければ、何も変わりません。
+
+< Paint consulta cinco directivas al abrirse, una por cada función de IA. En 1, esa función no se carga.
+> ペイントは起動時に、AI 機能ごとに 1 つ、合計 5 つのポリシーを確認します。1 にすると、その機能は読み込まれません。
+
+< Menos íconos y, en algunas, menos actividad de fondo. Ocupan poco disco. Si marcas la opción de cuentas nuevas, Windows anota que no debe reponerlas al cambiar de versión; aun así Microsoft puede ofrecer alguna otra vez.
+> アイコンが減り、アプリによってはバックグラウンドの動作も減ります。使っているディスク容量はわずかです。新しいアカウントの項目を選ぶと、バージョンが変わっても戻さないよう Windows が記録します。それでも Microsoft がまた勧めてくることはあります。
+
+< Muchos optimizadores escriben directivas, que son las reglas que usan las empresas para bloquear opciones. Al desinstalarlos, esas reglas quedan. Nítido compara una lista de reglas, servicios y tareas conocidas con lo que Windows trae de fábrica, y te muestra lo que sobra. Lo que activaste en Nítido no aparece: eso se apaga en su propio interruptor.
+> 多くの最適化ツールは、企業が設定を固定するために使う規則「ポリシー」を書き込みます。ツールを削除しても、その規則は残ります。Nítido は既知の規則、サービス、タスクの一覧を Windows の初期状態と比べ、余分なものを表示します。Nítido でオンにしたものは表示されません。それぞれのスイッチでオフにできます。
+
+< Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
+> 灰色だった設定が戻り、「組織によって管理されています」が消え、Windows Update が復活します。プライバシーの規則を外すと、Windows は初期状態のデータ送信に戻ります。削除したアプリやシステム ファイルは戻せません。その場合は「Windows のファイルを修復」を使ってください。
+
+< Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
+> Windows Update は更新ごとに「非表示」の印を持っています。Nítido は保留中の更新を確認し、選んだものにその印を付けます。更新を隠す Microsoft の公式ツールと同じしくみです。
+
+< Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
+> その更新は自動でインストールされなくなり、ほかは通常どおりです。Microsoft が置き換え版を公開すると、新しいほうは届きます。
+
+< Sin color
+> 色なし
+
+< Azul
+> 青
+
+< Verde
+> 緑
+
+< Rojo
+> 赤
+
+< Morado
+> 紫
+
+< Naranja
+> オレンジ
+
+< Windows Update está bloqueado
+> Windows Update がブロックされています
+
+< Sin él no llegan los parches de seguridad. Al quitar esto, Windows vuelve a buscar actualizaciones.
+> これがないとセキュリティ修正が届きません。外すと、Windows は再び更新を確認します。
+
+< Actualizaciones en pausa por más de 2 meses
+> 更新が 2 か月以上停止されています
+
+< Algún programa puso una fecha muy lejana. Windows solo permite 35 días por vez, y puedes volver a pausar desde Configuración.
+> 何かのプログラムがかなり先の日付を設定しました。Windows で一度に停止できるのは 35 日までで、設定からまた停止できます。
+
+< Windows está fijado en una versión
+> Windows が 1 つのバージョンに固定されています
+
+< Cuando esa versión deje de tener soporte, tu equipo se quedará sin parches.
+> そのバージョンのサポートが終わると、PC に修正が届かなくなります。
+
+< La protección de Windows está apagada
+> Windows の保護がオフになっています
+
+< Son directivas que apagan Windows Defender o SmartScreen. Si usas otro antivirus, Windows igual los coordina solo.
+> Windows Defender や SmartScreen をオフにするポリシーです。別のウイルス対策ソフトを使っていても、Windows が自動で調整します。
+
+< Windows no te pregunta antes de dar permisos de administrador
+> 管理者権限を与える前に Windows が確認しません
+
+< Con el Control de cuentas apagado, cualquier programa que abras puede cambiar todo el equipo sin avisar.
+> ユーザー アカウント制御がオフだと、開いたどのプログラムも、知らせずに PC 全体を変更できます。
+
+< Restaurar sistema está apagado
+> システムの復元がオフになっています
+
+< No se pueden crear ni usar puntos de restauración.
+> 復元ポイントを作ることも使うこともできません。
+
+< Hay partes de Windows ocultas o prohibidas
+> Windows の一部が隠されたり禁止されたりしています
+
+< Impiden abrir herramientas como el Administrador de tareas, el Panel de control o el Editor del registro.
+> タスク マネージャー、コントロール パネル、レジストリ エディターなどを開けなくします。
+
+< La Microsoft Store está bloqueada
+> Microsoft Store がブロックされています
+
+< Por eso no se pueden instalar ni actualizar apps como Fotos, Paint o la Calculadora.
+> そのため、フォト、ペイント、電卓などのアプリをインストールも更新もできません。
+
+< Actualizaciones aplazadas o con restricciones
+> 更新が延期または制限されています
+
+< Parches que llegan más tarde, drivers excluidos o reinicios limitados. Muchas personas lo dejan así a propósito.
+> 修正が遅れて届く、ドライバーを除外する、再起動を制限するなどの設定です。わざとこうしている人も多くいます。
+
+< Directivas de privacidad
+> プライバシーのポリシー
+
+< Telemetría, ubicación, permisos de apps y sugerencias. Suelen estar puestas a propósito: quítalas solo si alguna opción de Configuración te aparece bloqueada y la necesitas.
+> テレメトリ、位置情報、アプリの権限、おすすめです。多くはわざと設定したものです。設定の項目がロックされていて、それが必要な場合だけ外してください。
+
+< Directivas contra la IA de Windows
+> Windows の AI を止めるポリシー
+
+< Copilot, Recall y Click to Do. Suelen estar puestas a propósito.
+> Copilot、Recall、Click to Do です。多くはわざと設定したものです。
+
+< Directivas de Inicio, la búsqueda y la barra de juegos
+> スタート、検索、ゲーム バーのポリシー
+
+< Resultados web, Widgets, grabación de juegos y pantalla de bloqueo.
+> ウェブの検索結果、ウィジェット、ゲームの録画、ロック画面です。
+
+< No se puede imprimir
+> 印刷できません
+
+< El servicio de impresión está desactivado.
+> 印刷サービスが無効になっています。
+
+< El Bluetooth está desactivado
+> Bluetooth が無効になっています
+
+< Su servicio no puede encenderse. Si no usas Bluetooth, puede quedarse así.
+> サービスを起動できません。Bluetooth を使わないなら、このままでかまいません。
+
+< El Wi-Fi está desactivado
+> Wi-Fi が無効になっています
+
+< Su servicio no puede encenderse. Si usas cable, puede quedarse así.
+> サービスを起動できません。有線接続なら、このままでかまいません。
+
+< El sonido está desactivado
+> サウンドが無効になっています
+
+< El servicio de audio no puede encenderse.
+> オーディオ サービスを起動できません。
+
+< Las notificaciones están desactivadas
+> 通知が無効になっています
+
+< El servicio que las entrega no puede encenderse.
+> 通知を届けるサービスを起動できません。
+
+< La búsqueda de Windows está desactivada
+> Windows の検索が無効になっています
+
+< Buscar en Inicio y en el Explorador funciona lento o no encuentra archivos.
+> スタートやエクスプローラーの検索が遅い、またはファイルが見つかりません。
+
+< La carga anticipada de programas está desactivada
+> プログラムの先読みが無効になっています
+
+< En un disco mecánico ayuda a abrir más rápido. En un SSD casi no se nota.
+> HDD では早く開くのに役立ちます。SSD ではほとんど違いがありません。
+
+< Los temas de Windows están desactivados
+> Windows のテーマが無効になっています
+
+< Windows no puede aplicar colores ni fondos.
+> Windows が色や壁紙を適用できません。
+
+< Algunas cámaras no funcionan
+> 一部のカメラが使えません
+
+< El servicio que comparte la cámara entre apps está desactivado.
+> アプリ間でカメラを共有するサービスが無効になっています。
+
+< La huella y la cara no funcionan
+> 指紋認証と顔認証が使えません
+
+< El servicio de Windows Hello está desactivado.
+> Windows Hello のサービスが無効になっています。
+
+< Los solucionadores de problemas están desactivados
+> トラブルシューティング ツールが無効になっています
+
+< Windows no puede diagnosticar fallas por su cuenta.
+> Windows が自分で不具合を診断できません。
+
+< El servicio de ubicación está desactivado
+> 位置情報サービスが無効になっています
+
+< Mapas y el clima no pueden ubicarte. Puede ser a propósito.
+> 地図や天気が現在地を取得できません。わざとかもしれません。
+
+< Dorado
+> ゴールド
+
+< Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
+> この PC では Windows Update がオフのため、ブロックできる更新はありません。別のプログラムがオフにした場合は、そのプログラムか「修復」から戻せます。
