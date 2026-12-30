@@ -2812,7 +2812,7 @@
 > The number drops and soon climbs again. Free RAM doesn't make the PC faster: Windows fills it on purpose.
 
 < Windows guarda una copia de referencia de sus propios archivos. Primero, DISM compara esa copia con la de Microsoft y descarga lo que esté dañado. Después, SFC revisa cada archivo de Windows contra la referencia y reemplaza los malos. Por eso el orden importa.
-> Windows keeps a reference copy of its own files. First, DISM compares that copy with Microsoft's and downloads anything damaged. Then SFC checks each Windows file against the reference and replaces the bad ones. That's why the order matters.
+> Windows keeps a reference copy of its own files. First, DISM compares that copy with Microsoft's and downloads good copies of anything damaged. Then SFC checks each Windows file against the reference and replaces the bad ones. That's why the order matters.
 
 < Arregla errores extraños, cierres y actualizaciones que fallan. No toca tus archivos ni tus programas.
 > Fixes odd errors, crashes and updates that fail. It doesn't touch your files or programs.
