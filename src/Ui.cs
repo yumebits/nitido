@@ -8,6 +8,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Markup;
 using System.Windows.Media;
+using System.Windows.Media.Animation;
 using System.Windows.Shapes;
 
 namespace Nitido
@@ -168,7 +169,12 @@ namespace Nitido
         public static CheckBox Switch(bool on, Action<bool> click)
         {
             var c = new CheckBox { IsChecked = on }; c.SetResourceReference(FrameworkElement.StyleProperty, "Switch");
-            if (click != null) c.Click += delegate { click(c.IsChecked == true); };
+            c.Click += delegate
+            {
+                var k = c.Template.FindName("k", c) as FrameworkElement;
+                if (k != null && SystemParameters.ClientAreaAnimation) { var m = new TranslateTransform(); k.RenderTransform = m; m.BeginAnimation(TranslateTransform.XProperty, new DoubleAnimation(c.IsChecked == true ? -18 : 18, 0, new Duration(TimeSpan.FromMilliseconds(140))) { EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut }, FillBehavior = FillBehavior.Stop }); }
+                if (click != null) click(c.IsChecked == true);
+            };
             return c;
         }
         public static CheckBox Check(string text, bool on, Action<bool> click = null)
@@ -197,12 +203,13 @@ namespace Nitido
         {
             var box = new Border { CornerRadius = new CornerRadius(8), Padding = Th(16, 14, 16, 15), Margin = Th(0, 8, 0, 4), BorderThickness = new Thickness(1), Visibility = Visibility.Collapsed };
             box.SetResourceReference(Border.BackgroundProperty, "Card2"); box.SetResourceReference(Border.BorderBrushProperty, "Line");
-            var txt = T(L.T("¿Cómo funciona?"), 12.5, "Accent"); var ch = Ico("chevron-down", 13, "Accent"); ch.Margin = Th(5, 1, 0, 0); ch.RenderTransformOrigin = new Point(.5, .5);
+            var txt = T(L.T("¿Cómo funciona?"), 12.5, "Ink2"); var ch = Ico("chevron-down", 13, "Ink3"); ch.Margin = Th(5, 1, 0, 0); ch.RenderTransformOrigin = new Point(.5, .5);
             var b = new Button { Content = H(txt, ch), Padding = Th(0, 3, 6, 3), HorizontalAlignment = HorizontalAlignment.Left }; b.SetResourceReference(FrameworkElement.StyleProperty, "BtnPlain"); b.Padding = Th(0, 3, 6, 3); b.Margin = Th(indent, 2, 0, 0);
+            b.MouseEnter += delegate { txt.SetResourceReference(TextBlock.ForegroundProperty, "Accent"); }; b.MouseLeave += delegate { if (box.Visibility != Visibility.Visible) txt.SetResourceReference(TextBlock.ForegroundProperty, "Ink2"); };
             b.Click += delegate
             {
                 bool open = box.Visibility != Visibility.Visible; if (open) box.Child = build();
-                box.Visibility = open ? Visibility.Visible : Visibility.Collapsed; txt.Text = open ? L.T("Cerrar explicación") : L.T("¿Cómo funciona?"); ch.RenderTransform = new RotateTransform(open ? 180 : 0);
+                box.Visibility = open ? Visibility.Visible : Visibility.Collapsed; txt.SetResourceReference(TextBlock.ForegroundProperty, open ? "Accent" : "Ink2"); if (open) Enter(box, -6); txt.Text = open ? L.T("Cerrar explicación") : L.T("¿Cómo funciona?"); ch.RenderTransform = new RotateTransform(open ? 180 : 0);
             };
             var m = row.Margin; row.Margin = new Thickness(0); var s = V(row, b, box); s.Margin = Th(m.Left, m.Top, m.Right, Math.Max(4, m.Bottom - 4)); s.Tag = new Action(delegate { if (box.Visibility == Visibility.Visible) box.Child = build(); }); return s;
         }
@@ -228,16 +235,23 @@ namespace Nitido
             l.ItemTemplate = (DataTemplate)XamlReader.Parse("<DataTemplate xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation' xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml'>" + template + "</DataTemplate>");
             return l;
         }
+        // Entrada suave. Respeta a quien apagó las animaciones en Windows.
+        public static void Enter(FrameworkElement e, double rise = 8, int ms = 170)
+        {
+            if (!SystemParameters.ClientAreaAnimation) return; var d = new Duration(TimeSpan.FromMilliseconds(ms)); var ease = new CubicEase { EasingMode = EasingMode.EaseOut };
+            var m = new TranslateTransform(); e.RenderTransform = m; e.BeginAnimation(UIElement.OpacityProperty, new DoubleAnimation(0, 1, d) { EasingFunction = ease, FillBehavior = FillBehavior.Stop });
+            m.BeginAnimation(TranslateTransform.YProperty, new DoubleAnimation(rise, 0, d) { EasingFunction = ease, FillBehavior = FillBehavior.Stop });
+        }
         public static ScrollViewer Scroll(UIElement child) { return new ScrollViewer { Content = child, VerticalScrollBarVisibility = ScrollBarVisibility.Auto, HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled, Focusable = false }; }
     }
 
-    // La marca de la app: una línea por cada ajuste recomendado. Llena = activo.
+    // La marca de la app: una línea por cada ajuste recomendado. Llena = activo; las que faltan van al final, para que se lea como un avance.
     public class Ticks : WrapPanel
     {
         public void Fill(IEnumerable<KeyValuePair<Tweak, bool>> items, double h, double w, double gap, Action<Tweak> click)
         {
             Children.Clear();
-            foreach (var kv in items)
+            foreach (var kv in items.OrderBy(x => x.Value ? 0 : 1))
             {
                 var t = kv.Key; var bar = new Border { Width = w, Height = h, CornerRadius = new CornerRadius(w / 2) };
                 bar.SetResourceReference(Border.BackgroundProperty, kv.Value ? "Accent" : "Track");

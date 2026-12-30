@@ -26,7 +26,7 @@
 < Reparar
 > 修復
 
-< Inicio y teclas
+< Lanzador y teclas
 > ランチャーとキー
 
 < Historial
@@ -301,12 +301,6 @@
 
 <  ajustes aplicados.
 >  件の調整を適用しました。
-
-< Todos los ajustes recomendados están activos.
-> おすすめの調整はすべてオンです。
-
-< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
-> 件のおすすめの調整がオン。線 1 本が 1 件です。マウスを合わせると内容が表示されます。
 
 < Sugerido para tu PC
 > この PC におすすめ
@@ -4180,3 +4174,39 @@
 
 < Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
 > この PC では Windows Update がオフのため、ブロックできる更新はありません。別のプログラムがオフにした場合は、そのプログラムか「修復」から戻せます。
+
+< Tu PC
+> この PC
+
+< Mejorar
+> 改善
+
+< Falta 1 ajuste recomendado
+> おすすめの調整が残り 1 件
+
+< Faltan {0} ajustes recomendados
+> おすすめの調整が残り {0} 件
+
+< Todo lo recomendado está activo
+> おすすめはすべてオンです
+
+< Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
+> Windows の更新で何か変わったら、Nítido を開いたときにお知らせします。
+
+< Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
+> {1} 件中 {0} 件がオンです。変更の前に一覧がすべて表示されます。
+
+< Revisar y activar
+> 確認してオンにする
+
+< Completo
+> 完了
+
+< Falta 1
+> 残り 1 件
+
+< Faltan {0}
+> 残り {0} 件
+
+< Uso en vivo
+> 使用状況

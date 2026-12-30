@@ -27,7 +27,7 @@
 < Reparar
 > Repair
 
-< Inicio y teclas
+< Lanzador y teclas
 > Launcher & keys
 
 < Historial
@@ -302,12 +302,6 @@
 
 <  ajustes aplicados.
 >  tweaks applied.
-
-< Todos los ajustes recomendados están activos.
-> All recommended tweaks are on.
-
-< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
-> recommended tweaks on. Each line is one: hover to see which.
 
 < Sugerido para tu PC
 > Suggested for your PC
@@ -4181,3 +4175,39 @@
 
 < Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
 > Windows Update is turned off on this PC, so there's no update to block. If another program turned it off, you can turn it back on from that program or in Repair.
+
+< Tu PC
+> Your PC
+
+< Mejorar
+> Improve
+
+< Falta 1 ajuste recomendado
+> 1 recommended tweak left
+
+< Faltan {0} ajustes recomendados
+> {0} recommended tweaks left
+
+< Todo lo recomendado está activo
+> Everything recommended is on
+
+< Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
+> If a Windows update changes something, Nítido tells you when you open it.
+
+< Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
+> You already have {0} of {1}. You'll see the full list before anything changes.
+
+< Revisar y activar
+> Review and turn on
+
+< Completo
+> Complete
+
+< Falta 1
+> 1 left
+
+< Faltan {0}
+> {0} left
+
+< Uso en vivo
+> Live usage

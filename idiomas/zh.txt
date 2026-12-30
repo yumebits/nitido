@@ -26,7 +26,7 @@
 < Reparar
 > 修复
 
-< Inicio y teclas
+< Lanzador y teclas
 > 启动器和按键
 
 < Historial
@@ -301,12 +301,6 @@
 
 <  ajustes aplicados.
 >  项调整已应用。
-
-< Todos los ajustes recomendados están activos.
-> 所有推荐调整均已开启。
-
-< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
-> 项推荐调整已开启。每条线代表一项：把鼠标移上去查看。
 
 < Sugerido para tu PC
 > 适合你的电脑
@@ -4180,3 +4174,39 @@
 
 < Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
 > 这台电脑上的 Windows 更新已关闭，因此没有可阻止的更新。如果是其他程序关闭的，可以在该程序中或在“修复”中重新开启。
+
+< Tu PC
+> 你的电脑
+
+< Mejorar
+> 优化
+
+< Falta 1 ajuste recomendado
+> 还有 1 项推荐调整未开启
+
+< Faltan {0} ajustes recomendados
+> 还有 {0} 项推荐调整未开启
+
+< Todo lo recomendado está activo
+> 推荐项已全部开启
+
+< Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
+> 如果 Windows 更新改动了什么，Nítido 会在你打开时告诉你。
+
+< Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
+> 共 {1} 项，已开启 {0} 项。更改之前会显示完整列表。
+
+< Revisar y activar
+> 查看并开启
+
+< Completo
+> 已完成
+
+< Falta 1
+> 剩 1 项
+
+< Faltan {0}
+> 剩 {0} 项
+
+< Uso en vivo
+> 实时占用

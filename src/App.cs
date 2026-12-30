@@ -68,9 +68,11 @@ namespace Nitido
 
             var side = new DockPanel { Margin = Ui.Th(14, 14, 10, 14) };
             var brand = Ui.H(Logo(22), Ui.T("Nítido", 19, "Ink", true).At(10, 0, 0, 0)); brand.Margin = Ui.Th(8, 0, 0, 16); DockPanel.SetDock(brand, Dock.Top); side.Children.Add(brand);
-            var bottom = new StackPanel(); DockPanel.SetDock(bottom, Dock.Bottom); side.Children.Add(bottom); side.Children.Add(nav);
-            Nav(nav, "inicio", L.T("Inicio"), "house"); Nav(nav, "diagnostico", L.T("Diagnóstico"), "stethoscope"); Nav(nav, "privacidad", L.T("Privacidad"), "shield"); Nav(nav, "ajustes", L.T("Ajustes de Windows"), "sliders-horizontal"); Nav(nav, "rendimiento", L.T("Rendimiento"), "activity");
-            Nav(nav, "limpieza", L.T("Limpieza"), "brush-cleaning"); Nav(nav, "arranque", L.T("Arranque"), "rocket"); Nav(nav, "apps", L.T("Apps"), "layout-grid"); Nav(nav, "red", L.T("Red"), "wifi"); Nav(nav, "reparar", L.T("Reparar"), "wrench"); Nav(nav, "lanzador", L.T("Inicio y teclas"), "keyboard");
+            var bottom = new StackPanel(); DockPanel.SetDock(bottom, Dock.Bottom); side.Children.Add(bottom); side.Children.Add(Ui.Scroll(nav));
+            Nav(nav, "inicio", L.T("Inicio"), "house");
+            NavGroup(L.T("Mejorar")); Nav(nav, "privacidad", L.T("Privacidad"), "shield"); Nav(nav, "ajustes", L.T("Ajustes de Windows"), "sliders-horizontal"); Nav(nav, "limpieza", L.T("Limpieza"), "brush-cleaning"); Nav(nav, "arranque", L.T("Arranque"), "rocket"); Nav(nav, "apps", L.T("Apps"), "layout-grid");
+            NavGroup(L.T("Revisar")); Nav(nav, "diagnostico", L.T("Diagnóstico"), "stethoscope"); Nav(nav, "rendimiento", L.T("Uso en vivo"), "activity");
+            NavGroup(L.T("Herramientas")); Nav(nav, "red", L.T("Red"), "wifi"); Nav(nav, "reparar", L.T("Reparar"), "wrench"); Nav(nav, "lanzador", L.T("Lanzador y teclas"), "keyboard");
             Nav(bottom, "historial", L.T("Historial"), "history"); Nav(bottom, "opciones", L.T("Opciones"), "settings");
 
             search = Ui.Input(L.T("Buscar un ajuste"), 260); search.Height = 34; WindowChrome.SetIsHitTestVisibleInChrome(search, true);
@@ -115,6 +117,7 @@ namespace Nitido
         }
         static void Strip(Border b, UIElement child, string back) { b.CornerRadius = new CornerRadius(9); b.BorderThickness = new Thickness(1); b.Padding = Ui.Th(16, 9, 10, 9); b.Margin = Ui.Th(0, 8, 0, 0); b.Child = child; b.Visibility = Visibility.Collapsed; b.SetResourceReference(Border.BackgroundProperty, back); b.SetResourceReference(Border.BorderBrushProperty, "Line"); }
         void Cap(StackPanel p, string icon, string tip, Action a) { var b = Ui.B(null, "BtnCaption", a, icon); b.Content = Ui.Ico(icon, icon == "square" ? 12 : 15, "Ink2"); b.ToolTip = tip; System.Windows.Automation.AutomationProperties.SetName(b, tip); WindowChrome.SetIsHitTestVisibleInChrome(b, true); p.Children.Add(b); }
+        void NavGroup(string t) { nav.Children.Add(Ui.T(t, 12, "Ink3", true).At(12, 14, 0, 4)); }
         void Nav(StackPanel p, string id, string text, string icon)
         {
             var r = new RadioButton { GroupName = "nav", Content = Ui.H(Ui.Ico(icon, 17).At(0, 0, 11, 0), Ui.Raw(text)) }; r.SetResourceReference(StyleProperty, "Nav"); System.Windows.Automation.AutomationProperties.SetName(r, text);
@@ -124,7 +127,7 @@ namespace Nitido
         public void Go(string id)
         {
             if (timer != null) { timer.Stop(); timer = null; }
-            host.Tag = id; UIElement p;
+            bool other = host.Tag as string != id; host.Tag = id; UIElement p;
             switch (id)
             {
                 case "inicio": p = Home(); break; case "diagnostico": p = DiagPage(); break; case "privacidad": p = TweakPage(new[] { "Privacidad" }, L.T("Privacidad"), L.T("Qué puede saber Microsoft de ti y cuánta publicidad te muestra Windows.")); break;
@@ -132,7 +135,7 @@ namespace Nitido
                 case "rendimiento": p = PerfPage(); break; case "limpieza": p = CleanPage(); break; case "arranque": p = StartPage(); break; case "apps": p = AppsPage(); break;
                 case "red": p = NetPage(); break; case "reparar": p = FixPage(); break; case "lanzador": p = LauncherPage(); break; case "historial": p = HistoryPage(); break; default: p = OptionsPage(); break;
             }
-            host.Content = p;
+            host.Content = p; if (other) Ui.Enter(host);
         }
 
         // ------------------------------------------------------------ utilidades de página
@@ -287,7 +290,7 @@ namespace Nitido
         {
             var body = new ContentControl { Focusable = false }; var ticks = new Ticks(); var count = Ui.T("", 13, "Ink2");
             int tab = groups.Length > 1 ? Math.Min(tweakTab, groups.Length - 1) : 0; string g = groups[tab];
-            Action refresh = delegate { var l = Catalog.Recommended(g).Select(t => new KeyValuePair<Tweak, bool>(t, t.IsOn())).ToList(); ticks.Fill(l, 16, 5, 5, null); count.Text = l.Count(x => x.Value) + L.T(" de ") + l.Count + L.T(" recomendados activos"); };
+            Button act = null; Action refresh = delegate { var l = Catalog.Recommended(g).Select(t => new KeyValuePair<Tweak, bool>(t, t.IsOn())).ToList(); ticks.Fill(l, 16, 5, 5, null); count.Text = l.Count(x => x.Value) + L.T(" de ") + l.Count + L.T(" recomendados activos"); if (act != null) act.Visibility = l.All(x => x.Value) ? Visibility.Collapsed : Visibility.Visible; };
             Action render = delegate
             {
                 var s = new StackPanel(); refresh();
@@ -298,8 +301,7 @@ namespace Nitido
                 }
                 body.Content = s;
             };
-            render();
-            var act = Ui.B(L.T("Activar recomendados"), "Btn", delegate { Review(L.T("Activar recomendados"), Catalog.Recommended(g)); });
+            act = Ui.B(L.T("Activar recomendados"), "BtnPrimary", delegate { Review(L.T("Activar recomendados"), Catalog.Recommended(g)); }); render();
             var bar = Ui.Split(Ui.V(count, ticks.At(0, 5, 0, 0)), act); bar.Margin = Ui.Th(0, 0, 0, 14);
             var seg = groups.Length > 1 ? Ui.Segments(groups.Select(x => L.T(x)).ToArray(), tab, delegate(int i) { tweakTab = i; g = groups[i]; render(); }).At(0, 0, 0, 18) : null;
             return PageOf(Head(title, sub), Basics(), seg, bar, body);
@@ -344,14 +346,46 @@ namespace Nitido
         }
 
         // ------------------------------------------------------------ inicio
+        // Cómo está el PC, en palabras: qué falta, dónde y el botón para resolverlo.
+        UIElement Status(List<KeyValuePair<Tweak, bool>> l)
+        {
+            var off = l.Where(x => !x.Value).Select(x => x.Key).ToList(); int n = off.Count; bool ok = n == 0;
+            var head = Ui.T(ok ? L.T("Todo lo recomendado está activo") : n == 1 ? L.T("Falta 1 ajuste recomendado") : F(L.T("Faltan {0} ajustes recomendados"), n), 22, "Ink", true);
+            var sub = Ui.T(ok ? L.T("Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.") : n <= 2 ? string.Join("  ·  ", off.Select(t => t.Title).ToArray()) : F(L.T("Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo."), l.Count - n, l.Count), 13.5, "Ink2").At(0, 4, 16, 0);
+            var txt = Ui.V(head, sub); txt.VerticalAlignment = VerticalAlignment.Center; var top = new DockPanel(); if (ok) { var ic = Ui.Ico("circle-check", 30, "Accent"); ic.Margin = Ui.Th(0, 0, 16, 0); DockPanel.SetDock(ic, Dock.Left); top.Children.Add(ic); }
+            var go = ok ? null : Ui.B(L.T("Revisar y activar"), "BtnPrimary", delegate { Review(L.T("Activar recomendados"), l.Select(x => x.Key).ToList(), null, Preset.All.First(p => p.Id == "recomendado").Cost); });
+            if (go != null) { go.Padding = Ui.Th(20, 10, 20, 10); DockPanel.SetDock(go, Dock.Right); top.Children.Add(go); } top.Children.Add(txt);
+            var s = Ui.V(top.At(0, 0, 0, 14)); var icons = new Dictionary<string, string> { { "Privacidad", "shield" }, { "Rendimiento", "gauge" }, { "Interfaz", "palette" }, { "Sistema", "monitor-cog" } };
+            foreach (var x in l.GroupBy(q => q.Key.Group))
+            {
+                string g = x.Key; int left = x.Count(q => !q.Value); s.Children.Add(Ui.Rule());
+                var bars = new Ticks(); bars.Fill(x, 16, 5, 5, null); bars.VerticalAlignment = VerticalAlignment.Center;
+                var ic = Ui.Ico(icons[g], 17, "Ink2"); ic.Margin = Ui.Th(0, 0, 11, 0); var name = Ui.T(L.T(g), 13.5, "Ink", true).Mid(); name.Width = 150;
+                var st = left == 0 ? Ui.H(Ui.Ico("check", 14, "Accent").At(0, 0, 6, 0), Ui.T(L.T("Completo"), 13, "Ink2").Mid()) : Ui.H(Ui.T(left == 1 ? L.T("Falta 1") : F(L.T("Faltan {0}"), left), 13, "Ink", true).Mid());
+                var right = Ui.H(st, Ui.Ico("chevron-right", 14, "Ink3").At(12, 0, 0, 0));
+                var row = new DockPanel(); foreach (var e in new FrameworkElement[] { ic, name }) { DockPanel.SetDock(e, Dock.Left); row.Children.Add(e); } DockPanel.SetDock(right, Dock.Right); row.Children.Add(right); row.Children.Add(bars);
+                var b = new Button { Content = row, HorizontalContentAlignment = HorizontalAlignment.Stretch }; b.SetResourceReference(StyleProperty, "BtnRow"); System.Windows.Automation.AutomationProperties.SetName(b, L.T(g));
+                b.Click += delegate { if (g != "Privacidad") tweakTab = Array.IndexOf(new[] { "Rendimiento", "Interfaz", "Sistema" }, g); Show(g == "Privacidad" ? "privacidad" : "ajustes"); }; s.Children.Add(b);
+            }
+            var c = Ui.Card(s, 24); c.Padding = Ui.Th(24, 22, 24, 10); return c;
+        }
         UIElement Home()
         {
-            var ticks = new Ticks(); var num = Ui.T("", 40, "Ink", true); var of = Ui.T("", 14, "Ink2"); Tweak[] rec = Catalog.Recommended(null).ToArray();
-            Load(() => rec.Select(t => new KeyValuePair<Tweak, bool>(t, t.IsOn())).ToList(), l => { int n = l.Count(x => x.Value); num.Text = n + L.T(" de ") + l.Count; of.Text = n == l.Count ? L.T("Todos los ajustes recomendados están activos.") : L.T("ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál."); ticks.Fill(l, 34, 8, 12, delegate(Tweak t) { if (t.Group != "Privacidad") tweakTab = Array.IndexOf(new[] { "Rendimiento", "Interfaz", "Sistema" }, t.Group); Show(t.Group == "Privacidad" ? "privacidad" : "ajustes"); }); });
-            var hero = Ui.Card(Ui.V(num, of.At(0, 0, 0, 16), ticks), 24);
+            var hero = new ContentControl { Focusable = false, MinHeight = 262 }; Tweak[] rec = Catalog.Recommended(null).ToArray();
+            Load(() => rec.Select(t => new KeyValuePair<Tweak, bool>(t, t.IsOn())).ToList(), l => hero.Content = Status(l));
             var pre = new System.Windows.Controls.Primitives.UniformGrid { Columns = 2, Margin = Ui.Th(-5, 0, -5, 0) };
-            var hint = new Dictionary<string, Border>(); foreach (var x in Preset.All.Where(q => q.Items().Count > 0)) { var p = x; var b = Ui.B("", "BtnCard", delegate { Review(p.Name, p.Items(), null, p.Cost); }); var g = new Grid(); g.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto }); g.ColumnDefinitions.Add(new ColumnDefinition()); var ic = Ui.Ico(p.Icon, 22, "Accent"); ic.VerticalAlignment = VerticalAlignment.Top; ic.Margin = Ui.Th(0, 1, 14, 0); g.Children.Add(ic); var bd = Ui.Badge(L.T("Sugerido para tu PC"), "Accent", "AccentSoft"); bd.Visibility = Visibility.Collapsed; hint[p.Id] = bd; var hd = new WrapPanel(); hd.Children.Add(Ui.T(p.Name, 14, "Ink", true).At(0, 0, 8, 0)); hd.Children.Add(bd); var tx = Ui.V(hd, Ui.T(p.Desc, 12.5, "Ink2").At(0, 3, 0, 0), Ui.T(p.Cost, 12.5, "Ink3").At(0, 3, 0, 0)); Grid.SetColumn(tx, 1); g.Children.Add(tx); b.Content = g; b.Margin = new Thickness(5); pre.Children.Add(b); }
-            Load(() => Preset.Suggest(perf.Read().RamTotal / 1073741824.0, Wmi("Win32_VideoController", "Name")), id => { Border bd; if (hint.TryGetValue(id, out bd)) bd.Visibility = Visibility.Visible; });
+            var hint = new Dictionary<string, KeyValuePair<Button, Border>>();
+            foreach (var x in Preset.All.Where(q => q.Items().Count > 0))
+            {
+                var p = x; var b = Ui.B("", "BtnCard", delegate { Review(p.Name, p.Items(), null, p.Cost); }); System.Windows.Automation.AutomationProperties.SetName(b, p.Name);
+                var tile = new Border { Width = 38, Height = 38, CornerRadius = new CornerRadius(10), Child = Ui.Ico(p.Icon, 20, "Accent"), VerticalAlignment = VerticalAlignment.Top, Margin = Ui.Th(0, 1, 14, 0) }; tile.SetResourceReference(Border.BackgroundProperty, "AccentSoft");
+                var bd = Ui.Badge(L.T("Sugerido para tu PC"), "Accent", "AccentSoft"); bd.Visibility = Visibility.Collapsed; hint[p.Id] = new KeyValuePair<Button, Border>(b, bd);
+                var hd = new WrapPanel(); hd.Children.Add(Ui.T(p.Name, 15, "Ink", true).At(0, 0, 8, 0)); hd.Children.Add(bd);
+                var cost = new DockPanel { Margin = Ui.Th(0, 9, 0, 0) }; var ci = Ui.Ico("info", 13, "Ink3"); ci.VerticalAlignment = VerticalAlignment.Top; ci.Margin = Ui.Th(0, 2, 7, 0); DockPanel.SetDock(ci, Dock.Left); cost.Children.Add(ci); cost.Children.Add(Ui.T(p.Cost, 12.5, "Ink3"));
+                var g = new DockPanel(); DockPanel.SetDock(tile, Dock.Left); g.Children.Add(tile); g.Children.Add(Ui.V(hd, Ui.T(p.Desc, 13, "Ink2").At(0, 3, 0, 0), cost)); b.Content = g; b.Margin = new Thickness(5); pre.Children.Add(b);
+            }
+            // El sugerido pasa a ser el primero, para no tener que buscarlo.
+            Load(() => Preset.Suggest(perf.Read().RamTotal / 1073741824.0, Wmi("Win32_VideoController", "Name")), id => { KeyValuePair<Button, Border> h; if (!hint.TryGetValue(id, out h)) return; h.Value.Visibility = Visibility.Visible; h.Key.SetResourceReference(BorderBrushProperty, "Accent"); pre.Children.Remove(h.Key); pre.Children.Insert(0, h.Key); });
             Meter mc = new Meter { Height = 6 }, mr = new Meter { Height = 6 }, md = new Meter { Height = 6 }; TextBlock tc = Ui.T("—", 13, "Ink"), tr = Ui.T("—", 13, "Ink"), td = Ui.T("—", 13, "Ink");
             var live = new System.Windows.Controls.Primitives.UniformGrid { Columns = 3, Margin = Ui.Th(-12, 0, -12, 0) }; live.Children.Add(Gauge(L.T("Procesador"), mc, tc)); live.Children.Add(Gauge(L.T("Memoria"), mr, tr)); live.Children.Add(Gauge(L.T("Disco C:"), md, td));
             var info = Ui.T("", 13, "Ink2"); Load(new Func<string>(Specs), s => info.Text = s);
@@ -359,7 +393,7 @@ namespace Nitido
             Tick(1, delegate { var s = perf.Read(); return s; }, delegate(Sample s) { mc.Set(s.Cpu); tc.Text = s.Cpu.ToString("0") + L.T(" % en uso"); mr.Set(s.Ram); tr.Text = Sys.Size(s.RamUsed) + L.T(" de ") + Sys.Size(s.RamTotal); });
             var quick = new WrapPanel(); quick.Children.Add(Ui.B(L.T("Liberar espacio"), "Btn", delegate { Show("limpieza"); }, "brush-cleaning").At(0, 0, 8, 8)); quick.Children.Add(Ui.B(L.T("Crear punto de restauración"), "Btn", delegate { Job(L.T("Punto de restauración"), l => { l(L.T("Creando…")); if (Engine.RestorePoint(l) != 0) throw new InvalidOperationException(L.T("revisa el detalle")); }); }, "save").At(0, 0, 8, 8)); quick.Children.Add(Ui.B(L.T("Deshacer todo"), "Btn", UndoAll, "undo-2").At(0, 0, 8, 8));
             foreach (Button b in quick.Children.OfType<Button>().Skip(1).Take(1)) b.IsEnabled = admin;
-            return PageOf(Ui.V(Ui.T(Environment.MachineName, 26, "Ink", true), info.At(0, 5, 0, 0)).At(0, 0, 0, 18), DriftCard(), hero, Section(L.T("Elige según lo que buscas")), Ui.T(L.T("Antes de cambiar algo verás la lista completa y podrás desmarcar lo que no quieras."), 13, "Ink2").At(0, -6, 0, 10), pre, Section(L.T("Ahora mismo")), Ui.Card(live), quick.At(0, 14, 0, 0));
+            return PageOf(Ui.V(Ui.T(L.T("Tu PC"), 26, "Ink", true), info.At(0, 5, 0, 0)).At(0, 0, 0, 18), DriftCard(), hero, Section(L.T("Elige según lo que buscas")), Ui.T(L.T("Antes de cambiar algo verás la lista completa y podrás desmarcar lo que no quieras."), 13, "Ink2").At(0, -6, 0, 10), pre, Section(L.T("Ahora mismo")), Ui.Card(live), quick.At(0, 14, 0, 0));
         }
         static UIElement Gauge(string n, Meter m, TextBlock t) { return Ui.V(Ui.T(n, 12.5, "Ink2"), t.At(0, 2, 0, 9), m).At(12, 0, 12, 0); }
         static string Wmi(string cls, string prop) { try { using (var q = new System.Management.ManagementObjectSearcher("SELECT " + prop + " FROM " + cls)) return string.Join(" + ", q.Get().Cast<System.Management.ManagementObject>().Select(o => Convert.ToString(o[prop]).Trim()).Where(s => s.Length > 0 && !s.Contains("Virtual") && !s.Contains("Parsec")).Distinct().ToArray()); } catch { return ""; } }
@@ -393,7 +427,7 @@ namespace Nitido
             var seg = Ui.Segments(new[] { L.T("Más memoria"), L.T("Más procesador") }, 0, delegate(int i) { mem = i == 0; n = 0; });
             var trim = Ui.B(L.T("Soltar memoria"), "Btn", delegate { Load(new Func<long>(Perf.TrimMemory), x => Notice(L.T("Se soltaron ") + Sys.Size(x) + L.T(". Es un alivio momentáneo: Windows la volverá a llenar para ir más rápido, y está bien que así sea."))); }); trim.ToolTip = L.T("Útil solo si tienes poca RAM. No acelera el equipo por sí mismo."); trim.Margin = Ui.Th(0, 0, 8, 0);
             var plans = Ui.B(L.T("Plan de energía"), "Btn", delegate { Load(new Func<List<Power.Plan>>(Power.Plans), PlanDialog); }); plans.Margin = Ui.Th(0, 0, 8, 0);
-            var bar = Ui.Split(seg, Ui.H(plans, trim, end)); return Fill(Ui.V(Head(L.T("Rendimiento"), null), g, bar.At(0, 0, 0, 6), note), Ui.Card(list, 8).At(0, 6, 0, 0));
+            var bar = Ui.Split(seg, Ui.H(plans, trim, end)); return Fill(Ui.V(Head(L.T("Uso en vivo"), null), g, bar.At(0, 0, 0, 6), note), Ui.Card(list, 8).At(0, 6, 0, 0));
         }
         void PlanDialog(List<Power.Plan> l)
         {
@@ -608,7 +642,7 @@ namespace Nitido
             var l2 = Ui.V(Ui.More(sw(L.T("Dar otra función a las teclas F"), L.T("Volumen, música o brillo sin mantener Fn. Con Ctrl, Alt o Shift siguen siendo las F de siempre (Alt+F4, Ctrl+F5)."), Cfg.Keys, b => Cfg.Keys = b), () => Ui.Why("fkeys")), Ui.Rule(), keys, fill.At(0, 4, 0, 14).Left(), Ui.Rule(), Ui.Setting(L.T("Programas donde no cambian"), L.T("Ahí las F funcionan normal, para no romper atajos como F3 y F8 en AutoCAD."), ex).At(0, 11, 0, 11));
             var test = Ui.B(L.T("Probar ahora"), "BtnPrimary", delegate { if (!AgentCtl.Signal("Show")) Notice(L.T("Actívalo primero con el interruptor de arriba."), true); });
             all = Ui.V(Ui.Split(Section(L.T("Pantalla de inicio")), test.At(0, 16, 0, 0)), Ui.Card(l1).Pad(18, 3), Section(L.T("Teclas F")), Ui.Card(l2).Pad(18, 3)); all.IsEnabled = Cfg.Agent; all.Opacity = Cfg.Agent ? 1 : .5;
-            return PageOf(Head(L.T("Inicio y teclas"), null), Ui.Card(Ui.More(Ui.Setting(L.T("Mantener activo"), L.T("Un proceso ligero se inicia con Windows, sin permisos de administrador. Queda un ícono junto al reloj para pausarlo o salir."), master), () => Ui.Why("agent")), 18), all);
+            return PageOf(Head(L.T("Lanzador y teclas"), null), Ui.Card(Ui.More(Ui.Setting(L.T("Mantener activo"), L.T("Un proceso ligero se inicia con Windows, sin permisos de administrador. Queda un ícono junto al reloj para pausarlo o salir."), master), () => Ui.Why("agent")), 18), all);
         }
 
         // ------------------------------------------------------------ historial y opciones

@@ -2,11 +2,11 @@
 =================
 
 SI YA TENIAS UNA VERSION ANTERIOR
-Cierrala y, si activaste "Inicio y teclas", cierra tambien el icono junto al reloj (clic derecho > Salir).
+Cierrala y, si activaste "Lanzador y teclas", cierra tambien el icono junto al reloj (clic derecho > Salir).
 Borra la carpeta vieja y deja esta en el mismo lugar. Tu historial y configuracion se mantienen: estan en otra carpeta.
 
 ABRIRLO
-1. Extrae toda la carpeta donde quieras dejarla (por ejemplo, Documentos). No la muevas despues de activar "Inicio y teclas".
+1. Extrae toda la carpeta donde quieras dejarla (por ejemplo, Documentos). No la muevas despues de activar "Lanzador y teclas".
 2. Doble clic en Nitido.exe y acepta el permiso de administrador.
    Si dices que no, igual abre, pero solo cambia lo de tu usuario.
 3. El idioma se cambia en Opciones: español, inglés, chino, japonés o coreano.
@@ -24,7 +24,7 @@ DONDE GUARDA SUS DATOS
 %LOCALAPPDATA%\Nitido  (configuracion, historial y registro)
 
 QUITARLO
-Deshacer todo, apagar "Mantener activo" en Inicio y teclas, y borrar la carpeta.
+Deshacer todo, apagar "Mantener activo" en Lanzador y teclas, y borrar la carpeta.
 
 LICENCIA
 GPL-3.0 (LICENSE). Avisos de terceros en AVISOS.md.

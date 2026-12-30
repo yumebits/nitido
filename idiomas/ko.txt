@@ -26,7 +26,7 @@
 < Reparar
 > 복구
 
-< Inicio y teclas
+< Lanzador y teclas
 > 실행기와 키
 
 < Historial
@@ -301,12 +301,6 @@
 
 <  ajustes aplicados.
 >  개 조정을 적용했습니다.
-
-< Todos los ajustes recomendados están activos.
-> 권장 조정이 모두 켜져 있습니다.
-
-< ajustes recomendados activos. Cada línea es uno: pasa el mouse para ver cuál.
-> 개의 권장 조정이 켜져 있습니다. 선 하나가 항목 하나입니다. 마우스를 올리면 무엇인지 보입니다.
 
 < Sugerido para tu PC
 > 내 PC에 추천
@@ -4180,3 +4174,39 @@
 
 < Windows Update está apagado en este equipo, así que no hay ninguna actualización que bloquear. Si lo apagó otro programa, puedes reactivarlo desde ese programa o en Reparar.
 > 이 PC에서는 Windows 업데이트가 꺼져 있어 차단할 업데이트가 없습니다. 다른 프로그램이 껐다면 그 프로그램이나 '복구'에서 다시 켤 수 있습니다.
+
+< Tu PC
+> 내 PC
+
+< Mejorar
+> 개선
+
+< Falta 1 ajuste recomendado
+> 권장 조정이 1개 남았습니다
+
+< Faltan {0} ajustes recomendados
+> 권장 조정이 {0}개 남았습니다
+
+< Todo lo recomendado está activo
+> 권장 항목이 모두 켜져 있습니다
+
+< Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
+> Windows 업데이트로 무언가 바뀌면 Nítido를 열 때 알려 줍니다.
+
+< Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
+> {1}개 중 {0}개가 켜져 있습니다. 바꾸기 전에 전체 목록을 보여 줍니다.
+
+< Revisar y activar
+> 확인하고 켜기
+
+< Completo
+> 완료
+
+< Falta 1
+> 1개 남음
+
+< Faltan {0}
+> {0}개 남음
+
+< Uso en vivo
+> 실시간 사용량
