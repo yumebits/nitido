@@ -13,15 +13,82 @@ using System.Windows.Shapes;
 
 namespace Nitido
 {
-    // Un tema es la suma de tres decisiones: modo (claro o noche), fondo (con color o puro) y color.
+    // Un tema es la suma de tres decisiones: modo (claro o noche), fondo (con color, puro o cristal) y color.
     public class Look
     {
         public string Id, Name; public string[] C;
         public string Family { get { return Id.Substring(0, Id.IndexOf('-')); } }
         public bool Dark { get { return Id.EndsWith("-noche"); } }
         public bool Pure { get { return Id[0] == 'p' || Family == "blanco"; } }
-        public string Hue { get { return Family == "blanco" ? "grafito" : Id[0] == 'p' ? Family.Substring(1) : Family; } }
-        public Brush B(int i) { return new SolidColorBrush((Color)ColorConverter.ConvertFromString(C[i])); }
+        public bool Glass { get { return Id[0] == 'x'; } }
+        public int Back { get { return Glass ? 2 : Pure ? 1 : 0; } }
+        public string Hue { get { return Family == "blanco" ? "grafito" : Id[0] == 'p' || Glass ? Family.Substring(1) : Family; } }
+        static Color Hex(string s) { return (Color)ColorConverter.ConvertFromString(s); }
+        static Brush Solid(Color c, double a = 1) { return new SolidColorBrush(Color.FromArgb((byte)Math.Round(c.A * a), c.R, c.G, c.B)); }
+        public Brush B(int i)
+        {
+            Color c = Hex(C[i]); if (!Glass) return Solid(c);
+            // Cristal: capas translúcidas sobre un fondo de luces fijas. No desenfoca nada, así que no le pide trabajo extra a la gráfica.
+            Color w = Colors.White, ink = Hex(C[7]), acc = Hex(C[10]);
+            switch (i)
+            {
+                case 0: return Lights();
+                case 1: { double[] a = Veil(); return new LinearGradientBrush(Color.FromArgb((byte)(255 * a[0]), 255, 255, 255), Color.FromArgb((byte)(255 * a[1]), 255, 255, 255), 90); }
+                case 2: return Solid(w, Dark ? .06 : .5);
+                case 3: return Dark ? Solid(Colors.Black, .24) : Solid(w, .75);
+                case 4: return Dark ? Solid(w, .14) : Solid(ink, .13);
+                case 5: return Dark ? Solid(w, .10) : Solid(ink, .07);
+                case 6: return Dark ? Solid(w, .27) : Solid(ink, .25);
+                case 12: return Solid(acc, Dark ? .27 : .17);
+                default: return Solid(c);
+            }
+        }
+        double[] Veil() { return Dark ? new[] { .10, .05 } : new[] { .78, .58 }; }
+        // El borde que recibe la luz: brillante arriba a la izquierda, tenue al medio y con un reflejo abajo.
+        public Brush Rim()
+        {
+            if (!Glass) return B(4); var g = new LinearGradientBrush { StartPoint = new Point(0, 0), EndPoint = new Point(1, 1) };
+            Action<double, double, bool> s = (p, a, white) => { var k = white ? Colors.White : Hex(C[7]); g.GradientStops.Add(new GradientStop(Color.FromArgb((byte)(255 * a), k.R, k.G, k.B), p)); };
+            if (Dark) { s(0, .55, true); s(.22, .16, true); s(.6, .08, true); s(1, .32, true); } else { s(0, 1, true); s(.3, .13, false); s(.7, .10, false); s(1, .95, true); }
+            return g;
+        }
+        // Las tres luces: el color del tema y sus dos vecinos en el círculo de colores.
+        public Color[] Glow()
+        {
+            double h, s; HueOf(Hex(C[10]), out h, out s); s = Hue == "grafito" ? .12 : Math.Max(.3, Math.Min(Dark ? .7 : .68, s));
+            return Dark ? new[] { Tone(h, s, .037), Tone(h + 34, s, .029), Tone(h - 26, s, .031) } : new[] { Tone(h, s, .68), Tone(h + 34, s, .74), Tone(h - 26, s, .72) };
+        }
+        Brush Lights()
+        {
+            var d = new DrawingGroup(); var box = new Rect(0, 0, 100, 66); var g = Glow(); d.Children.Add(new GeometryDrawing(Solid(Hex(C[0])), null, new RectangleGeometry(box)));
+            double[][] at = { new[] { .88, .02, .72 }, new[] { .08, .98, .70 }, new[] { .62, .80, .52 } };
+            for (int i = 0; i < 3; i++) { var r = new RadialGradientBrush { Center = new Point(at[i][0], at[i][1]), GradientOrigin = new Point(at[i][0], at[i][1]), RadiusX = at[i][2], RadiusY = at[i][2] * 1.2 }; foreach (var q in new[] { new[] { 0, 1.0 }, new[] { .3, .82 }, new[] { .6, .38 }, new[] { .82, .1 }, new[] { 1.0, 0 } }) r.GradientStops.Add(new GradientStop(Color.FromArgb((byte)(255 * q[1]), g[i].R, g[i].G, g[i].B), q[0])); d.Children.Add(new GeometryDrawing(r, null, new RectangleGeometry(box))); }
+            return new DrawingBrush(d) { Stretch = Stretch.Fill };
+        }
+        // Los fondos más difíciles que puede tener un texto en Cristal, para comprobar que siempre se lea.
+        public Color[] Hardest()
+        {
+            var l = new List<Color>(); var v = Veil(); foreach (var g in Glow().Concat(new[] { Hex(C[0]) })) { l.Add(g); foreach (double a in v) { var k = Mix(g, Colors.White, a); l.Add(k); l.Add(Mix(k, Colors.White, Dark ? .06 : .5)); } } return l.ToArray();
+        }
+        public static Color Mix(Color a, Color b, double t) { Func<byte, byte, byte> m = (x, y) => (byte)Math.Round(x + (y - x) * t); return Color.FromRgb(m(a.R, b.R), m(a.G, b.G), m(a.B, b.B)); }
+        public static string Text(Color c) { return "#" + c.R.ToString("X2") + c.G.ToString("X2") + c.B.ToString("X2"); }
+        static void HueOf(Color c, out double h, out double s)
+        {
+            double r = c.R / 255.0, g = c.G / 255.0, b = c.B / 255.0, mx = Math.Max(r, Math.Max(g, b)), mn = Math.Min(r, Math.Min(g, b)), d = mx - mn, l = (mx + mn) / 2;
+            h = d == 0 ? 0 : mx == r ? 60 * ((g - b) / d) : mx == g ? 60 * ((b - r) / d + 2) : 60 * ((r - g) / d + 4); s = d == 0 ? 0 : d / (1 - Math.Abs(2 * l - 1));
+        }
+        // Un color con ese tono y esa claridad percibida.
+        static Color Tone(double h, double s, double lum)
+        {
+            h = (h % 360 + 360) % 360; Color best = Colors.Black; double lo = 0, hi = 1;
+            for (int i = 0; i < 24; i++)
+            {
+                double l = (lo + hi) / 2, c = (1 - Math.Abs(2 * l - 1)) * s, x = c * (1 - Math.Abs(h / 60 % 2 - 1)), m = l - c / 2; double[] q = h < 60 ? new[] { c, x, 0 } : h < 120 ? new[] { x, c, 0 } : h < 180 ? new[] { 0, c, x } : h < 240 ? new[] { 0, x, c } : h < 300 ? new[] { x, 0, c } : new[] { c, 0, x };
+                Func<double, double> f = v => v <= .03928 ? v / 12.92 : Math.Pow((v + .055) / 1.055, 2.4); double y = .2126 * f(q[0] + m) + .7152 * f(q[1] + m) + .0722 * f(q[2] + m);
+                best = Color.FromRgb((byte)Math.Round((q[0] + m) * 255), (byte)Math.Round((q[1] + m) * 255), (byte)Math.Round((q[2] + m) * 255)); if (y < lum) lo = l; else hi = l;
+            }
+            return best;
+        }
     }
 
     public static class Theme
@@ -86,10 +153,17 @@ namespace Nitido
                 var c = (string[])l.First(x => x.Id == "blanco" + m).C.Clone(); var s = l.First(x => x.Id == Hues[i] + m).C; for (int k = 10; k < 13; k++) c[k] = s[k];
                 l.Add(new Look { Id = id, Name = plain[i], C = c });
             }
+            // Cristal: la paleta con color de cada tono, con los textos secundarios un paso más marcados.
+            for (int i = 0; i < Hues.Length; i++) foreach (var m in new[] { "-claro", "-noche" })
+            {
+                var c = (string[])made.First(x => x.Id == Hues[i] + m).C.Clone(); Func<string, Color> hex = x => (Color)ColorConverter.ConvertFromString(x); c[9] = Look.Text(Look.Mix(hex(c[8]), hex(c[7]), .36)); c[8] = Look.Text(Look.Mix(hex(c[8]), hex(c[7]), .6)); c[10] = Look.Text(Look.Mix(hex(c[10]), m == "-noche" ? Colors.White : Colors.Black, m == "-noche" ? .36 : .1));
+                l.Add(new Look { Id = "x" + Hues[i] + m, Name = plain[i], C = c });
+            }
             return l.ToArray();
         }
         static string PureOf(string hue) { return hue == "grafito" ? "blanco" : "p" + hue; }
-        public static Look Of(string hue, bool pure, bool dark) { return Find((pure ? PureOf(hue) : hue) + (dark ? "-noche" : "-claro")); }
+        public static Look Of(string hue, bool pure, bool dark) { return Of(hue, pure ? 1 : 0, dark); }
+        public static Look Of(string hue, int back, bool dark) { return Find((back == 2 ? "x" + hue : back == 1 ? PureOf(hue) : hue) + (dark ? "-noche" : "-claro")); }
         public static Look Current = Find("verde-claro");
         public static void Load()
         {
@@ -107,6 +181,8 @@ namespace Nitido
         {
             Current = l;
             for (int i = 0; i < keys.Length; i++) { var b = l.B(i); b.Freeze(); Application.Current.Resources[keys[i]] = b; }
+            var r = Application.Current.Resources; var rim = l.Rim(); rim.Freeze(); r["Rim"] = rim; r["Side"] = l.Glass ? r["Card"] : Brushes.Transparent; r["SideRim"] = l.Glass ? rim : Brushes.Transparent;
+            var solid = new SolidColorBrush((Color)ColorConverter.ConvertFromString(l.C[1])); solid.Freeze(); r["Solid"] = solid; r["Round"] = new CornerRadius(l.Glass ? 18 : 10); r["RoundB"] = new CornerRadius(l.Glass ? 12 : 7);
         }
     }
 
@@ -151,7 +227,7 @@ namespace Nitido
         public static Border Card(UIElement child, double pad = 18)
         {
             var b = new Border { CornerRadius = new CornerRadius(10), BorderThickness = new Thickness(1), Padding = new Thickness(pad), Child = child };
-            b.SetResourceReference(Border.BackgroundProperty, "Card"); b.SetResourceReference(Border.BorderBrushProperty, "Line");
+            b.SetResourceReference(Border.BackgroundProperty, "Card"); b.SetResourceReference(Border.BorderBrushProperty, "Rim"); b.SetResourceReference(Border.CornerRadiusProperty, "Round");
             return b;
         }
         public static Border Rule() { var b = new Border { Height = 1 }; b.SetResourceReference(Border.BackgroundProperty, "Line"); return b; }

@@ -6,7 +6,7 @@ First public version of Nítido, a free optimizer for Windows 10 and 11 that exp
 - Removes blocks left behind by other optimizers.
 - Blocks a single problem update without turning off the rest.
 - Tells you why the PC is slow, and measures before and after.
-- 60 themes and five languages. Chinese, Japanese and Korean are AI translations waiting for review.
+- 90 themes and five languages. Chinese, Japanese and Korean are AI translations waiting for review.
 
 Something broke, or you have an idea? [Tell us here](https://github.com/yumebits/nitido/issues/new/choose).
 
@@ -20,6 +20,6 @@ Primera versión pública de Nítido, un optimizador gratis para Windows 10 y 11
 - Quita los bloqueos que dejaron otros optimizadores.
 - Bloquea una sola actualización problemática sin apagar las demás.
 - Te dice por qué el PC está lento, y mide antes y después.
-- 60 temas y cinco idiomas. Chino, japonés y coreano son traducciones con IA que esperan revisión.
+- 90 temas y cinco idiomas. Chino, japonés y coreano son traducciones con IA que esperan revisión.
 
 ¿Algo falló o tienes una idea? [Cuéntanos aquí](https://github.com/yumebits/nitido/issues/new/choose).

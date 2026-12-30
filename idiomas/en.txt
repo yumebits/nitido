@@ -3915,8 +3915,8 @@
 < Fondo
 > Background
 
-< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> With color tints the background slightly. Pure uses full white or black.
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total. Cristal agrega luces y transparencias.
+> With color tints the background slightly. Pure uses full white or black. Glass adds lights and transparency.
 
 < Color
 > Color
@@ -4211,3 +4211,6 @@
 
 < Uso en vivo
 > Live usage
+
+< Cristal
+> Glass

@@ -66,7 +66,7 @@ namespace Nitido
             WindowChrome.SetWindowChrome(this, new WindowChrome { CaptionHeight = 40, GlassFrameThickness = new Thickness(0, 0, 0, 1), ResizeBorderThickness = new Thickness(6), CornerRadius = new CornerRadius(0), UseAeroCaptionButtons = false });
             StateChanged += delegate { root.Margin = new Thickness(WindowState == WindowState.Maximized ? 8 : 0); };
 
-            var side = new DockPanel { Margin = Ui.Th(14, 14, 10, 14) };
+            var side = new DockPanel { Margin = Ui.Th(7, 7, 6, 7) }; var pane = new Border { Child = side, Margin = Ui.Th(6, 6, 3, 6), BorderThickness = new Thickness(1) }; pane.SetResourceReference(Border.BackgroundProperty, "Side"); pane.SetResourceReference(Border.BorderBrushProperty, "SideRim"); pane.SetResourceReference(Border.CornerRadiusProperty, "Round");
             var brand = Ui.H(Logo(22), Ui.T("Nítido", 19, "Ink", true).At(10, 0, 0, 0)); brand.Margin = Ui.Th(8, 0, 0, 16); DockPanel.SetDock(brand, Dock.Top); side.Children.Add(brand);
             var bottom = new StackPanel(); DockPanel.SetDock(bottom, Dock.Bottom); side.Children.Add(bottom); side.Children.Add(Ui.Scroll(nav));
             Nav(nav, "inicio", L.T("Inicio"), "house");
@@ -95,7 +95,7 @@ namespace Nitido
                 var lim = new Border(); Strip(lim, Ui.Split(Ui.T(L.T("Abierto sin permisos de administrador: solo puedes cambiar lo de tu usuario."), 13, "Warn"), Ui.B(L.T("Reabrir como administrador"), "Btn", delegate { try { Process.Start(new ProcessStartInfo(Paths.Exe) { UseShellExecute = true, Verb = "runas" }); Close(); } catch { } })), "WarnSoft"); lim.Visibility = Visibility.Visible; lim.Margin = Ui.Th(28, 14, 28, 0); DockPanel.SetDock(lim, Dock.Top); main.Children.Add(lim);
             }
             var foot = Ui.V(pending, notice, job); foot.Margin = Ui.Th(28, 0, 28, 14); DockPanel.SetDock(foot, Dock.Bottom); main.Children.Add(foot); main.Children.Add(host);
-            root.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(226) }); root.ColumnDefinitions.Add(new ColumnDefinition()); root.Children.Add(side); Grid.SetColumn(main, 1); root.Children.Add(main);
+            root.ColumnDefinitions.Add(new ColumnDefinition { Width = new GridLength(226) }); root.ColumnDefinitions.Add(new ColumnDefinition()); root.Children.Add(pane); Grid.SetColumn(main, 1); root.Children.Add(main);
             root.SetResourceReference(Panel.BackgroundProperty, "Bg"); overlay.Visibility = Visibility.Collapsed; Grid.SetColumnSpan(overlay, 2); root.Children.Add(overlay); Content = root;
             PreviewKeyDown += delegate(object s, KeyEventArgs e) { if (e.Key == Key.F && Keyboard.Modifiers == ModifierKeys.Control) { search.Focus(); e.Handled = true; } if (e.Key == Key.Escape && overlay.Visibility == Visibility.Visible) { CloseDialog(); e.Handled = true; } };
             Closing += delegate(object o, System.ComponentModel.CancelEventArgs e)
@@ -162,7 +162,7 @@ namespace Nitido
             var b = Ui.B(ok, danger ? "BtnDanger" : "BtnPrimary", delegate { CloseDialog(); yes(); }); var c = Ui.B(no ?? L.T("Cancelar"), "Btn", CloseDialog).At(0, 0, 8, 0);
             var btns = Ui.H(c, b); btns.HorizontalAlignment = HorizontalAlignment.Right; btns.Margin = Ui.Th(0, 20, 0, 0);
             var scroll = Ui.Scroll(body); scroll.MaxHeight = Math.Max(300, ActualHeight - 260);
-            var card = Ui.Card(Ui.V(Ui.T(title, 19, "Ink", true).At(0, 0, 0, 10), scroll, btns), 24); card.Width = width; card.HorizontalAlignment = HorizontalAlignment.Center; card.VerticalAlignment = VerticalAlignment.Center;
+            var card = Ui.Card(Ui.V(Ui.T(title, 19, "Ink", true).At(0, 0, 0, 10), scroll, btns), 24); card.SetResourceReference(Border.BackgroundProperty, "Solid"); card.Width = width; card.HorizontalAlignment = HorizontalAlignment.Center; card.VerticalAlignment = VerticalAlignment.Center;
             KeyboardNavigation.SetTabNavigation(card, KeyboardNavigationMode.Cycle); overlay.Children.Add(card); overlay.Visibility = Visibility.Visible; (danger ? c : b).Focus();
         }
         class JobItem { public string Title, Line = ""; public Action<Action<string>> Work; public Action Done; public int State; }   // 0 espera, 1 en curso, 2 listo, 3 falló
@@ -676,11 +676,11 @@ namespace Nitido
         {
             var tiles = new System.Windows.Controls.Primitives.UniformGrid { Margin = Ui.Th(-3, 10, -3, 8) }; Action paint = null;
             Action<Look, bool> use = (l, follow) => { Action<Config> a = c => { c.Theme = l.Id; c.FollowWindows = follow; }; a(Cfg); var d = Config.Load(); a(d); d.Save(); Theme.Apply(Cfg); AgentCtl.Signal("Reload"); paint(); };
-            paint = delegate { var now = Theme.Current; tiles.Children.Clear(); foreach (var h in Theme.Hues) { var l = Theme.Of(h, now.Pure, now.Dark); tiles.Children.Add(Swatch(l, l == now, delegate { use(l, Cfg.FollowWindows); })); } };
+            paint = delegate { var now = Theme.Current; tiles.Children.Clear(); foreach (var h in Theme.Hues) { var l = Theme.Of(h, now.Back, now.Dark); tiles.Children.Add(Swatch(l, l == now, delegate { use(l, Cfg.FollowWindows); })); } };
             Action cols = delegate { tiles.Columns = ActualWidth > 1080 ? 8 : 5; }; cols(); tiles.SizeChanged += delegate { cols(); }; paint();
-            var mode = Ui.Segments(new[] { L.T("Claro"), L.T("Oscuro"), L.T("Igual que Windows") }, Cfg.FollowWindows ? 2 : Theme.Current.Dark ? 1 : 0, i => { var c = Theme.Current; use(i == 2 ? c : Theme.Of(c.Hue, c.Pure, i == 1), i == 2); });
-            var back = Ui.Segments(new[] { L.T("Con color"), L.T("Puro") }, Theme.Current.Pure ? 1 : 0, i => { var c = Theme.Current; use(Theme.Of(c.Hue, i == 1, c.Dark), Cfg.FollowWindows); });
-            return Ui.Card(Ui.V(Ui.Setting(L.T("Modo"), L.T("\"Igual que Windows\" cambia solo entre claro y oscuro."), mode).At(0, 11, 0, 11), Ui.Rule(), Ui.Setting(L.T("Fondo"), L.T("Con color tiñe apenas el fondo. Puro usa blanco o negro total."), back).At(0, 11, 0, 11), Ui.Rule(), Ui.T(L.T("Color"), 13.5, "Ink", true).At(0, 14, 0, 0), tiles)).Pad(18, 3);
+            var mode = Ui.Segments(new[] { L.T("Claro"), L.T("Oscuro"), L.T("Igual que Windows") }, Cfg.FollowWindows ? 2 : Theme.Current.Dark ? 1 : 0, i => { var c = Theme.Current; use(i == 2 ? c : Theme.Of(c.Hue, c.Back, i == 1), i == 2); });
+            var back = Ui.Segments(new[] { L.T("Con color"), L.T("Puro"), L.T("Cristal") }, Theme.Current.Back, i => { var c = Theme.Current; use(Theme.Of(c.Hue, i, c.Dark), Cfg.FollowWindows); });
+            return Ui.Card(Ui.V(Ui.Setting(L.T("Modo"), L.T("\"Igual que Windows\" cambia solo entre claro y oscuro."), mode).At(0, 11, 0, 11), Ui.Rule(), Ui.Setting(L.T("Fondo"), L.T("Con color tiñe apenas el fondo. Puro usa blanco o negro total. Cristal agrega luces y transparencias."), back).At(0, 11, 0, 11), Ui.Rule(), Ui.T(L.T("Color"), 13.5, "Ink", true).At(0, 14, 0, 0), tiles)).Pad(18, 3);
         }
         ComboBox LangCombo(List<string> codes)
         {

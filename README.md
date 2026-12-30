@@ -37,9 +37,9 @@ Hard drive instead of SSD, low memory, a full disk, a monitor running below its 
 
 ![Diagnostics page](docs/diagnostics.png)
 
-### 60 themes
+### 90 themes
 
-Light, dark or same as Windows, tinted or pure background, 15 colors.
+Light, dark or same as Windows, tinted, pure or glass background, 15 colors.
 
 ![Four of the themes](docs/temas.png)
 

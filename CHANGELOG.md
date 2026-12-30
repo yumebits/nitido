@@ -11,6 +11,6 @@ Primera versión pública. Antes hubo versiones de prueba privadas.
 - Quita los bloqueos que dejó otro optimizador, sin tocar equipos administrados por una empresa o universidad.
 - Bloquea una actualización puntual de Windows sin apagar las demás.
 - Limpieza, inicio, apps, DNS, reparación, lanzador a pantalla completa y cambio de teclas F.
-- 60 temas y cinco idiomas. Chino, japonés y coreano son traducciones con IA que esperan la revisión de una persona nativa.
+- 90 temas y cinco idiomas. Chino, japonés y coreano son traducciones con IA que esperan la revisión de una persona nativa.
 
-*First public version, after private test builds. More than 70 reversible tweaks that show the exact value before changing it, six modes, a fuller No AI mode, diagnostics with before/after measurement, a warning when something changed, removal of blocks left behind by other optimizers, blocking a single Windows update, cleanup, startup, apps, DNS and repair, 60 themes and five languages (Chinese, Japanese and Korean are AI translations waiting for a native speaker's review).*
+*First public version, after private test builds. More than 70 reversible tweaks that show the exact value before changing it, six modes, a fuller No AI mode, diagnostics with before/after measurement, a warning when something changed, removal of blocks left behind by other optimizers, blocking a single Windows update, cleanup, startup, apps, DNS and repair, 90 themes and five languages (Chinese, Japanese and Korean are AI translations waiting for a native speaker's review).*

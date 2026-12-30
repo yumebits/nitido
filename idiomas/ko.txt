@@ -3914,8 +3914,8 @@
 < Fondo
 > 배경
 
-< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> 색상 있음은 배경을 살짝 물들입니다. 단색은 완전한 흰색이나 검은색을 씁니다.
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total. Cristal agrega luces y transparencias.
+> 색상 있음은 배경을 살짝 물들입니다. 단색은 완전한 흰색이나 검은색을 씁니다. 유리는 빛과 투명한 느낌을 더합니다.
 
 < Color
 > 색상
@@ -4210,3 +4210,6 @@
 
 < Uso en vivo
 > 실시간 사용량
+
+< Cristal
+> 유리

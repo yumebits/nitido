@@ -17,7 +17,7 @@
     <Setter Property="VerticalAlignment" Value="Center"/>
     <Setter Property="Template"><Setter.Value>
       <ControlTemplate TargetType="Button">
-        <Border x:Name="b" CornerRadius="7" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
+        <Border x:Name="b" CornerRadius="{DynamicResource RoundB}" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
           <ContentPresenter x:Name="c" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
         </Border>
         <ControlTemplate.Triggers>
@@ -43,6 +43,7 @@
   </Style>
   <Style x:Key="BtnCard" TargetType="Button" BasedOn="{StaticResource Btn}">
     <Setter Property="Background" Value="{DynamicResource Card}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource Rim}"/>
     <Setter Property="Padding" Value="16,14"/>
     <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
     <Setter Property="VerticalContentAlignment" Value="Top"/>
@@ -75,7 +76,7 @@
     <Setter Property="Cursor" Value="Hand"/>
     <Setter Property="Margin" Value="0,1"/>
     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="RadioButton">
-      <Border x:Name="b" CornerRadius="7" Padding="11,8" Background="Transparent"><ContentPresenter VerticalAlignment="Center"/></Border>
+      <Border x:Name="b" CornerRadius="{DynamicResource RoundB}" Padding="11,8" Background="Transparent"><ContentPresenter VerticalAlignment="Center"/></Border>
       <ControlTemplate.Triggers>
         <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="b" Property="Background" Value="{DynamicResource Hover}"/></Trigger>
         <Trigger Property="IsChecked" Value="True"><Setter TargetName="b" Property="Background" Value="{DynamicResource AccentSoft}"/><Setter Property="Foreground" Value="{DynamicResource Ink}"/><Setter Property="FontWeight" Value="SemiBold"/></Trigger>
@@ -142,7 +143,7 @@
     <Setter Property="Padding" Value="10,7"/>
     <Setter Property="VerticalContentAlignment" Value="Center"/>
     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TextBox">
-      <Border x:Name="b" CornerRadius="7" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1">
+      <Border x:Name="b" CornerRadius="{DynamicResource RoundB}" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1">
         <Grid><TextBlock x:Name="h" Text="{TemplateBinding Tag}" Foreground="{DynamicResource Ink3}" Padding="{TemplateBinding Padding}" Margin="2,0" Visibility="Collapsed" IsHitTestVisible="False" VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
         <ScrollViewer x:Name="PART_ContentHost" VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/></Grid>
       </Border>
@@ -199,7 +200,7 @@
         </ToggleButton>
         <ContentPresenter IsHitTestVisible="False" Content="{TemplateBinding SelectionBoxItem}" Margin="11,0,28,0" VerticalAlignment="Center"/>
         <Popup IsOpen="{TemplateBinding IsDropDownOpen}" Placement="Bottom" AllowsTransparency="True" Focusable="False">
-          <Border Background="{DynamicResource Card}" BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="7" Padding="4" MinWidth="{TemplateBinding ActualWidth}" MaxHeight="320"><ScrollViewer><ItemsPresenter/></ScrollViewer></Border>
+          <Border Background="{DynamicResource Solid}" BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="7" Padding="4" MinWidth="{TemplateBinding ActualWidth}" MaxHeight="320"><ScrollViewer><ItemsPresenter/></ScrollViewer></Border>
         </Popup>
       </Grid>
     </ControlTemplate></Setter.Value></Setter>
@@ -214,13 +215,13 @@
 
   <Style TargetType="ToolTip">
     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ToolTip">
-      <Border Background="{DynamicResource Ink}" CornerRadius="6" Padding="10,6"><TextBlock Text="{TemplateBinding Content}" Foreground="{DynamicResource Card}" FontSize="12" MaxWidth="320" TextWrapping="Wrap"/></Border>
+      <Border Background="{DynamicResource Ink}" CornerRadius="6" Padding="10,6"><TextBlock Text="{TemplateBinding Content}" Foreground="{DynamicResource Solid}" FontSize="12" MaxWidth="320" TextWrapping="Wrap"/></Border>
     </ControlTemplate></Setter.Value></Setter>
   </Style>
 
   <Style TargetType="ContextMenu">
     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ContextMenu">
-      <Border Background="{DynamicResource Card}" BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="8" Padding="4"><ItemsPresenter/></Border>
+      <Border Background="{DynamicResource Solid}" BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="8" Padding="4"><ItemsPresenter/></Border>
     </ControlTemplate></Setter.Value></Setter>
   </Style>
   <Style TargetType="MenuItem">

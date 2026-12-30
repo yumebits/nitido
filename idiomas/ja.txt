@@ -3914,8 +3914,8 @@
 < Fondo
 > 背景
 
-< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> 色付きは背景をうっすら染めます。ピュアは真っ白か真っ黒です。
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total. Cristal agrega luces y transparencias.
+> 色付きは背景をうっすら染めます。ピュアは真っ白か真っ黒です。ガラスは光と透明感を加えます。
 
 < Color
 > 色
@@ -4210,3 +4210,6 @@
 
 < Uso en vivo
 > 使用状況
+
+< Cristal
+> ガラス

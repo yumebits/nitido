@@ -37,9 +37,9 @@ Disco mecánico en vez de SSD, poca memoria, disco lleno, pantalla por debajo de
 
 ![Página de diagnóstico](docs/diagnostico.png)
 
-### 60 temas
+### 90 temas
 
-Claro, oscuro o igual que Windows, fondo con color o puro, 15 colores.
+Claro, oscuro o igual que Windows, fondo con color, puro o de cristal, 15 colores.
 
 ![Cuatro de los temas](docs/temas.png)
 

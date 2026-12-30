@@ -3914,8 +3914,8 @@
 < Fondo
 > 背景
 
-< Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> “带颜色”会给背景加上淡淡的颜色。“纯黑白”使用纯白或纯黑。
+< Con color tiñe apenas el fondo. Puro usa blanco o negro total. Cristal agrega luces y transparencias.
+> “带颜色”会给背景加上淡淡的颜色。“纯黑白”使用纯白或纯黑。“玻璃”加入光影和透明效果。
 
 < Color
 > 颜色
@@ -4210,3 +4210,6 @@
 
 < Uso en vivo
 > 实时占用
+
+< Cristal
+> 玻璃
