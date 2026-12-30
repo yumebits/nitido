@@ -1269,7 +1269,7 @@
 > テーマ
 
 < Tu configuración
-> あなたの設定
+> 自分の設定
 
 < Inicio a pantalla completa y teclas de Nítido
 > Nítido の全画面ランチャーとキー
@@ -1401,7 +1401,7 @@
 > 手動での削除は不可
 
 < Tú decides
-> あなたが判断
+> 自分で判断
 
 < Tu usuario
 > 現在のユーザー
@@ -1536,13 +1536,13 @@
 > Minecraft のファイルです。注意：ワールドはこのフォルダーにあります。
 
 < Parte de Anaconda (Python). Se va al desinstalar Anaconda.
-> Anaconda(Python)の一部です。Anaconda をアンインストールすると消えます。
+> Anaconda（Python）の一部です。Anaconda をアンインストールすると消えます。
 
 < Parte de Miniconda (Python). Se va al desinstalarlo.
-> Miniconda(Python)の一部です。アンインストールすると消えます。
+> Miniconda（Python）の一部です。アンインストールすると消えます。
 
 < Entornos y paquetes de Conda (Python).
-> Conda(Python)の環境とパッケージです。
+> Conda（Python）の環境とパッケージです。
 
 < Modelo de IA descargado con Ollama. Bórralo desde Ollama.
 > Ollama でダウンロードした AI モデルです。Ollama から削除してください。
@@ -1665,7 +1665,7 @@
 > テレメトリ サービスをオフ
 
 < Desactiva "Experiencias del usuario y telemetría asociadas" (DiagTrack).
-> 「Connected User Experiences and Telemetry」(DiagTrack)を無効にします。
+> 「Connected User Experiences and Telemetry」（DiagTrack）を無効にします。
 
 < Apagar tareas de recolección
 > データ収集タスクをオフ
@@ -1785,13 +1785,13 @@
 > Office のテレメトリを減らす
 
 < Office deja de enviar datos de diagnóstico opcionales y requeridos.
-> Office が任意および必須の診断データを送信しなくなります。
+> Office がオプションおよび必須の診断データを送信しなくなります。
 
 < Edge sin extras
 > 余計な機能のない Edge
 
 < Quita compras, recompensas, noticias, recomendaciones y diagnóstico de Edge. Edge mostrará "administrado por tu organización": es normal.
-> Edge の買い物、特典、ニュース、おすすめ、診断をなくします。「組織によって管理されています」と表示されますが、正常です。
+> Edge のショッピング、Rewards、ニュース、おすすめ、診断をなくします。「組織によって管理されています」と表示されますが、正常です。
 
 < Bloc de notas sin IA
 > AI なしのメモ帳
@@ -1827,10 +1827,10 @@
 > 手前のゲームを優先し、プレイ中はバックグラウンドの作業を抑えます。
 
 < Quitar la espera artificial al iniciar
-> 起動時の人工的な待ち時間をなくす
+> 起動時の意図的な待ち時間をなくす
 
 < Windows demora a propósito tus programas de inicio; esto elimina esa pausa. Mejor no, si tienes disco mecánico.
-> Windows は起動プログラムをわざと遅らせています。その待ち時間をなくします。ハード ディスク（HDD）の場合はおすすめしません。
+> Windows はスタートアップ プログラムをわざと遅らせています。その待ち時間をなくします。ハード ディスク（HDD）の場合はおすすめしません。
 
 < Menús que abren más rápido
 > メニューをより速く開く
@@ -1842,7 +1842,7 @@
 > バックグラウンドのゲーム録画をオフ
 
 < Libera GPU y RAM. Pierdes los clips con Win+Alt+G de Xbox Game Bar.
-> GPU と RAM の負荷を減らします。Xbox Game Bar の Win+Alt+G による録画は使えなくなります。
+> GPU の負荷と RAM の使用量を減らします。Xbox Game Bar の Win+Alt+G による録画は使えなくなります。
 
 < Apps de la Store sin segundo plano
 > ストア アプリをバックグラウンドで動かさない
@@ -1896,7 +1896,7 @@
 > 印刷サービスをオフ
 
 < Solo si nunca imprimes desde este PC. También deja de funcionar "Imprimir en PDF".
-> この PC から一切印刷しない場合だけにしてください。「PDF に出力」も使えなくなります。
+> この PC から一切印刷しない場合だけにしてください。「Microsoft Print to PDF」も使えなくなります。
 
 < Eliminar la hibernación
 > 休止状態をなくす
@@ -2046,7 +2046,7 @@
 > NVIDIA や AMD のドライバーを Windows が置き換えるのを防ぎます。更新は自分で行います。
 
 < Bloquear apps automáticas de fabricantes
-> メーカーの自動アプリをブロック
+> メーカー製アプリの自動インストールをブロック
 
 < Windows no descarga por su cuenta los programas de tu mouse, impresora o teclado.
 > マウス、プリンター、キーボードのソフトを Windows が勝手にダウンロードしなくなります。
@@ -2400,13 +2400,13 @@
 > 使っていなければ変化ありません。AnyDesk、Parsec、リモート デスクトップは別のもので、そのまま使えます。
 
 < Word, Excel y las demás apps de Office leen esta directiva antes de enviar datos de uso. Hay tres niveles: 1 envía lo requerido, 2 agrega lo opcional y 3 no envía ninguno de los dos.
-> Word、Excel などの Office アプリは、使用データを送る前にこのポリシーを読みます。3 段階あり、1 は必須のみ、2 は任意も追加、3 はどちらも送りません。
+> Word、Excel などの Office アプリは、使用データを送る前にこのポリシーを読みます。3 段階あり、1 は必須のみ、2 はオプションも追加、3 はどちらも送りません。
 
 < Nada en el uso diario. Office aún se conecta para validar tu licencia y usar OneDrive.
 > 日常の使用に変化はありません。ライセンスの確認と OneDrive のための接続は続きます。
 
 < Edge revisa una carpeta de directivas al abrirse, la misma que usan las empresas. Cada valor apaga una función: compras, puntos, recomendaciones y diagnóstico. Además se apagan dos que lo mantienen vivo cuando está cerrado: el arranque anticipado y las tareas de fondo.
-> Edge は起動時に、企業が使うのと同じポリシーのフォルダーを確認します。値ごとに買い物、ポイント、おすすめ、診断の機能をオフにします。さらに、閉じていても動き続ける原因となる事前起動とバックグラウンド処理もオフにします。
+> Edge は起動時に、企業が使うのと同じポリシーのフォルダーを確認します。値ごとにショッピング、Rewards、おすすめ、診断の機能をオフにします。さらに、閉じていても動き続ける原因となる事前起動とバックグラウンド処理もオフにします。
 
 < Edge más limpio y sin procesos cuando no lo usas, lo que ayuda con poca RAM. Tardará un poco más en abrir la primera vez y dirá que está administrado por una organización. Esa organización eres tú.
 > Edge がすっきりし、使わないときはプロセスも残りません。RAM が少ない PC に役立ちます。最初に開くときは少し遅くなり、組織に管理されていると表示されます。その組織とはあなたのことです。
@@ -2445,10 +2445,10 @@
 > 初めからオンなので、すでに有効だった可能性が高いです。バックグラウンドで何か動いているときのカクつきを減らしますが、それだけで FPS は上がりません。
 
 < Al entrar a tu sesión, Windows no abre tus programas de inicio de inmediato: espera un tiempo fijo y además que el equipo esté desocupado, para que el escritorio responda primero. Son dos valores, uno para cada espera, y en 0 se las salta.
-> サインインしても、Windows は起動プログラムをすぐには開きません。一定時間待ち、さらに PC の手が空くのを待って、デスクトップを先に反応させます。それぞれに 1 つずつ、2 つの値があり、0 にすると待ちません。
+> サインインしても、Windows はスタートアップ プログラムをすぐには開きません。一定時間待ち、さらに PC の手が空くのを待って、デスクトップを先に反応させます。それぞれに 1 つずつ、2 つの値があり、0 にすると待ちません。
 
 < Tus programas de inicio aparecen antes. El precio es que todo abre a la vez: con poca RAM o disco mecánico, los primeros segundos pueden sentirse más pesados. Microsoft no documenta estos valores, así que una actualización podría dejarlos sin efecto.
-> 起動プログラムが早く表示されます。その代わり、すべてが同時に開くので、RAM が少ない PC や HDD では最初の数秒が重く感じることがあります。Microsoft はこれらの値を公開していないため、更新で効かなくなる可能性があります。
+> スタートアップ プログラムが早く表示されます。その代わり、すべてが同時に開くので、RAM が少ない PC や HDD では最初の数秒が重く感じることがあります。Microsoft はこれらの値を公開していないため、更新で効かなくなる可能性があります。
 
 < Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
 > 矢印のある項目（デスクトップの「新規作成」など）にマウスを合わせても、Windows はすぐにはサブメニューを開きません。通り過ぎただけかもしれないので少し待ちます。その時間はミリ秒の数値で保存され、初期値は 400、約 0.5 秒です。Nítido はこれを 100 にします。PC が速くなるのではなく、待たなくなるだけです。
@@ -2757,7 +2757,7 @@
 > ユーザー フォルダーを調べ、ファイルごとにサイズを測って大きい順に並べます。フォルダーと種類から、どのプログラムのものかを推定します。ファイルを開いたり変更したりはしません。
 
 < Suele ser la forma más efectiva de ganar espacio. "Puedes borrarlo" es seguro, "No a mano" significa que hay que desinstalar el programa dueño, y "Tú decides" son archivos tuyos.
-> 容量を増やすには、たいていこれが最も効果的です。「削除できます」は安全、「手動での削除は不可」は元のプログラムをアンインストールすべきもの、「あなたが判断」は自分のファイルです。
+> 容量を増やすには、たいていこれが最も効果的です。「削除できます」は安全、「手動での削除は不可」は元のプログラムをアンインストールすべきもの、「自分で判断」は自分のファイルです。
 
 < Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
 > Windows は更新時に、元に戻す場合に備えて各ファイルの前のバージョンを残します。Nítido はまず Microsoft のツール DISM に、そのバックアップの容量を問い合わせて表示します。同意した場合だけ、すでに置き換えられたものを削除します。
