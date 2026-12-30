@@ -3882,7 +3882,7 @@
 > 止まった Windows Update のダウンロードを直す
 
 < Reinicia sus servicios y su carpeta de descargas cuando una actualización se queda a medias.
-> 更新が途中で止まったときに、サービスとダウンロード用フォルダーをリセットします。
+> 更新が途中で止まったときに、サービスを再起動し、ダウンロード用フォルダーをリセットします。
 
 < Destrabar
 > 直す
@@ -4035,7 +4035,7 @@
 > Windows Update がブロックされています
 
 < Sin él no llegan los parches de seguridad. Al quitar esto, Windows vuelve a buscar actualizaciones.
-> これがないとセキュリティ修正が届きません。外すと、Windows は再び更新を確認します。
+> これがないとセキュリティ修正が届きません。この制限を外すと、Windows は再び更新を確認します。
 
 < Actualizaciones en pausa por más de 2 meses
 > 更新が 2 か月以上一時停止されています

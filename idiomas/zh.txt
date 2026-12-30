@@ -3975,7 +3975,7 @@
 > 移除应用会将它从你的账户中删除，但 Windows 可能会再次推荐它。一条策略禁止 Windows 从网上获取 Microsoft 为开始菜单和任务栏挑选的图标和应用。两个标记告诉自动安装程序 Copilot 已经装过。其余的关闭它的提示和右键选项。
 
 < Copilot deja de aparecer por su cuenta. Las cuentas nuevas parten con una barra más vacía. Si lo quieres de vuelta, igual puedes instalarlo desde la Store.
-> Copilot 不再自己出现。新账户的任务栏会更空。如果你想要它，仍可从 Store 安装。
+> Copilot 不再自己出现。新账户的任务栏会更简洁。如果你想要它，仍可从 Microsoft Store 安装。
 
 < WSAIFabricSvc es el servicio que reparte las funciones de IA de Windows. De fábrica arranca con el equipo. Con el valor 3, queda en espera y solo se enciende si algo lo llama.
 > WSAIFabricSvc 是提供 Windows AI 功能的服务。默认随电脑启动。设为 3 后，它处于待命状态，只有被调用时才启动。
@@ -4035,7 +4035,7 @@
 > Windows Update 被阻止
 
 < Sin él no llegan los parches de seguridad. Al quitar esto, Windows vuelve a buscar actualizaciones.
-> 没有它就收不到安全补丁。移除后，Windows 会重新检查更新。
+> 没有它就收不到安全补丁。移除此限制后，Windows 会重新检查更新。
 
 < Actualizaciones en pausa por más de 2 meses
 > 更新已暂停超过 2 个月
