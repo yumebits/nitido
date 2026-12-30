@@ -1746,7 +1746,7 @@
 > 更新後に Microsoft 365、OneDrive、Edge をすすめる画面をなくします。
 
 < Pantalla de bloqueo sin avisos
-> お知らせのないロック画面
+> 宣伝やヒントのないロック画面
 
 < Mantiene la foto, pero sin textos ni promociones encima.
 > 画像は残し、上に重なる文章や宣伝をなくします。

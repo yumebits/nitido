@@ -1182,7 +1182,7 @@
 > 复制报告
 
 < Con color
-> 彩色
+> 带颜色
 
 < Guardar
 > 保存
@@ -1404,7 +1404,7 @@
 > 由你决定
 
 < Tu usuario
-> 你的用户
+> 当前用户
 
 < Todo el equipo
 > 整台电脑
@@ -1422,7 +1422,7 @@
 > 已删除残留启动项： 
 
 < ID no válido: 
-> 无效的 ID: 
+> 无效的 ID： 
 
 < ya estaba al día
 > 已是最新
@@ -1470,7 +1470,7 @@
 > 无效的适配器
 
 < DNS no válido: 
-> 无效的 DNS: 
+> 无效的 DNS： 
 
 < No se pudo abrir 
 > 无法打开 
@@ -1482,7 +1482,7 @@
 >  返回 
 
 < el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
-> 历史记录中包含 Nítido 不认识的更改，因此未应用
+> 历史记录中包含 Nítido 无法识别的更改，因此未应用
 
 < Apagado: 
 > 已关闭： 
@@ -1536,13 +1536,13 @@
 > Minecraft 的文件。注意：你的世界存档在这个文件夹里。
 
 < Parte de Anaconda (Python). Se va al desinstalar Anaconda.
-> Anaconda(Python)的一部分。卸载 Anaconda 后会消失。
+> Anaconda（Python）的一部分。卸载 Anaconda 后会消失。
 
 < Parte de Miniconda (Python). Se va al desinstalarlo.
-> Miniconda(Python)的一部分。卸载后会消失。
+> Miniconda（Python）的一部分。卸载 Miniconda 后会消失。
 
 < Entornos y paquetes de Conda (Python).
-> Conda(Python)的环境和软件包。
+> Conda（Python）的环境和软件包。
 
 < Modelo de IA descargado con Ollama. Bórralo desde Ollama.
 > 用 Ollama 下载的 AI 模型。请在 Ollama 中删除。
@@ -1572,10 +1572,10 @@
 > 位于 OneDrive：在这里删除，云端也会删除。
 
 < Disco virtual que usa 
-> 虚拟磁盘，使用者： 
+> 虚拟磁盘，所属程序： 
 
 < Datos que usa 
-> 数据，使用者： 
+> 数据，所属程序： 
 
 < . Si no usas ese programa, desinstálalo; no lo borres a mano.
 > 。如果不用该程序，请卸载它；不要手动删除。
@@ -1665,13 +1665,13 @@
 > 关闭遥测服务
 
 < Desactiva "Experiencias del usuario y telemetría asociadas" (DiagTrack).
-> 停用“已连接的用户体验和遥测”(DiagTrack)。
+> 禁用“已连接的用户体验和遥测”（DiagTrack）。
 
 < Apagar tareas de recolección
 > 关闭数据收集任务
 
 < Desactiva las tareas programadas que inventarían tu equipo y lo reportan. También suelen causar disco al 100 % en equipos lentos.
-> 停用清点并上报你电脑情况的计划任务。它们也常导致慢速电脑磁盘占用 100%。
+> 禁用清点并上报你电脑情况的计划任务。它们也常导致慢速电脑磁盘占用 100%。
 
 < Quitar el ID de publicidad
 > 移除广告 ID
@@ -1734,19 +1734,19 @@
 > 防止 Windows 自行安装推广游戏和应用。
 
 < Sin consejos ni sugerencias
-> 没有提示和建议
+> 不显示提示和建议
 
 < Apaga las notificaciones de "consejos" y las sugerencias dentro de Configuración.
 > 关闭“提示”通知以及“设置”中的建议。
 
 < Sin "termina de configurar tu equipo"
-> 不再“完成设备设置”
+> 不再显示“完成设备设置”
 
 < Quita la pantalla que insiste con Microsoft 365, OneDrive y Edge después de actualizar.
 > 去掉更新后推销 Microsoft 365、OneDrive 和 Edge 的界面。
 
 < Pantalla de bloqueo sin avisos
-> 锁屏不显示通知内容
+> 锁屏不显示推广和提示
 
 < Mantiene la foto, pero sin textos ni promociones encima.
 > 保留图片，但上面没有文字和推广。
@@ -1842,7 +1842,7 @@
 > 关闭后台游戏录制
 
 < Libera GPU y RAM. Pierdes los clips con Win+Alt+G de Xbox Game Bar.
-> 释放显卡和内存。将失去 Xbox Game Bar 的 Win+Alt+G 回放片段。
+> 减轻显卡负担并释放内存。将失去 Xbox Game Bar 的 Win+Alt+G 回放片段。
 
 < Apps de la Store sin segundo plano
 > 应用商店应用不在后台运行
@@ -1863,7 +1863,7 @@
 > 一切立即出现：在配置较低的电脑上感觉更快。
 
 < Programación de GPU por hardware
-> 硬件加速 GPU 调度
+> 硬件加速 GPU 计划
 
 < Requisito para DLSS Frame Generation. En gráficas antiguas puede no cambiar nada o empeorar.
 > DLSS 帧生成的必要条件。在旧显卡上可能没有变化，甚至更差。
@@ -1896,7 +1896,7 @@
 > 关闭打印服务
 
 < Solo si nunca imprimes desde este PC. También deja de funcionar "Imprimir en PDF".
-> 仅当你从不用此电脑打印时。“打印到 PDF”也会失效。
+> 仅当你从不用此电脑打印时。“Microsoft Print to PDF”也会失效。
 
 < Eliminar la hibernación
 > 移除休眠
@@ -1941,7 +1941,7 @@
 > 不显示粘滞键提示
 
 < Presionar Shift cinco veces ya no abre el cuadro que te saca del juego.
-> 连按五次 Shift 不再弹出让你退出游戏的窗口。
+> 连按五次 Shift 不再弹出把你切出游戏的窗口。
 
 < Tema oscuro
 > 深色主题
@@ -2292,7 +2292,7 @@
 > 在机械硬盘上可能会有感觉，因为它们会读取很多文件。在固态硬盘上几乎没有差别。Windows 可能会更晚向你提供下一个版本。
 
 < Windows crea un código único para tu usuario. Si dos apps lo leen, sus redes de publicidad saben que eres la misma persona y juntan lo que hiciste en ambas. Con el valor en 0, Windows no les entrega ese código.
-> Windows 会为你的用户创建一个唯一代码。如果两个应用读取它，它们的广告网络就知道你是同一个人，并把你在两边的行为合并起来。设为 0 后，Windows 不再提供这个代码。
+> Windows 会为你的账户创建一个唯一代码。如果两个应用读取它，它们的广告网络就知道你是同一个人，并把你在两边的行为合并起来。设为 0 后，Windows 不再提供这个代码。
 
 < Verás la misma cantidad de anuncios, pero menos personalizados. No afecta a los anuncios del navegador, que usan otros métodos.
 > 广告数量不变，只是个性化程度降低。不影响浏览器中的广告，它们用的是其他方法。
@@ -2466,7 +2466,7 @@
 > 应用商店的应用即使关闭后也可以继续运行，以便更新和通知你。这个总开关一次性取消它们的权限。
 
 < Se libera algo de RAM y batería. Pueden dejar de llegar avisos de apps de la Store cerradas. No afecta a programas normales como Chrome o Steam.
-> 释放一些内存和电量。已关闭的应用商店应用可能不再发送通知。不影响 Chrome 或 Steam 等普通程序。
+> 节省一些内存和电量。已关闭的应用商店应用可能不再发送通知。不影响 Chrome 或 Steam 等普通程序。
 
 < El efecto de vidrio de la barra y los menús obliga a la gráfica a desenfocar lo que hay detrás cada vez que algo se mueve. En 0, Windows pinta un color sólido.
 > 任务栏和菜单的玻璃效果要求显卡在每次移动时模糊后面的内容。设为 0 后，Windows 使用纯色。
@@ -2523,7 +2523,7 @@
 > 根据内存大小可回收数 GB。休眠选项和快速启动会消失。
 
 < Windows Search lee tus archivos poco a poco y arma un índice, como el de un libro, para encontrar cosas al instante. Al desactivar el servicio, ese índice no se actualiza más.
-> Windows Search 会逐步读取你的文件并建立索引，就像书后的索引一样，以便立即找到内容。停用服务后，索引不再更新。
+> Windows Search 会逐步读取你的文件并建立索引，就像书后的索引一样，以便立即找到内容。禁用服务后，索引不再更新。
 
 < Alivia un disco mecánico, pero buscar archivos o correos pasa de segundos a minutos. Con SSD no te conviene.
 > 减轻机械硬盘的负担，但搜索文件或邮件会从几秒变成几分钟。使用固态硬盘时不建议。
@@ -2568,7 +2568,7 @@
 > 立即可见。旧程序仍为浅色，因为它们不读取这个值。
 
 < El menú nuevo de Windows 11 es una pieza con un código propio, el que ves en la ruta. Al registrar ese mismo código vacío en tu usuario, Windows intenta cargar el menú nuevo, no encuentra nada y muestra el clásico, que nunca se fue.
-> Windows 11 的新菜单是一个有自己代码的组件，就是路径中看到的那个。把同样的代码以空值注册到你的用户下，Windows 尝试加载新菜单却什么也找不到，就会显示从未离开的经典菜单。
+> Windows 11 的新菜单是一个有自己代码的组件，就是路径中看到的那个。把同样的代码以空值注册到当前用户下，Windows 尝试加载新菜单却什么也找不到，就会显示从未离开的经典菜单。
 
 < El clic derecho trae todo de una vez, igual que en Windows 10. Es un truco no oficial: una actualización podría dejarlo sin efecto, pero no rompe nada.
 > 右键点击一次显示全部，与 Windows 10 相同。这是非官方技巧：某次更新可能使其失效，但不会损坏任何东西。
@@ -2610,7 +2610,7 @@
 > 屏幕上能显示更多文件。
 
 < Inicio y Galería no son carpetas reales, sino accesos con un código propio anclados al panel izquierdo. El valor en 0 los desancla para tu usuario.
-> 主页和图库不是真正的文件夹，而是固定在左侧面板、带有自己代码的快捷入口。设为 0 会为你的用户取消固定。
+> 主页和图库不是真正的文件夹，而是固定在左侧面板、带有自己代码的快捷入口。设为 0 会为当前用户取消固定。
 
 < Panel izquierdo más corto. Tus fotos siguen en Imágenes.
 > 左侧面板更短。你的照片仍在“图片”中。
@@ -2640,7 +2640,7 @@
 > 只有在渐变柔和或细节丰富的照片上才看得出。请重新设置壁纸以生成新的副本。
 
 < Windows recuerda el estado de Bloq Num en dos lugares: tu usuario y el perfil que usa la pantalla de contraseña. El valor 2 significa encendido, y se escribe en ambos.
-> Windows 在两个地方记住 Num Lock 状态：你的用户和密码界面使用的配置。值 2 表示开启，两处都会写入。
+> Windows 在两个地方记住 Num Lock 状态：当前用户的配置，以及密码界面使用的配置。值 2 表示开启，两处都会写入。
 
 < Puedes escribir un PIN con el teclado numérico en cuanto enciendes. Con Inicio rápido activo a veces no se respeta.
 > 开机后就能用数字键盘输入 PIN。开启快速启动时有时不起作用。
@@ -2772,7 +2772,7 @@
 > 开机时争抢资源的程序更少，可用内存更多。在 8 GB 的电脑上，这是效果最明显的操作之一。
 
 < Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
-> 这些应用已为你的用户安装。Nítido 让 Windows 卸载它们，就像你对每个应用右键点击 > 卸载一样。
+> 这些应用已为当前用户安装。Nítido 让 Windows 卸载它们，就像你对每个应用右键点击 > 卸载一样。
 
 < winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
 > winget 是 Microsoft 官方的命令行安装工具。它有一份公开列表，包含每个程序的下载地址和文件指纹；如果下载内容与指纹不符，就不会安装。Nítido 只是告诉它你想要哪些。
@@ -3909,7 +3909,7 @@
 > 跟随 Windows
 
 < Puro
-> 纯色
+> 纯黑白
 
 < Modo
 > 模式
@@ -3921,7 +3921,7 @@
 > 背景
 
 < Con color tiñe apenas el fondo. Puro usa blanco o negro total.
-> 彩色会给背景加一点淡淡的颜色。纯色使用纯白或纯黑。
+> “带颜色”会给背景加一点淡淡的颜色。“纯黑白”使用纯白或纯黑。
 
 < Color
 > 颜色

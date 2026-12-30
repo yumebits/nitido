@@ -1746,7 +1746,7 @@
 > 업데이트 뒤에 Microsoft 365, OneDrive, Edge를 권하는 화면을 없앱니다.
 
 < Pantalla de bloqueo sin avisos
-> 알림 없는 잠금 화면
+> 홍보와 팁 없는 잠금 화면
 
 < Mantiene la foto, pero sin textos ni promociones encima.
 > 사진은 그대로 두고 위에 뜨는 글과 홍보를 없앱니다.

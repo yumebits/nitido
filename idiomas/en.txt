@@ -1747,7 +1747,7 @@
 > Removes the screen that pushes Microsoft 365, OneDrive and Edge after updates.
 
 < Pantalla de bloqueo sin avisos
-> Lock screen without notices
+> Lock screen without tips or ads
 
 < Mantiene la foto, pero sin textos ni promociones encima.
 > Keeps the picture, without text or promotions on top.
