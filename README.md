@@ -3,7 +3,9 @@
   <img src="docs/cover.png" alt="Nitido: a cleaner Windows that you actually understand">
 </picture>
 
-**[Download](../../releases)** · **[Leer en español](README.es.md)** · **[Report a problem or suggest something](../../issues/new/choose)**
+<a href="../../releases/latest/download/Nitido.zip"><img src="docs/download.png" width="372" alt="Download Nitido for Windows"></a>
+
+**[Leer en español](README.es.md)** · **[Report a problem or suggest something](../../issues/new/choose)**
 
 I wanted something like WinUtil that also told me what each change does before making it, so I ended up building one. Nitido removes ads, telemetry, AI and preinstalled apps from Windows 10 and 11, and every tweak can be undone.
 
@@ -11,8 +13,8 @@ I wanted something like WinUtil that also told me what each change does before m
 
 ## Try it
 
-1. Download `Nitido.zip` from [Releases](../../releases) and extract the whole folder.
-2. Open `Nitido.exe`. It isn't signed yet, so SmartScreen may show a warning.
+1. Download [`Nitido.zip`](../../releases/latest/download/Nitido.zip). The green **Code** button only gives you the source code, without the program.
+2. Right-click the file, choose **Extract All** and open `Nitido.exe` inside the `Nitido` folder. It isn't signed yet, so SmartScreen may show a warning: **More info > Run anyway**.
 3. Pick the mode suggested for your PC. You see the full list and can uncheck anything before it runs.
 
 Changed your mind? **History > Undo everything** puts each value back the way it was. It doesn't bring back deleted files or removed apps.

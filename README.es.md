@@ -3,7 +3,9 @@
   <img src="docs/portada.png" alt="Nítido: un Windows más limpio, y que además entiendes">
 </picture>
 
-**[Descargar](../../releases)** · **[Read in English](README.md)** · **[Avisar de una falla o proponer algo](../../issues/new/choose)**
+<a href="../../releases/latest/download/Nitido.zip"><img src="docs/descargar.png" width="372" alt="Descargar Nítido para Windows"></a>
+
+**[Read in English](README.md)** · **[Avisar de una falla o proponer algo](../../issues/new/choose)**
 
 Quería algo como WinUtil, pero que me dijera qué hace cada cambio antes de hacerlo, así que terminé armando uno. Nítido quita anuncios, telemetría, IA y apps preinstaladas de Windows 10 y 11, y cada ajuste se puede deshacer.
 
@@ -11,8 +13,8 @@ Quería algo como WinUtil, pero que me dijera qué hace cada cambio antes de hac
 
 ## Pruébalo
 
-1. Descarga `Nitido.zip` desde [Versiones](../../releases) y extrae toda la carpeta.
-2. Abre `Nitido.exe`. Todavía no está firmado, así que SmartScreen puede mostrar una advertencia.
+1. Descarga [`Nitido.zip`](../../releases/latest/download/Nitido.zip). El botón verde **Code** solo trae el código, sin el programa.
+2. Haz clic derecho en el archivo, elige **Extraer todo** y abre `Nitido.exe` dentro de la carpeta `Nitido`. Todavía no está firmado, así que SmartScreen puede mostrar una advertencia: **Más información > Ejecutar de todas formas**.
 3. Elige el modo sugerido para tu PC. Ves la lista completa y puedes desmarcar lo que quieras antes de aplicar.
 
 ¿Te arrepentiste? **Historial > Deshacer todo** devuelve cada valor a como estaba. No recupera archivos borrados ni apps quitadas.
