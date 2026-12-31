@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cover-dark.png">
-  <img src="docs/cover.png" alt="Nítido: a cleaner Windows that you actually understand">
+  <img src="docs/cover.png" alt="Nitido: a cleaner Windows that you actually understand">
 </picture>
 
 **[Download](../../releases)** · **[Leer en español](README.es.md)** · **[Report a problem or suggest something](../../issues/new/choose)**
 
-I wanted something like WinUtil that also told me what each change does before making it, so I ended up building one. Nítido removes ads, telemetry, AI and preinstalled apps from Windows 10 and 11, and every tweak can be undone.
+I wanted something like WinUtil that also told me what each change does before making it, so I ended up building one. Nitido removes ads, telemetry, AI and preinstalled apps from Windows 10 and 11, and every tweak can be undone.
 
 > **Beta.** I've only been able to test it on very few PCs. Create a restore point first (the app offers it) and tell me what breaks.
 
@@ -22,12 +22,12 @@ Changed your mind? **History > Undo everything** puts each value back the way it
 - **Six modes**: Recommended, Modest PC, Gamer, Maximum privacy, No AI and Fewer processes. Each one says what you lose.
 - **More than 70 tweaks on Windows 11.** Each one shows the exact registry value, what it says now and what it would become.
 - **Less AI**: turns off Copilot, Recall, Click to Do, the Windows AI service and the AI in Edge, Chrome, Notepad and Paint.
-- **Tells you if something changed**: if an update moved a tweak or brought an app back, you see it when you open Nítido, and you decide.
+- **Tells you if something changed**: if an update moved a tweak or brought an app back, you see it when you open Nitido, and you decide.
 - **Cleanup, startup, apps, DNS and repair**, plus a full-screen launcher and F-key remapping.
 
 ### Cleans up after other optimizers
 
-Windows Update turned off, grayed-out options, disabled services: Nítido finds them, shows each value and lets you choose what to remove. It can also block a single problem update without turning off the rest.
+Windows Update turned off, grayed-out options, disabled services: Nitido finds them, shows each value and lets you choose what to remove. It can also block a single problem update without turning off the rest.
 
 ![List of blocks left by other programs, with checkboxes](docs/leftovers.png)
 
@@ -56,7 +56,7 @@ Light, dark or same as Windows, tinted, pure or glass background, 15 colors.
 - **You can build it yourself**: `Compilar.cmd` uses the compiler that already comes with Windows.
 - **Released files are built by GitHub Actions from this code.** To check a download: `gh attestation verify Nitido.zip --repo yumebits/nitido`
 
-I'm not a programmer by trade: I decide what Nítido does and how it should feel, and AI helps me write the code. That's why the code is open, every value is visible and every tweak can be undone. If you know Windows well, please take a look and tell me what I got wrong.
+I'm not a programmer by trade: I decide what Nitido does and how it should feel, and AI helps me write the code. That's why the code is open, every value is visible and every tweak can be undone. If you know Windows well, please take a look and tell me what I got wrong.
 
 ## Help out
 

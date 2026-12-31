@@ -3,7 +3,7 @@
 **¿Encontraste una vulnerabilidad?** No abras un issue público. Usa **Security > Report a vulnerability** en esta página.
 ***Found a vulnerability?** Don't open a public issue. Use **Security > Report a vulnerability** on this page.*
 
-## Qué protege Nítido / What Nítido does
+## Qué protege Nítido / What Nitido does
 - **Herramientas por ruta completa.** `dism`, `sfc`, `sc` y las demás se abren desde la carpeta de Windows, para que un archivo falso junto a Nitido.exe no corra como administrador.
 - **Historial validado.** El historial vive en la carpeta del usuario, donde otros programas pueden escribir. Al deshacer, solo se aceptan claves, servicios y tareas que Nítido conoce. Lo que afecta al arranque de todo el equipo lleva además un sello guardado en HKLM.
 - **Navegador sin permisos de administrador.** Las páginas del proyecto se abren a través del Explorador.

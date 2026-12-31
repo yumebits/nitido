@@ -46,6 +46,7 @@ for p in sorted((root / "idiomas").glob("*.txt")):
         if k not in SAME and k not in d: errs.append(f"falta / missing ({f}): {k!r}")
     for k in d:
         if k not in need: errs.append(f"ya no se usa / unused: {k!r}")
+        if "Nítido" in d[k]: errs.append(f"fuera del español va sin tilde: Nitido / write Nitido, no accent: {k!r}")
         for x in ("{0}", "{1}"):
             if (x in k) != (x in d[k]): errs.append(f"{x} no coincide / mismatch: {k!r}")
     print(f"{p.name}: {len(d)} textos, {len(errs)} problemas"); bad += len(errs)

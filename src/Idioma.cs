@@ -17,6 +17,7 @@ namespace Nitido
         const string PRE = "idioma.", POST = ".txt";
 
         public static string Code { get { Init(); return code; } }
+        public static string App { get { return Code == "es" ? "Nítido" : "Nitido"; } }      // la tilde solo va en español
         public static List<string> Codes { get { var l = new List<string> { "es" }; l.AddRange(Assembly.GetExecutingAssembly().GetManifestResourceNames().Where(n => n.StartsWith(PRE) && n.EndsWith(POST)).Select(n => n.Substring(PRE.Length, n.Length - PRE.Length - POST.Length)).OrderBy(x => x)); return l; } }
         public static string NameOf(string c) { string n; return names.TryGetValue(c, out n) ? n : c; }
 

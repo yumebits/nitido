@@ -1,4 +1,4 @@
-First public version of Nítido, a free optimizer for Windows 10 and 11 that explains every change and lets you undo it. **It's a beta:** it has been tested on very few PCs, so create a restore point first (the app offers it).
+First public version of Nitido, a free optimizer for Windows 10 and 11 that explains every change and lets you undo it. **It's a beta:** it has been tested on very few PCs, so create a restore point first (the app offers it).
 
 **To try it:** download `Nitido.zip`, extract the whole folder and open `Nitido.exe`. It isn't signed yet, so SmartScreen may show a warning.
 

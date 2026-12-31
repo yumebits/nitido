@@ -1,4 +1,4 @@
-# Nítido - English
+# Nitido - English
 # < texto original en español (no lo cambies)   |   < original Spanish text (don't change it)
 # > traducción                                    |   > translation
 # \n = salto de línea / line break. Conserva los espacios al principio y al final. / Keep leading and trailing spaces.
@@ -238,7 +238,7 @@
 > Hover over each one and compare the wait.
 
 < ¿Qué es lo que cambia Nítido?
-> What does Nítido actually change?
+> What does Nitido actually change?
 
 < Casi siempre, un número en el registro de Windows. Léelo una vez y el resto se entiende solo.
 > Almost always, a number in the Windows registry. Read this once and the rest will make sense.
@@ -1066,7 +1066,7 @@
 >  changes
 
 < Cada valor vuelve exactamente a como estaba antes de usar Nítido. No recupera archivos borrados ni apps quitadas.
-> Every value goes back exactly to what it was before Nítido. It doesn't recover deleted files or removed apps.
+> Every value goes back exactly to what it was before Nitido. It doesn't recover deleted files or removed apps.
 
 < Deshaciendo
 > Undoing
@@ -1090,7 +1090,7 @@
 >  values
 
 < Qué cambió Nítido y qué había antes.
-> What Nítido changed and what was there before.
+> What Nitido changed and what was there before.
 
 < Todavía no has cambiado nada.
 > You haven't changed anything yet.
@@ -1126,7 +1126,7 @@
 > What did you do, what did you expect and what happened?
 
 < ¿Qué te gustaría que hiciera Nítido y para qué lo usarías?
-> What would you like Nítido to do, and what would you use it for?
+> What would you like Nitido to do, and what would you use it for?
 
 < ¿Qué texto está mal y cómo debería decir?
 > Which text is wrong and what should it say?
@@ -1183,13 +1183,13 @@
 > Save
 
 < Perfil de Nítido (*.json)|*.json
-> Nítido profile (*.json)|*.json
+> Nitido profile (*.json)|*.json
 
 < Abrir
 > Open
 
 < Ese archivo no es un perfil de Nítido.
-> That file isn't a Nítido profile.
+> That file isn't a Nitido profile.
 
 < Aplicar perfil
 > Apply profile
@@ -1210,7 +1210,7 @@
 > App log
 
 < Todo lo que Nítido hizo, línea por línea.
-> Everything Nítido did, line by line.
+> Everything Nitido did, line by line.
 
 < Aún no hay registro.
 > There's no log yet.
@@ -1222,19 +1222,19 @@
 > Nothing that turns off Windows Defender, the firewall or Windows Update for good: it leaves the PC exposed and doesn't make it faster. No registry "cleaners" or FPS tricks without evidence either.
 
 < Sobre Nítido
-> About Nítido
+> About Nitido
 
 < Versión {0}. Sin cuentas, sin publicidad, sin telemetría. Solo usa internet cuando instalas programas, mides el DNS o buscas una versión nueva. Es de código abierto: cualquiera puede revisar qué hace.
 > Version {0}. No accounts, no ads, no telemetry. It only goes online when you install programs, test DNS or check for a new version. It's open source: anyone can check what it does.
 
 < Nítido se cierra y se vuelve a abrir para cambiarlo.
-> Nítido closes and reopens to change it.
+> Nitido closes and reopens to change it.
 
 < Reportar una falla o proponer una idea
 > Report a bug or suggest an idea
 
 < Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
-> You write what happened and see exactly what data is included. Nítido never sends anything on its own.
+> You write what happened and see exactly what data is included. Nitido never sends anything on its own.
 
 < Escribir
 > Write
@@ -1267,7 +1267,7 @@
 > Your setup
 
 < Inicio a pantalla completa y teclas de Nítido
-> Nítido full-screen launcher and keys
+> Nitido full-screen launcher and keys
 
 < Silenciar
 > Mute
@@ -1300,7 +1300,7 @@
 > Open the launcher
 
 < Nítido · Inicio
-> Nítido · Launcher
+> Nitido · Launcher
 
 < Busca una app o escribe una cuenta
 > Find an app or type a calculation
@@ -1327,7 +1327,7 @@
 > Hide
 
 < Abrir Nítido
-> Open Nítido
+> Open Nitido
 
 < Pausar teclas y atajos
 > Pause keys and shortcuts
@@ -1477,7 +1477,7 @@
 >  returned 
 
 < el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
-> the history contains a change Nítido doesn't recognize, so it wasn't applied
+> the history contains a change Nitido doesn't recognize, so it wasn't applied
 
 < Apagado: 
 > Turned off: 
@@ -2263,7 +2263,7 @@
 > Win+G panel: record and view performance. Without it, Win+G shows a message.
 
 < Windows guarda miles de sus opciones en una base de datos interna llamada registro. Es como una libreta gigante: cada línea tiene una ubicación, un nombre y un valor. Windows y los programas leen esas líneas y actúan según lo que dicen. Muchas no tienen botón en Configuración, pero existen igual.\n\nNítido anota el valor que tienes, escribe uno nuevo y listo: no instala nada ni modifica archivos de Windows. Por eso se puede deshacer, basta con volver a escribir lo que decía antes.
-> Windows keeps thousands of its options in an internal database called the registry. It's like a giant notebook: each line has a location, a name and a value. Windows and programs read those lines and act on what they say. Many have no button in Settings, but they exist all the same.\n\nNítido notes the value you have, writes a new one, and that's it: it installs nothing and doesn't modify Windows files. That's why it can be undone: it only takes writing back what was there before.
+> Windows keeps thousands of its options in an internal database called the registry. It's like a giant notebook: each line has a location, a name and a value. Windows and programs read those lines and act on what they say. Many have no button in Settings, but they exist all the same.\n\nNitido notes the value you have, writes a new one, and that's it: it installs nothing and doesn't modify Windows files. That's why it can be undone: it only takes writing back what was there before.
 
 < Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
 > There are three types of change. A registry value is an option. A service is a program without a window that Windows keeps running in the background. A scheduled task is something Windows runs by itself every so often. If the path says "Policies", it's a policy: the same mechanism companies use to manage their PCs, and it takes priority over whatever Settings says.
@@ -2446,7 +2446,7 @@
 > Your startup programs appear sooner. The price is that everything opens at once: with little RAM or a hard disk drive, the first seconds may feel heavier. Microsoft doesn't document these values, so an update could make them stop working.
 
 < Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
-> When you hover over an option with an arrow (like "New" on the desktop), Windows doesn't open the submenu right away: it waits in case you were just passing by. That wait is a number stored in milliseconds, 400 by default, almost half a second. Nítido changes it to 100. The PC doesn't work faster; it simply stops waiting.
+> When you hover over an option with an arrow (like "New" on the desktop), Windows doesn't open the submenu right away: it waits in case you were just passing by. That wait is a number stored in milliseconds, 400 by default, almost half a second. Nitido changes it to 100. The PC doesn't work faster; it simply stops waiting.
 
 < Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
 > Classic submenus come up faster. The new Windows 11 menus and modern apps have their own timings and don't change. It isn't set to 0 because submenus would open by accident.
@@ -2695,7 +2695,7 @@
 > If pages were slow to load for this reason, it improves a lot. If your IPv6 works well, you gain nothing.
 
 < Los programas dejan archivos de trabajo en una carpeta temporal y muchas veces olvidan borrarlos. Nítido elimina los que nadie ha tocado en más de un día. Los que están en uso, Windows no deja borrarlos y se saltan.
-> Programs leave working files in a temporary folder and often forget to delete them. Nítido removes the ones nobody has touched in more than a day. Windows doesn't allow deleting files in use, so those are skipped.
+> Programs leave working files in a temporary folder and often forget to delete them. Nitido removes the ones nobody has touched in more than a day. Windows doesn't allow deleting files in use, so those are skipped.
 
 < Espacio libre. No acelera el PC, salvo que el disco estuviera casi lleno.
 > Free space. It doesn't speed up the PC, unless the disk was almost full.
@@ -2737,7 +2737,7 @@
 > Stutter in your first games while they're rebuilt. Don't use it as routine cleaning.
 
 < Después de instalar, Windows Update deja los paquetes descargados por un tiempo. Nítido detiene el servicio, borra la carpeta y lo vuelve a encender.
-> After installing, Windows Update keeps the downloaded packages for a while. Nítido stops the service, empties the folder and starts it again.
+> After installing, Windows Update keeps the downloaded packages for a while. Nitido stops the service, empties the folder and starts it again.
 
 < Puede liberar varios GB justo después de una actualización grande.
 > Can free several GB right after a big update.
@@ -2755,7 +2755,7 @@
 > It's usually the most effective way to gain space. "Safe to delete" is safe, "Not by hand" means you have to uninstall the program that owns it, and "You decide" are your own files.
 
 < Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
-> When Windows updates, it keeps the previous version of each file in case it has to go back. First, Nítido asks DISM, Microsoft's tool, how much those backups take up and shows you. Only if you agree does it delete the ones already replaced.
+> When Windows updates, it keeps the previous version of each file in case it has to go back. First, Nitido asks DISM, Microsoft's tool, how much those backups take up and shows you. Only if you agree does it delete the ones already replaced.
 
 < Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
 > Usually between nothing and a few GB. When it finishes, it tells you how much you really recovered. Afterwards you won't be able to uninstall some older updates.
@@ -2767,10 +2767,10 @@
 > Fewer programs competing at startup and more free RAM. It's one of the things you notice most on a PC with 8 GB.
 
 < Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
-> These apps come installed for your user. Nítido asks Windows to uninstall them, just as if you right-clicked > Uninstall on each one.
+> These apps come installed for your user. Nitido asks Windows to uninstall them, just as if you right-clicked > Uninstall on each one.
 
 < winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
-> winget is Microsoft's official command-line installer. It has a public list with each program's download address and the file's fingerprint; if the download doesn't match that fingerprint, it isn't installed. Nítido only tells it which ones you want.
+> winget is Microsoft's official command-line installer. It has a public list with each program's download address and the file's fingerprint; if the download doesn't match that fingerprint, it isn't installed. Nitido only tells it which ones you want.
 
 < Instalas varios programas de una vez, sin buscar cada página ni presionar Siguiente.
 > You install several programs at once, without looking for each page or pressing Next.
@@ -2836,7 +2836,7 @@
 > If "Full charge" is under half of "Design capacity", it's worth replacing it.
 
 < Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
-> For 60 seconds, Windows watches which programs are working and which ones ask the PC not to sleep. When it's done, Nítido sums it up. The full report is saved as a web page, in your Windows language.
+> For 60 seconds, Windows watches which programs are working and which ones ask the PC not to sleep. When it's done, Nitido sums it up. The full report is saved as a web page, in your Windows language.
 
 < Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
 > Helps you find what uses the processor without you noticing, or why the PC won't sleep. The "errors" in the report are about power use, not faults.
@@ -2851,7 +2851,7 @@
 > Windows saves a copy of its important files and the whole registry at a given moment. If something goes wrong, "System Restore" brings everything back to that point.
 
 < Es un segundo seguro, aparte del Historial de Nítido. No respalda tus documentos.
-> It's a second safety net, besides Nítido's History. It doesn't back up your documents.
+> It's a second safety net, besides Nitido's History. It doesn't back up your documents.
 
 < Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
 > To react to the keyboard, there has to be a program listening. It's the same Nitido.exe running without a window. It checks each key only to see whether it's one you configured; it doesn't save or send what you type. It starts with Windows through a shortcut in your Startup folder.
@@ -2860,13 +2860,13 @@
 > Uses some RAM while it's active. If you turn it off, it closes and that shortcut is deleted.
 
 < Windows abre su menú cuando sueltas la tecla Windows sin haber tocado otra. Nítido se da cuenta antes, abre su inicio y mete en medio una tecla que no existe, así Windows cree que hiciste una combinación y no abre el suyo.
-> Windows opens its menu when you release the Windows key without having touched another one. Nítido notices first, opens its launcher and slips in a key that doesn't exist, so Windows thinks you pressed a combination and doesn't open its own.
+> Windows opens its menu when you release the Windows key without having touched another one. Nitido notices first, opens its launcher and slips in a key that doesn't exist, so Windows thinks you pressed a combination and doesn't open its own.
 
 < Con una ventana de administrador al frente no funciona: Windows no deja que un programa común vea esas teclas.
 > It doesn't work with an administrator window in front: Windows doesn't let a regular program see those keys.
 
 < Cuando presionas una F configurada, Nítido la detiene antes de que llegue al programa y envía en su lugar la tecla multimedia, por ejemplo Subir volumen. Si tienes Ctrl, Alt o Shift presionados, o el programa está en la lista de excepciones, la deja pasar.
-> When you press a configured F key, Nítido stops it before it reaches the program and sends the media key instead, for example Volume up. If you're holding Ctrl, Alt or Shift, or the program is on the exceptions list, it lets it through.
+> When you press a configured F key, Nitido stops it before it reaches the program and sends the media key instead, for example Volume up. If you're holding Ctrl, Alt or Shift, or the program is on the exceptions list, it lets it through.
 
 < En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
 > On laptops, the BIOS usually has its own option for this (on HP, "Action Keys Mode"). If you use it, you don't need this one.
@@ -3649,7 +3649,7 @@
 > Measure before changing anything
 
 < Reinicia, espera 5 minutos y mide. Después de aplicar tus cambios, repites lo mismo y Nítido compara.
-> Restart, wait 5 minutes and measure. After applying your changes, do the same again and Nítido compares.
+> Restart, wait 5 minutes and measure. After applying your changes, do the same again and Nitido compares.
 
 < Medir ahora (30 segundos)
 > Measure now (30 seconds)
@@ -3697,13 +3697,13 @@
 > Both measurements are deleted and a new "before" is taken.
 
 < Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
-> Every time you turn on a tweak, Nítido writes down the value it left. When it opens, it reads those same values again and compares them. If one is different, it shows you. It can't know who changed it: it could be a Windows update, another program or you in Settings.
+> Every time you turn on a tweak, Nitido writes down the value it left. When it opens, it reads those same values again and compares them. If one is different, it shows you. It can't know who changed it: it could be a Windows update, another program or you in Settings.
 
 < Nada se repone solo. Si vuelves a activar uno, después podrás apagarlo y regresará al valor que tenías antes de usar Nítido.
-> Nothing is put back on its own. If you turn one back on, you can still turn it off later and it returns to the value you had before using Nítido.
+> Nothing is put back on its own. If you turn one back on, you can still turn it off later and it returns to the value you had before using Nitido.
 
 < Durante 30 segundos, Nítido lee la memoria y el procesador una vez por segundo y se queda con el valor del medio, para que un salto suelto no engañe. También cuenta procesos, servicios y programas de inicio. El tiempo de arranque lo anota Windows por su cuenta; en algunos equipos no existe.
-> For 30 seconds, Nítido reads memory and processor once per second and keeps the middle value, so a stray spike doesn't mislead. It also counts processes, services and startup programs. Windows records the startup time by itself; on some PCs it doesn't exist.
+> For 30 seconds, Nitido reads memory and processor once per second and keeps the middle value, so a stray spike doesn't mislead. It also counts processes, services and startup programs. Windows records the startup time by itself; on some PCs it doesn't exist.
 
 < Para que la comparación sea justa, reinicia, espera 5 minutos sin abrir nada y recién ahí mide, las dos veces igual. Los cambios pequeños aparecen como "sin cambio apreciable", porque dos mediciones del mismo PC nunca salen idénticas.
 > For a fair comparison, restart, wait 5 minutes without opening anything and only then measure, the same way both times. Small changes show as "no noticeable change", because two measurements of the same PC are never identical.
@@ -3718,10 +3718,10 @@
 > Windows can use the processor's virtualization to check drivers in a separate place that malicious programs can't reach. That is memory integrity. Each check costs a little processor time.
 
 < En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
-> In tests published between 2021 and 2023, the cost in games ranged from almost nothing to about 15%, with averages near 5% on a high-end card. Several online games require it for their anti-cheat. Nítido shows you its state but doesn't turn it off: it's real protection, and the decision is yours.
+> In tests published between 2021 and 2023, the cost in games ranged from almost nothing to about 15%, with averages near 5% on a high-end card. Several online games require it for their anti-cheat. Nitido shows you its state but doesn't turn it off: it's real protection, and the decision is yours.
 
 < Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
-> This PC is managed by {0}. Its IT team set these blocks, so Nítido doesn't touch them.
+> This PC is managed by {0}. Its IT team set these blocks, so Nitido doesn't touch them.
 
 < No encontré bloqueos de otros programas.
 > I found no blocks from other programs.
@@ -3742,7 +3742,7 @@
 > deleted
 
 < Nítido no puede saber quién los puso: pudo ser otro optimizador, un antivirus o tú. Revisa antes de aplicar. Todo queda en Historial y se puede deshacer.
-> Nítido can't know who set them: it could be another optimizer, an antivirus or you. Review before applying. Everything goes to History and can be undone.
+> Nitido can't know who set them: it could be another optimizer, an antivirus or you. Review before applying. Everything goes to History and can be undone.
 
 < Conviene quitarlos
 > Better to remove
@@ -3997,13 +3997,13 @@
 > Fewer icons and, for some, less background activity. They take up little disk space. If you check the new accounts option, Windows notes not to put them back when it moves to a new version; even so, Microsoft may offer one again.
 
 < Muchos optimizadores escriben directivas, que son las reglas que usan las empresas para bloquear opciones. Al desinstalarlos, esas reglas quedan. Nítido compara una lista de reglas, servicios y tareas conocidas con lo que Windows trae de fábrica, y te muestra lo que sobra. Lo que activaste en Nítido no aparece: eso se apaga en su propio interruptor.
-> Many optimizers write policies, which are the rules companies use to lock options. When you uninstall them, those rules stay. Nítido compares a list of known rules, services and tasks with what Windows ships with, and shows you what's extra. What you turned on in Nítido doesn't appear: that is turned off with its own switch.
+> Many optimizers write policies, which are the rules companies use to lock options. When you uninstall them, those rules stay. Nitido compares a list of known rules, services and tasks with what Windows ships with, and shows you what's extra. What you turned on in Nitido doesn't appear: that is turned off with its own switch.
 
 < Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
 > Grayed-out options come back, "managed by your organization" disappears and Windows Update works again. If you remove privacy rules, Windows goes back to sending what it sends by default. It doesn't recover deleted apps or system files: that's what Repair Windows files is for.
 
 < Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
-> Windows Update keeps a "hidden" mark for each update. Nítido asks it what's pending and sets that mark on the ones you choose, just like Microsoft's official tool for hiding updates.
+> Windows Update keeps a "hidden" mark for each update. Nitido asks it what's pending and sets that mark on the ones you choose, just like Microsoft's official tool for hiding updates.
 
 < Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
 > That update no longer installs on its own and the rest work as usual. When Microsoft publishes another one that replaces it, the new one does arrive.
@@ -4192,7 +4192,7 @@
 > Everything recommended is on
 
 < Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
-> If a Windows update changes something, Nítido tells you when you open it.
+> If a Windows update changes something, Nitido tells you when you open it.
 
 < Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
 > You already have {0} of {1}. You'll see the full list before anything changes.

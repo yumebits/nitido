@@ -389,7 +389,7 @@ namespace Nitido
                 WF.NotifyIcon tray = null; WF.ToolStripMenuItem pause = null;
                 try
                 {
-                    tray = new WF.NotifyIcon { Text = "Nítido", Icon = System.Drawing.Icon.ExtractAssociatedIcon(Paths.Exe), Visible = true };
+                    tray = new WF.NotifyIcon { Text = L.App, Icon = System.Drawing.Icon.ExtractAssociatedIcon(Paths.Exe), Visible = true };
                     var m = new WF.ContextMenuStrip(); m.Items.Add(L.T("Abrir el inicio"), null, delegate { win.Present(); }); m.Items.Add(L.T("Abrir Nítido"), null, delegate { Run.Shell(Paths.Exe); });
                     pause = new WF.ToolStripMenuItem(L.T("Pausar teclas y atajos")); pause.Click += delegate { hook.Paused = !hook.Paused; pause.Checked = hook.Paused; }; m.Items.Add(pause);
                     m.Items.Add(new WF.ToolStripSeparator()); m.Items.Add(L.T("Salir"), null, delegate { win.Quit(); app.Shutdown(); }); tray.ContextMenuStrip = m;

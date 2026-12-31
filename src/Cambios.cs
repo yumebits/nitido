@@ -165,7 +165,7 @@ namespace Nitido
         }
         public static string Text(Medida a, Medida b)
         {
-            var sb = new StringBuilder(); sb.AppendLine("Nítido " + Reporte.Version + " · " + Sys.OsName + " (" + b.Build + ") · " + Mb(b.RamTotal) + " RAM"); sb.AppendLine(a.When + " → " + b.When);
+            var sb = new StringBuilder(); sb.AppendLine(L.App + " " + Reporte.Version + " · " + Sys.OsName + " (" + b.Build + ") · " + Mb(b.RamTotal) + " RAM"); sb.AppendLine(a.When + " → " + b.When);
             foreach (var r in Compare(a, b)) sb.AppendLine(r.Name + ": " + r.Before + " → " + r.After + " (" + r.Change + ")"); foreach (var w in Warnings(a, b)) sb.AppendLine("* " + w); return sb.ToString().TrimEnd();
         }
     }

@@ -40,14 +40,14 @@ namespace Nitido
                 bool mine; using (var mx = new Mutex(true, @"Local\Nitido.Ui", out mine))
                 {
                     if (!mine && a.Contains("--reinicio")) { try { mine = mx.WaitOne(6000); } catch (AbandonedMutexException) { mine = true; } }      // al cambiar de idioma, espera a que cierre la ventana anterior
-                    if (!mine) { var h = FindWindow(null, "Nítido"); if (h != IntPtr.Zero) { ShowWindow(h, 9); SetForegroundWindow(h); } return 0; }
+                    if (!mine) { var h = FindWindow(null, "Nítido"); if (h == IntPtr.Zero) h = FindWindow(null, "Nitido"); if (h != IntPtr.Zero) { ShowWindow(h, 9); SetForegroundWindow(h); } return 0; }
                     var app = new Application(); Theme.Load(); var w = new MainWindow();
                     app.DispatcherUnhandledException += delegate(object s, DispatcherUnhandledExceptionEventArgs e) { Log.Write("Error: " + e.Exception); e.Handled = true; w.Notice(L.T("Algo falló: ") + e.Exception.Message, true, L.T("Reportar"), delegate { w.ReportDialog(0); }); };
                     app.Run(w);
                 }
                 return 0;
             }
-            catch (Exception ex) { Log.Write("Fatal: " + ex); MessageBox.Show(ex.Message, "Nítido"); return 1; }
+            catch (Exception ex) { Log.Write("Fatal: " + ex); MessageBox.Show(ex.Message, "Nitido"); return 1; }
         }
     }
 
@@ -61,13 +61,13 @@ namespace Nitido
 
         public MainWindow()
         {
-            Title = "Nítido"; Language = L.Xml; Width = 1140; Height = 760; MinWidth = 900; MinHeight = 600; WindowStartupLocation = WindowStartupLocation.CenterScreen; FontFamily = Ui.Text; UseLayoutRounding = true;
+            Title = L.App; Language = L.Xml; Width = 1140; Height = 760; MinWidth = 900; MinHeight = 600; WindowStartupLocation = WindowStartupLocation.CenterScreen; FontFamily = Ui.Text; UseLayoutRounding = true;
             SetResourceReference(BackgroundProperty, "Bg"); Theme.Apply(Cfg);
             WindowChrome.SetWindowChrome(this, new WindowChrome { CaptionHeight = 40, GlassFrameThickness = new Thickness(0, 0, 0, 1), ResizeBorderThickness = new Thickness(6), CornerRadius = new CornerRadius(0), UseAeroCaptionButtons = false });
             StateChanged += delegate { root.Margin = new Thickness(WindowState == WindowState.Maximized ? 8 : 0); };
 
             var side = new DockPanel { Margin = Ui.Th(7, 7, 6, 7) }; var pane = new Border { Child = side, Margin = Ui.Th(6, 6, 3, 6), BorderThickness = new Thickness(1) }; pane.SetResourceReference(Border.BackgroundProperty, "Side"); pane.SetResourceReference(Border.BorderBrushProperty, "SideRim"); pane.SetResourceReference(Border.CornerRadiusProperty, "Round");
-            var brand = Ui.H(Logo(22), Ui.T("Nítido", 19, "Ink", true).At(10, 0, 0, 0)); brand.Margin = Ui.Th(8, 0, 0, 16); DockPanel.SetDock(brand, Dock.Top); side.Children.Add(brand);
+            var brand = Ui.H(Logo(22), Ui.T(L.App, 19, "Ink", true).At(10, 0, 0, 0)); brand.Margin = Ui.Th(8, 0, 0, 16); DockPanel.SetDock(brand, Dock.Top); side.Children.Add(brand);
             var bottom = new StackPanel(); DockPanel.SetDock(bottom, Dock.Bottom); side.Children.Add(bottom); side.Children.Add(Ui.Scroll(nav));
             Nav(nav, "inicio", L.T("Inicio"), "house");
             NavGroup(L.T("Mejorar")); Nav(nav, "privacidad", L.T("Privacidad"), "shield"); Nav(nav, "ajustes", L.T("Ajustes de Windows"), "sliders-horizontal"); Nav(nav, "limpieza", L.T("Limpieza"), "brush-cleaning"); Nav(nav, "arranque", L.T("Arranque"), "rocket"); Nav(nav, "apps", L.T("Apps"), "layout-grid");

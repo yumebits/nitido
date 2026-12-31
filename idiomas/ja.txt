@@ -1,4 +1,4 @@
-# Nítido - 日本語 (Japanese)
+# Nitido - 日本語 (Japanese)
 # Traducción hecha con IA, pendiente de revisión por una persona nativa. / AI translation, pending review by a native speaker.
 # < texto original en español (no lo cambies)   |   > traducción
 
@@ -237,7 +237,7 @@
 > それぞれにマウスを合わせて、待ち時間を比べてください。
 
 < ¿Qué es lo que cambia Nítido?
-> Nítido は実際に何を変更しますか？
+> Nitido は実際に何を変更しますか？
 
 < Casi siempre, un número en el registro de Windows. Léelo una vez y el resto se entiende solo.
 > ほとんどの場合、Windows のレジストリにある数値ひとつです。一度読めば、あとは自然に理解できます。
@@ -1065,7 +1065,7 @@
 >  件の変更
 
 < Cada valor vuelve exactamente a como estaba antes de usar Nítido. No recupera archivos borrados ni apps quitadas.
-> 各値は Nítido を使う前とまったく同じ状態に戻ります。削除したファイルやアプリは戻りません。
+> 各値は Nitido を使う前とまったく同じ状態に戻ります。削除したファイルやアプリは戻りません。
 
 < Deshaciendo
 > 元に戻しています
@@ -1089,7 +1089,7 @@
 >  件の値
 
 < Qué cambió Nítido y qué había antes.
-> Nítido が変更した内容と、変更前の状態。
+> Nitido が変更した内容と、変更前の状態。
 
 < Todavía no has cambiado nada.
 > まだ何も変更していません。
@@ -1125,7 +1125,7 @@
 > 何をして、どうなると思い、実際にはどうなりましたか？
 
 < ¿Qué te gustaría que hiciera Nítido y para qué lo usarías?
-> Nítido にどんな機能がほしいですか？何に使いますか？
+> Nitido にどんな機能がほしいですか？何に使いますか？
 
 < ¿Qué texto está mal y cómo debería decir?
 > どの文章が間違っていて、どう書くべきですか？
@@ -1182,13 +1182,13 @@
 > 保存
 
 < Perfil de Nítido (*.json)|*.json
-> Nítido プロファイル (*.json)|*.json
+> Nitido プロファイル (*.json)|*.json
 
 < Abrir
 > 開く
 
 < Ese archivo no es un perfil de Nítido.
-> このファイルは Nítido のプロファイルではありません。
+> このファイルは Nitido のプロファイルではありません。
 
 < Aplicar perfil
 > プロファイルを適用
@@ -1209,7 +1209,7 @@
 > アプリのログ
 
 < Todo lo que Nítido hizo, línea por línea.
-> Nítido が行ったことすべてを 1 行ずつ記録しています。
+> Nitido が行ったことすべてを 1 行ずつ記録しています。
 
 < Aún no hay registro.
 > ログはまだありません。
@@ -1221,19 +1221,19 @@
 > Windows Defender、ファイアウォール、Windows Update を完全に止める機能はありません。PC が危険にさらされ、速くもなりません。レジストリの「クリーナー」や根拠のない FPS 向上の裏技もありません。
 
 < Sobre Nítido
-> Nítido について
+> Nitido について
 
 < Versión {0}. Sin cuentas, sin publicidad, sin telemetría. Solo usa internet cuando instalas programas, mides el DNS o buscas una versión nueva. Es de código abierto: cualquiera puede revisar qué hace.
 > バージョン {0}。アカウント、広告、テレメトリはありません。インターネットを使うのは、プログラムのインストール、DNS の測定、新しいバージョンの確認のときだけです。オープン ソースなので、何をしているか誰でも確認できます。
 
 < Nítido se cierra y se vuelve a abrir para cambiarlo.
-> 変更すると Nítido が閉じて開き直します。
+> 変更すると Nitido が閉じて開き直します。
 
 < Reportar una falla o proponer una idea
 > 不具合の報告やアイデアの提案
 
 < Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
-> 起きたことを書き、含まれるデータをその場で確認できます。Nítido が勝手に送信することはありません。
+> 起きたことを書き、含まれるデータをその場で確認できます。Nitido が勝手に送信することはありません。
 
 < Escribir
 > 書く
@@ -1266,7 +1266,7 @@
 > 自分の設定
 
 < Inicio a pantalla completa y teclas de Nítido
-> Nítido の全画面ランチャーとキー
+> Nitido の全画面ランチャーとキー
 
 < Silenciar
 > ミュート
@@ -1299,7 +1299,7 @@
 > ランチャーを開く
 
 < Nítido · Inicio
-> Nítido · ランチャー
+> Nitido · ランチャー
 
 < Busca una app o escribe una cuenta
 > アプリを検索、または計算式を入力
@@ -1326,7 +1326,7 @@
 > 非表示
 
 < Abrir Nítido
-> Nítido を開く
+> Nitido を開く
 
 < Pausar teclas y atajos
 > キーとショートカットを一時停止
@@ -1476,7 +1476,7 @@
 >  の戻り値： 
 
 < el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
-> 履歴に Nítido が認識できない変更が含まれているため、適用しませんでした
+> 履歴に Nitido が認識できない変更が含まれているため、適用しませんでした
 
 < Apagado: 
 > オフにしました： 
@@ -2262,7 +2262,7 @@
 > Win+G のパネル。録画と性能表示。ないと、Win+G を押したときに案内が出ます。
 
 < Windows guarda miles de sus opciones en una base de datos interna llamada registro. Es como una libreta gigante: cada línea tiene una ubicación, un nombre y un valor. Windows y los programas leen esas líneas y actúan según lo que dicen. Muchas no tienen botón en Configuración, pero existen igual.\n\nNítido anota el valor que tienes, escribe uno nuevo y listo: no instala nada ni modifica archivos de Windows. Por eso se puede deshacer, basta con volver a escribir lo que decía antes.
-> Windows は何千もの設定を、レジストリという内部のデータベースに保存しています。巨大なノートのようなもので、各行に場所、名前、値があります。Windows やプログラムはその行を読み、書かれているとおりに動きます。「設定」にボタンがないものも多いのですが、確かに存在します。\n\nNítido は今の値を記録し、新しい値を書き込むだけです。何もインストールせず、Windows のファイルも変更しません。だから元に戻せます。前の内容を書き戻せばよいのです。
+> Windows は何千もの設定を、レジストリという内部のデータベースに保存しています。巨大なノートのようなもので、各行に場所、名前、値があります。Windows やプログラムはその行を読み、書かれているとおりに動きます。「設定」にボタンがないものも多いのですが、確かに存在します。\n\nNitido は今の値を記録し、新しい値を書き込むだけです。何もインストールせず、Windows のファイルも変更しません。だから元に戻せます。前の内容を書き戻せばよいのです。
 
 < Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
 > 変更には 3 種類あります。レジストリの値は設定項目です。サービスは、Windows がバックグラウンドで動かし続ける、画面のないプログラムです。スケジュール タスクは、Windows が一定の間隔で自動実行するものです。パスに「Policies」とあればポリシーで、企業が PC を管理するのと同じしくみであり、「設定」の内容より優先されます。
@@ -2445,7 +2445,7 @@
 > スタートアップ プログラムが早く表示されます。その代わり、すべてが同時に開くので、RAM が少ない PC や HDD では最初の数秒が重く感じることがあります。Microsoft はこれらの値を公開していないため、更新で効かなくなる可能性があります。
 
 < Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
-> 矢印のある項目（デスクトップの「新規作成」など）にマウスを合わせても、Windows はすぐにはサブメニューを開きません。通り過ぎただけかもしれないので少し待ちます。その時間はミリ秒の数値で保存され、初期値は 400、約 0.5 秒です。Nítido はこれを 100 にします。PC が速くなるのではなく、待たなくなるだけです。
+> 矢印のある項目（デスクトップの「新規作成」など）にマウスを合わせても、Windows はすぐにはサブメニューを開きません。通り過ぎただけかもしれないので少し待ちます。その時間はミリ秒の数値で保存され、初期値は 400、約 0.5 秒です。Nitido はこれを 100 にします。PC が速くなるのではなく、待たなくなるだけです。
 
 < Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
 > 従来型のサブメニューが速く出ます。Windows 11 の新しいメニューや最近のアプリは独自の時間を持つため変わりません。0 にしないのは、意図せずサブメニューが開いてしまうからです。
@@ -2694,7 +2694,7 @@
 > これが原因でページの読み込みが遅かったなら、大きく改善します。IPv6 が正常なら効果はありません。
 
 < Los programas dejan archivos de trabajo en una carpeta temporal y muchas veces olvidan borrarlos. Nítido elimina los que nadie ha tocado en más de un día. Los que están en uso, Windows no deja borrarlos y se saltan.
-> プログラムは作業用ファイルを一時フォルダーに残し、消し忘れることがよくあります。Nítido は 1 日以上使われていないものを削除します。使用中のものは Windows が削除を許可しないため、スキップします。
+> プログラムは作業用ファイルを一時フォルダーに残し、消し忘れることがよくあります。Nitido は 1 日以上使われていないものを削除します。使用中のものは Windows が削除を許可しないため、スキップします。
 
 < Espacio libre. No acelera el PC, salvo que el disco estuviera casi lleno.
 > 空き容量が増えます。ディスクがほぼいっぱいの場合を除き、PC は速くなりません。
@@ -2736,7 +2736,7 @@
 > 作り直す間、最初の数回はカクつきます。日常的な掃除には使わないでください。
 
 < Después de instalar, Windows Update deja los paquetes descargados por un tiempo. Nítido detiene el servicio, borra la carpeta y lo vuelve a encender.
-> Windows Update は、インストール後もしばらくダウンロードしたファイルを残します。Nítido はサービスを止め、フォルダーを空にしてから、もう一度開始します。
+> Windows Update は、インストール後もしばらくダウンロードしたファイルを残します。Nitido はサービスを止め、フォルダーを空にしてから、もう一度開始します。
 
 < Puede liberar varios GB justo después de una actualización grande.
 > 大きな更新の直後なら、数 GB 空くことがあります。
@@ -2754,7 +2754,7 @@
 > 容量を増やすには、たいていこれが最も効果的です。「削除できます」は安全、「手動での削除は不可」は元のプログラムをアンインストールすべきもの、「自分で判断」は自分のファイルです。
 
 < Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
-> Windows は更新時に、元に戻す場合に備えて各ファイルの前のバージョンを残します。Nítido はまず Microsoft のツール DISM に、そのバックアップの容量を問い合わせて表示します。同意した場合だけ、すでに置き換えられたものを削除します。
+> Windows は更新時に、元に戻す場合に備えて各ファイルの前のバージョンを残します。Nitido はまず Microsoft のツール DISM に、そのバックアップの容量を問い合わせて表示します。同意した場合だけ、すでに置き換えられたものを削除します。
 
 < Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
 > たいていは、ほぼゼロから数 GB です。終わると実際に解放した容量を表示します。その後、一部の古い更新はアンインストールできなくなります。
@@ -2766,10 +2766,10 @@
 > 起動時に競い合うプログラムが減り、空き RAM が増えます。8 GB の PC では特に効果を感じやすい項目です。
 
 < Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
-> これらのアプリは、現在のユーザーに最初から入っています。Nítido は、1 つずつ右クリック > アンインストール するのと同じように、Windows にアンインストールを依頼します。
+> これらのアプリは、現在のユーザーに最初から入っています。Nitido は、1 つずつ右クリック > アンインストール するのと同じように、Windows にアンインストールを依頼します。
 
 < winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
-> winget は Microsoft 公式のコマンド型インストーラーです。各プログラムのダウンロード先とファイルの指紋を載せた公開リストがあり、内容が指紋と一致しなければインストールしません。Nítido は、どれがほしいかを伝えるだけです。
+> winget は Microsoft 公式のコマンド型インストーラーです。各プログラムのダウンロード先とファイルの指紋を載せた公開リストがあり、内容が指紋と一致しなければインストールしません。Nitido は、どれがほしいかを伝えるだけです。
 
 < Instalas varios programas de una vez, sin buscar cada página ni presionar Siguiente.
 > ページを 1 つずつ探したり「次へ」を押したりせずに、複数のプログラムを一度にインストールできます。
@@ -2835,7 +2835,7 @@
 > 「Full charge」が「Design capacity」の半分を下回っていたら、交換をおすすめします。
 
 < Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
-> Windows は 60 秒間、どのプログラムが動き、どれが PC のスリープを止めているかを監視します。終わると Nítido がまとめます。レポート全体は、Windows の言語でウェブ ページとして保存されます。
+> Windows は 60 秒間、どのプログラムが動き、どれが PC のスリープを止めているかを監視します。終わると Nitido がまとめます。レポート全体は、Windows の言語でウェブ ページとして保存されます。
 
 < Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
 > 気づかないうちにプロセッサを使っているものや、PC がスリープしない理由を探すのに役立ちます。レポートの「エラー」は電力消費のことで、故障ではありません。
@@ -2850,7 +2850,7 @@
 > Windows は、ある時点の重要なファイルとレジストリ全体のコピーを保存します。問題が起きたら、「システムの復元」でその時点に戻せます。
 
 < Es un segundo seguro, aparte del Historial de Nítido. No respalda tus documentos.
-> Nítido の「履歴」とは別の、二重の備えです。文書のバックアップにはなりません。
+> Nitido の「履歴」とは別の、二重の備えです。文書のバックアップにはなりません。
 
 < Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
 > キーボードに反応するには、入力を待つプログラムが必要です。画面なしで動く同じ Nitido.exe です。各キーは、設定したものかどうかを確認するだけで、入力内容を保存も送信もしません。スタートアップ フォルダーのショートカットで Windows と同時に起動します。
@@ -2859,13 +2859,13 @@
 > 動作中は RAM を少し使います。オフにすると終了し、ショートカットも削除されます。
 
 < Windows abre su menú cuando sueltas la tecla Windows sin haber tocado otra. Nítido se da cuenta antes, abre su inicio y mete en medio una tecla que no existe, así Windows cree que hiciste una combinación y no abre el suyo.
-> 他のキーに触れずに Windows キーを離すと、Windows は自分のメニューを開きます。Nítido は先にそれに気づいてランチャーを開き、存在しないキーを差し込みます。Windows は組み合わせが押されたと判断し、自分のメニューを開きません。
+> 他のキーに触れずに Windows キーを離すと、Windows は自分のメニューを開きます。Nitido は先にそれに気づいてランチャーを開き、存在しないキーを差し込みます。Windows は組み合わせが押されたと判断し、自分のメニューを開きません。
 
 < Con una ventana de administrador al frente no funciona: Windows no deja que un programa común vea esas teclas.
 > 管理者権限のウィンドウが手前にあると動きません。Windows は、普通のプログラムにそのキーを見せないためです。
 
 < Cuando presionas una F configurada, Nítido la detiene antes de que llegue al programa y envía en su lugar la tecla multimedia, por ejemplo Subir volumen. Si tienes Ctrl, Alt o Shift presionados, o el programa está en la lista de excepciones, la deja pasar.
-> 設定した F キーを押すと、Nítido はプログラムに届く前に止め、代わりに「音量を上げる」などのメディア キーを送ります。Ctrl、Alt、Shift を押している場合や、例外の一覧にあるプログラムでは、そのまま通します。
+> 設定した F キーを押すと、Nitido はプログラムに届く前に止め、代わりに「音量を上げる」などのメディア キーを送ります。Ctrl、Alt、Shift を押している場合や、例外の一覧にあるプログラムでは、そのまま通します。
 
 < En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
 > ノート PC では、BIOS に独自の設定があることが多いです（HP では「Action Keys Mode」）。それを使う場合、この機能は不要です。
@@ -3648,7 +3648,7 @@
 > 何かを変える前に測定しましょう
 
 < Reinicia, espera 5 minutos y mide. Después de aplicar tus cambios, repites lo mismo y Nítido compara.
-> 再起動して 5 分待ち、測定します。変更を適用した後に同じことをすると、Nítido が比べます。
+> 再起動して 5 分待ち、測定します。変更を適用した後に同じことをすると、Nitido が比べます。
 
 < Medir ahora (30 segundos)
 > 今すぐ測定（30 秒）
@@ -3696,13 +3696,13 @@
 > 2 つの測定を削除し、新しく「前」を測定します。
 
 < Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
-> 調整をオンにするたびに、Nítido は設定した値を記録します。起動時に同じ値を読み直して比べ、違っていれば表示します。誰が変えたのかはわかりません。Windows の更新、ほかのプログラム、または設定でのあなた自身の変更かもしれません。
+> 調整をオンにするたびに、Nitido は設定した値を記録します。起動時に同じ値を読み直して比べ、違っていれば表示します。誰が変えたのかはわかりません。Windows の更新、ほかのプログラム、または設定でのあなた自身の変更かもしれません。
 
 < Nada se repone solo. Si vuelves a activar uno, después podrás apagarlo y regresará al valor que tenías antes de usar Nítido.
-> 自動で戻すことはありません。もう一度オンにしても、後でオフにすれば Nítido を使う前の値に戻ります。
+> 自動で戻すことはありません。もう一度オンにしても、後でオフにすれば Nitido を使う前の値に戻ります。
 
 < Durante 30 segundos, Nítido lee la memoria y el procesador una vez por segundo y se queda con el valor del medio, para que un salto suelto no engañe. También cuenta procesos, servicios y programas de inicio. El tiempo de arranque lo anota Windows por su cuenta; en algunos equipos no existe.
-> 30 秒間、Nítido はメモリとプロセッサを 1 秒ごとに読み取り、一時的な変動に惑わされないよう中央の値を使います。プロセス、サービス、スタートアップ プログラムの数も数えます。起動時間は Windows が自分で記録するもので、記録がない PC もあります。
+> 30 秒間、Nitido はメモリとプロセッサを 1 秒ごとに読み取り、一時的な変動に惑わされないよう中央の値を使います。プロセス、サービス、スタートアップ プログラムの数も数えます。起動時間は Windows が自分で記録するもので、記録がない PC もあります。
 
 < Para que la comparación sea justa, reinicia, espera 5 minutos sin abrir nada y recién ahí mide, las dos veces igual. Los cambios pequeños aparecen como "sin cambio apreciable", porque dos mediciones del mismo PC nunca salen idénticas.
 > 正しく比べるには、再起動して何も開かずに 5 分待ってから、2 回とも同じように測定してください。小さな変化は「目立った変化なし」と表示されます。同じ PC でも測定値が完全に一致することはないからです。
@@ -3717,10 +3717,10 @@
 > Windows はプロセッサの仮想化を使い、悪意のあるプログラムが届かない別の場所でドライバーを調べられます。これがメモリ整合性です。調べるたびにプロセッサの時間を少し使います。
 
 < En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
-> 2021 年から 2023 年に公開されたテストでは、ゲームへの影響はほぼゼロから約 15% までで、ハイエンド GPU での平均は 5% 前後でした。不正対策のためにオンを必須とするオンライン ゲームもあります。Nítido は状態を表示しますが、オフにはしません。本物の保護であり、決めるのはあなたです。
+> 2021 年から 2023 年に公開されたテストでは、ゲームへの影響はほぼゼロから約 15% までで、ハイエンド GPU での平均は 5% 前後でした。不正対策のためにオンを必須とするオンライン ゲームもあります。Nitido は状態を表示しますが、オフにはしません。本物の保護であり、決めるのはあなたです。
 
 < Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
-> この PC は {0} が管理しています。制限は管理部門が設定したものなので、Nítido は変更しません。
+> この PC は {0} が管理しています。制限は管理部門が設定したものなので、Nitido は変更しません。
 
 < No encontré bloqueos de otros programas.
 > ほかのプログラムによる制限は見つかりませんでした。
@@ -3741,7 +3741,7 @@
 > 削除
 
 < Nítido no puede saber quién los puso: pudo ser otro optimizador, un antivirus o tú. Revisa antes de aplicar. Todo queda en Historial y se puede deshacer.
-> だれが設定したかは Nítido にはわかりません。別の最適化ツール、ウイルス対策ソフト、またはあなた自身かもしれません。適用する前に確認してください。すべて履歴に残り、元に戻せます。
+> だれが設定したかは Nitido にはわかりません。別の最適化ツール、ウイルス対策ソフト、またはあなた自身かもしれません。適用する前に確認してください。すべて履歴に残り、元に戻せます。
 
 < Conviene quitarlos
 > 外したほうがよいもの
@@ -3996,13 +3996,13 @@
 > アイコンが減り、アプリによってはバックグラウンドの動作も減ります。使っているディスク容量はわずかです。新しいアカウントの項目を選ぶと、バージョンが変わっても戻さないよう Windows が記録します。それでも Microsoft がまた勧めてくることはあります。
 
 < Muchos optimizadores escriben directivas, que son las reglas que usan las empresas para bloquear opciones. Al desinstalarlos, esas reglas quedan. Nítido compara una lista de reglas, servicios y tareas conocidas con lo que Windows trae de fábrica, y te muestra lo que sobra. Lo que activaste en Nítido no aparece: eso se apaga en su propio interruptor.
-> 多くの最適化ツールは、企業が設定を固定するために使う規則「ポリシー」を書き込みます。ツールを削除しても、その規則は残ります。Nítido は既知の規則、サービス、タスクの一覧を Windows の初期状態と比べ、余分なものを表示します。Nítido でオンにしたものは表示されません。それぞれのスイッチでオフにできます。
+> 多くの最適化ツールは、企業が設定を固定するために使う規則「ポリシー」を書き込みます。ツールを削除しても、その規則は残ります。Nitido は既知の規則、サービス、タスクの一覧を Windows の初期状態と比べ、余分なものを表示します。Nitido でオンにしたものは表示されません。それぞれのスイッチでオフにできます。
 
 < Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
 > グレーアウトされていた設定が戻り、「組織によって管理されています」が消え、Windows Update が復活します。プライバシーの規則を外すと、Windows は初期状態のデータ送信に戻ります。削除したアプリやシステム ファイルは戻せません。その場合は「Windows のファイルを修復」を使ってください。
 
 < Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
-> Windows Update は更新ごとに「非表示」の印を持っています。Nítido は保留中の更新を確認し、選んだものにその印を付けます。更新を隠す Microsoft の公式ツールと同じしくみです。
+> Windows Update は更新ごとに「非表示」の印を持っています。Nitido は保留中の更新を確認し、選んだものにその印を付けます。更新を隠す Microsoft の公式ツールと同じしくみです。
 
 < Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
 > その更新は自動でインストールされなくなり、ほかは通常どおりです。Microsoft が置き換え版を公開すると、新しいほうは届きます。
@@ -4191,7 +4191,7 @@
 > おすすめはすべてオンです
 
 < Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
-> Windows の更新で何か変わったら、Nítido を開いたときにお知らせします。
+> Windows の更新で何か変わったら、Nitido を開いたときにお知らせします。
 
 < Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
 > {1} 件中 {0} 件がオンです。変更の前に一覧がすべて表示されます。

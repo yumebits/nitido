@@ -1,4 +1,4 @@
-# Nítido - 简体中文 (Chinese, simplified)
+# Nitido - 简体中文 (Chinese, simplified)
 # Traducción hecha con IA, pendiente de revisión por una persona nativa. / AI translation, pending review by a native speaker.
 # < texto original en español (no lo cambies)   |   > traducción
 
@@ -237,7 +237,7 @@
 > 把鼠标移到每一个上面，比较等待时间。
 
 < ¿Qué es lo que cambia Nítido?
-> Nítido 到底更改了什么？
+> Nitido 到底更改了什么？
 
 < Casi siempre, un número en el registro de Windows. Léelo una vez y el resto se entiende solo.
 > 几乎总是 Windows 注册表中的一个数字。读一遍这里，其余的就都明白了。
@@ -1065,7 +1065,7 @@
 >  项更改
 
 < Cada valor vuelve exactamente a como estaba antes de usar Nítido. No recupera archivos borrados ni apps quitadas.
-> 每个值都会恢复到使用 Nítido 之前的状态。不会恢复已删除的文件或已移除的应用。
+> 每个值都会恢复到使用 Nitido 之前的状态。不会恢复已删除的文件或已移除的应用。
 
 < Deshaciendo
 > 正在撤销
@@ -1089,7 +1089,7 @@
 >  个值
 
 < Qué cambió Nítido y qué había antes.
-> Nítido 更改了什么，以及之前是什么。
+> Nitido 更改了什么，以及之前是什么。
 
 < Todavía no has cambiado nada.
 > 你还没有更改任何内容。
@@ -1125,7 +1125,7 @@
 > 你做了什么、期望什么、实际发生了什么？
 
 < ¿Qué te gustaría que hiciera Nítido y para qué lo usarías?
-> 你希望 Nítido 增加什么功能，用来做什么？
+> 你希望 Nitido 增加什么功能，用来做什么？
 
 < ¿Qué texto está mal y cómo debería decir?
 > 哪段文字有误，应该怎么写？
@@ -1182,13 +1182,13 @@
 > 保存
 
 < Perfil de Nítido (*.json)|*.json
-> Nítido 配置 (*.json)|*.json
+> Nitido 配置 (*.json)|*.json
 
 < Abrir
 > 打开
 
 < Ese archivo no es un perfil de Nítido.
-> 该文件不是 Nítido 配置。
+> 该文件不是 Nitido 配置。
 
 < Aplicar perfil
 > 应用配置
@@ -1209,7 +1209,7 @@
 > 应用日志
 
 < Todo lo que Nítido hizo, línea por línea.
-> Nítido 所做的一切，逐行记录。
+> Nitido 所做的一切，逐行记录。
 
 < Aún no hay registro.
 > 还没有日志。
@@ -1221,19 +1221,19 @@
 > 不会永久关闭 Windows Defender、防火墙或 Windows 更新：那样会让电脑暴露在风险中，也不会更快。也没有注册表“清理器”或没有依据的 FPS 技巧。
 
 < Sobre Nítido
-> 关于 Nítido
+> 关于 Nitido
 
 < Versión {0}. Sin cuentas, sin publicidad, sin telemetría. Solo usa internet cuando instalas programas, mides el DNS o buscas una versión nueva. Es de código abierto: cualquiera puede revisar qué hace.
 > 版本 {0}。无需账号，没有广告，没有遥测。只有在安装程序、测试 DNS 或检查新版本时才联网。它是开源的：任何人都可以查看它做了什么。
 
 < Nítido se cierra y se vuelve a abrir para cambiarlo.
-> 更改语言时 Nítido 会关闭并重新打开。
+> 更改语言时 Nitido 会关闭并重新打开。
 
 < Reportar una falla o proponer una idea
 > 报告故障或提出建议
 
 < Escribes qué pasó y ves exactamente qué datos se incluyen. Nítido no envía nada por su cuenta.
-> 你写下发生了什么，并能看到具体包含哪些数据。Nítido 不会自行发送任何内容。
+> 你写下发生了什么，并能看到具体包含哪些数据。Nitido 不会自行发送任何内容。
 
 < Escribir
 > 填写
@@ -1266,7 +1266,7 @@
 > 你的配置
 
 < Inicio a pantalla completa y teclas de Nítido
-> Nítido 全屏启动器和按键
+> Nitido 全屏启动器和按键
 
 < Silenciar
 > 静音
@@ -1299,7 +1299,7 @@
 > 打开启动器
 
 < Nítido · Inicio
-> Nítido · 启动器
+> Nitido · 启动器
 
 < Busca una app o escribe una cuenta
 > 搜索应用或输入算式
@@ -1326,7 +1326,7 @@
 > 隐藏
 
 < Abrir Nítido
-> 打开 Nítido
+> 打开 Nitido
 
 < Pausar teclas y atajos
 > 暂停按键和快捷键
@@ -1476,7 +1476,7 @@
 >  返回 
 
 < el historial contiene un cambio que Nítido no reconoce, así que no se aplicó
-> 历史记录中包含 Nítido 无法识别的更改，因此未应用
+> 历史记录中包含 Nitido 无法识别的更改，因此未应用
 
 < Apagado: 
 > 已关闭： 
@@ -2262,7 +2262,7 @@
 > Win+G 面板：录制和查看性能。没有它时，Win+G 会显示提示。
 
 < Windows guarda miles de sus opciones en una base de datos interna llamada registro. Es como una libreta gigante: cada línea tiene una ubicación, un nombre y un valor. Windows y los programas leen esas líneas y actúan según lo que dicen. Muchas no tienen botón en Configuración, pero existen igual.\n\nNítido anota el valor que tienes, escribe uno nuevo y listo: no instala nada ni modifica archivos de Windows. Por eso se puede deshacer, basta con volver a escribir lo que decía antes.
-> Windows 把成千上万的选项保存在一个叫做注册表的内部数据库里。它就像一本巨大的笔记本：每一行都有位置、名称和值。Windows 和程序会读取这些行并据此工作。其中许多在“设置”里没有按钮，但确实存在。\n\nNítido 记下你现有的值，写入新值，仅此而已：不安装任何东西，也不修改 Windows 文件。所以可以撤销，只要写回原来的内容即可。
+> Windows 把成千上万的选项保存在一个叫做注册表的内部数据库里。它就像一本巨大的笔记本：每一行都有位置、名称和值。Windows 和程序会读取这些行并据此工作。其中许多在“设置”里没有按钮，但确实存在。\n\nNitido 记下你现有的值，写入新值，仅此而已：不安装任何东西，也不修改 Windows 文件。所以可以撤销，只要写回原来的内容即可。
 
 < Hay tres tipos de cambio. Un valor del registro es una opción. Un servicio es un programa sin ventana que Windows mantiene corriendo de fondo. Una tarea programada es algo que Windows ejecuta solo cada cierto tiempo. Si la ruta dice "Policies", es una directiva: el mismo mecanismo con que las empresas administran sus PC, y tiene prioridad sobre lo que diga Configuración.
 > 更改分三类。注册表值是一个选项。服务是没有窗口、由 Windows 在后台保持运行的程序。计划任务是 Windows 每隔一段时间自动执行的操作。如果路径中有“Policies”，那就是策略：与企业管理电脑所用的机制相同，优先于“设置”中的选项。
@@ -2445,7 +2445,7 @@
 > 启动程序会更早出现。代价是全部同时打开：内存少或使用机械硬盘时，最初几秒可能更慢。Microsoft 没有公开说明这些值，某次更新可能会让它们失效。
 
 < Cuando pasas el mouse sobre una opción con flecha (como "Nuevo" en el escritorio), Windows no abre el submenú enseguida: espera por si solo ibas de pasada. Esa espera es un número guardado en milisegundos, y de fábrica es 400, casi medio segundo. Nítido lo cambia a 100. El PC no trabaja más rápido; simplemente deja de esperar.
-> 当你把鼠标移到带箭头的选项上（例如桌面的“新建”），Windows 不会立刻打开子菜单，而是等一下，以防你只是路过。这个等待是一个以毫秒保存的数字，默认 400，接近半秒。Nítido 把它改为 100。电脑并没有变快，只是不再等待。
+> 当你把鼠标移到带箭头的选项上（例如桌面的“新建”），Windows 不会立刻打开子菜单，而是等一下，以防你只是路过。这个等待是一个以毫秒保存的数字，默认 400，接近半秒。Nitido 把它改为 100。电脑并没有变快，只是不再等待。
 
 < Los submenús clásicos salen más rápido. Los menús nuevos de Windows 11 y las apps modernas tienen sus propios tiempos y no cambian. No lo pongo en 0 porque se abrirían submenús sin querer.
 > 经典子菜单出现得更快。Windows 11 的新菜单和现代应用有自己的时间，不会改变。没有设为 0，是因为那样会误开子菜单。
@@ -2694,7 +2694,7 @@
 > 如果网页加载慢是由此引起的，会改善很多。如果你的 IPv6 正常，则没有好处。
 
 < Los programas dejan archivos de trabajo en una carpeta temporal y muchas veces olvidan borrarlos. Nítido elimina los que nadie ha tocado en más de un día. Los que están en uso, Windows no deja borrarlos y se saltan.
-> 程序会在临时文件夹中留下工作文件，而且常常忘记删除。Nítido 会删除一天以上未动过的文件。正在使用的文件 Windows 不允许删除，会被跳过。
+> 程序会在临时文件夹中留下工作文件，而且常常忘记删除。Nitido 会删除一天以上未动过的文件。正在使用的文件 Windows 不允许删除，会被跳过。
 
 < Espacio libre. No acelera el PC, salvo que el disco estuviera casi lleno.
 > 释放空间。除非磁盘几乎已满，否则不会让电脑变快。
@@ -2736,7 +2736,7 @@
 > 重建期间，最初几局会卡顿。不要当作日常清理使用。
 
 < Después de instalar, Windows Update deja los paquetes descargados por un tiempo. Nítido detiene el servicio, borra la carpeta y lo vuelve a encender.
-> 安装完成后，Windows 更新会把下载的安装包保留一段时间。Nítido 会停止服务、清空文件夹，再重新启动服务。
+> 安装完成后，Windows 更新会把下载的安装包保留一段时间。Nitido 会停止服务、清空文件夹，再重新启动服务。
 
 < Puede liberar varios GB justo después de una actualización grande.
 > 在大型更新之后可能释放数 GB。
@@ -2754,7 +2754,7 @@
 > 这通常是腾出空间最有效的方法。“可以删除”是安全的；“不要手动删除”表示应卸载所属程序；“由你决定”是你自己的文件。
 
 < Cuando Windows se actualiza, guarda la versión anterior de cada archivo por si hay que volver atrás. Primero, Nítido le pregunta a DISM, la herramienta de Microsoft, cuánto ocupan esos respaldos y te lo muestra. Solo si aceptas, borra los que ya fueron reemplazados.
-> Windows 更新时会保留每个文件的旧版本，以便需要时退回。Nítido 先向 Microsoft 的工具 DISM 查询这些备份占用多少空间，并告诉你。只有你同意后，才会删除已被替换的版本。
+> Windows 更新时会保留每个文件的旧版本，以便需要时退回。Nitido 先向 Microsoft 的工具 DISM 查询这些备份占用多少空间，并告诉你。只有你同意后，才会删除已被替换的版本。
 
 < Normalmente entre nada y unos pocos GB. Al terminar te dice cuánto recuperaste de verdad. Después no podrás desinstalar algunas actualizaciones antiguas.
 > 通常从几乎没有到几 GB 不等。完成后会告诉你实际回收了多少。之后将无法卸载某些旧更新。
@@ -2766,10 +2766,10 @@
 > 开机时争抢资源的程序更少，可用内存更多。在 8 GB 的电脑上，这是效果最明显的操作之一。
 
 < Estas apps vienen instaladas para tu usuario. Nítido le pide a Windows que las desinstale, tal como si hicieras clic derecho > Desinstalar en cada una.
-> 这些应用已为当前用户安装。Nítido 让 Windows 卸载它们，就像你对每个应用右键点击 > 卸载一样。
+> 这些应用已为当前用户安装。Nitido 让 Windows 卸载它们，就像你对每个应用右键点击 > 卸载一样。
 
 < winget es el instalador oficial de Microsoft por comandos. Tiene una lista pública con la dirección de descarga de cada programa y la huella digital del archivo; si lo descargado no coincide con esa huella, no lo instala. Nítido solo le dice cuáles quieres.
-> winget 是 Microsoft 官方的命令行安装工具。它有一份公开列表，包含每个程序的下载地址和文件指纹；如果下载内容与指纹不符，就不会安装。Nítido 只是告诉它你想要哪些。
+> winget 是 Microsoft 官方的命令行安装工具。它有一份公开列表，包含每个程序的下载地址和文件指纹；如果下载内容与指纹不符，就不会安装。Nitido 只是告诉它你想要哪些。
 
 < Instalas varios programas de una vez, sin buscar cada página ni presionar Siguiente.
 > 一次安装多个程序，无需逐个找网页或点“下一步”。
@@ -2835,7 +2835,7 @@
 > 如果“Full charge”低于“Design capacity”的一半，建议更换电池。
 
 < Durante 60 segundos, Windows mira qué programas trabajan y cuáles le piden al equipo que no se duerma. Al terminar, Nítido te lo resume. El informe completo queda como página web, en el idioma de tu Windows.
-> Windows 用 60 秒监测哪些程序在工作、哪些要求电脑不要睡眠。结束后由 Nítido 总结。完整报告保存为网页，使用你的 Windows 语言。
+> Windows 用 60 秒监测哪些程序在工作、哪些要求电脑不要睡眠。结束后由 Nitido 总结。完整报告保存为网页，使用你的 Windows 语言。
 
 < Sirve para encontrar qué gasta procesador sin que te des cuenta o por qué el PC no se suspende. Los "errores" del informe hablan de consumo eléctrico, no de fallas.
 > 有助于发现哪些程序在不知不觉中占用处理器，或电脑为什么无法睡眠。报告中的“错误”指的是耗电，不是故障。
@@ -2850,7 +2850,7 @@
 > Windows 会保存某一时刻的重要文件和整个注册表的副本。如果出现问题，“系统还原”会把一切恢复到那个时间点。
 
 < Es un segundo seguro, aparte del Historial de Nítido. No respalda tus documentos.
-> 这是 Nítido“历史记录”之外的第二重保障。不会备份你的文档。
+> 这是 Nitido“历史记录”之外的第二重保障。不会备份你的文档。
 
 < Para reaccionar al teclado, tiene que haber un programa escuchando. Es el mismo Nitido.exe funcionando sin ventana. Revisa cada tecla solo para saber si es una de las que configuraste; no guarda ni envía lo que escribes. Se inicia con Windows mediante un acceso directo en tu carpeta de Inicio.
 > 要响应键盘，就必须有一个程序在等待按键。它就是没有窗口运行的 Nitido.exe。它检查每个按键，只为判断是否是你配置过的；不会保存或发送你输入的内容。通过“启动”文件夹中的快捷方式随 Windows 启动。
@@ -2859,13 +2859,13 @@
 > 运行时会占用一些内存。关闭后程序退出，快捷方式也会删除。
 
 < Windows abre su menú cuando sueltas la tecla Windows sin haber tocado otra. Nítido se da cuenta antes, abre su inicio y mete en medio una tecla que no existe, así Windows cree que hiciste una combinación y no abre el suyo.
-> 当你松开 Windows 键且没有按过其他键时，Windows 会打开菜单。Nítido 会先察觉，打开自己的启动器，并插入一个不存在的按键，让 Windows 以为你按了组合键，从而不打开自己的菜单。
+> 当你松开 Windows 键且没有按过其他键时，Windows 会打开菜单。Nitido 会先察觉，打开自己的启动器，并插入一个不存在的按键，让 Windows 以为你按了组合键，从而不打开自己的菜单。
 
 < Con una ventana de administrador al frente no funciona: Windows no deja que un programa común vea esas teclas.
 > 前台是管理员窗口时无效：Windows 不允许普通程序看到这些按键。
 
 < Cuando presionas una F configurada, Nítido la detiene antes de que llegue al programa y envía en su lugar la tecla multimedia, por ejemplo Subir volumen. Si tienes Ctrl, Alt o Shift presionados, o el programa está en la lista de excepciones, la deja pasar.
-> 按下已配置的 F 键时，Nítido 会在它到达程序之前拦截，并改为发送媒体键，例如提高音量。如果同时按住 Ctrl、Alt 或 Shift，或程序在例外列表中，则会放行。
+> 按下已配置的 F 键时，Nitido 会在它到达程序之前拦截，并改为发送媒体键，例如提高音量。如果同时按住 Ctrl、Alt 或 Shift，或程序在例外列表中，则会放行。
 
 < En laptops, la BIOS suele tener su propia opción para esto (en HP, "Action Keys Mode"). Si la usas, no necesitas activar esta.
 > 笔记本的 BIOS 通常有自己的相应选项（惠普为“Action Keys Mode”）。如果使用它，就不需要开启此项。
@@ -3648,7 +3648,7 @@
 > 在更改之前先测量
 
 < Reinicia, espera 5 minutos y mide. Después de aplicar tus cambios, repites lo mismo y Nítido compara.
-> 重启，等 5 分钟后测量。应用更改后再做一次同样的步骤，Nítido 会进行比较。
+> 重启，等 5 分钟后测量。应用更改后再做一次同样的步骤，Nitido 会进行比较。
 
 < Medir ahora (30 segundos)
 > 立即测量（30 秒）
@@ -3696,13 +3696,13 @@
 > 将删除两次测量结果，并重新测量“之前”。
 
 < Cada vez que activas un ajuste, Nítido anota el valor que dejó. Al abrirse, vuelve a leer esos mismos valores y los compara. Si alguno es distinto, te lo muestra. No puede saber quién lo cambió: pudo ser una actualización de Windows, otro programa o tú desde Configuración.
-> 每次开启一项调整，Nítido 都会记下它留下的值。打开时会重新读取这些值并进行比较，如有不同就告诉你。它无法知道是谁改的：可能是 Windows 更新、其他程序，或你在设置中改的。
+> 每次开启一项调整，Nitido 都会记下它留下的值。打开时会重新读取这些值并进行比较，如有不同就告诉你。它无法知道是谁改的：可能是 Windows 更新、其他程序，或你在设置中改的。
 
 < Nada se repone solo. Si vuelves a activar uno, después podrás apagarlo y regresará al valor que tenías antes de usar Nítido.
-> 不会自动恢复任何内容。如果重新开启某项，之后仍可关闭，并回到使用 Nítido 之前的值。
+> 不会自动恢复任何内容。如果重新开启某项，之后仍可关闭，并回到使用 Nitido 之前的值。
 
 < Durante 30 segundos, Nítido lee la memoria y el procesador una vez por segundo y se queda con el valor del medio, para que un salto suelto no engañe. También cuenta procesos, servicios y programas de inicio. El tiempo de arranque lo anota Windows por su cuenta; en algunos equipos no existe.
-> 在 30 秒内，Nítido 每秒读取一次内存和处理器，并取中间值，以免偶然的波动造成误导。它还会统计进程、服务和启动程序。开机时间由 Windows 自己记录；有些电脑上没有。
+> 在 30 秒内，Nitido 每秒读取一次内存和处理器，并取中间值，以免偶然的波动造成误导。它还会统计进程、服务和启动程序。开机时间由 Windows 自己记录；有些电脑上没有。
 
 < Para que la comparación sea justa, reinicia, espera 5 minutos sin abrir nada y recién ahí mide, las dos veces igual. Los cambios pequeños aparecen como "sin cambio apreciable", porque dos mediciones del mismo PC nunca salen idénticas.
 > 为了公平比较，请重启，等 5 分钟且不打开任何东西，然后再测量，两次都一样。小的变化会显示为“无明显变化”，因为同一台电脑的两次测量不可能完全相同。
@@ -3717,10 +3717,10 @@
 > Windows 可以利用处理器的虚拟化功能，在恶意程序无法触及的独立区域检查驱动。这就是内存完整性。每次检查都会占用一点处理器时间。
 
 < En pruebas publicadas entre 2021 y 2023, el costo en juegos fue de casi nada a cerca de 15 %, con promedios cercanos a 5 % en una gráfica de gama alta. Varios juegos en línea piden tenerla encendida para su antitrampas. Nítido te muestra cómo está, pero no la apaga: es una protección real y la decisión es tuya.
-> 在 2021 至 2023 年发布的测试中，游戏性能损失从几乎没有到约 15% 不等，在一款高端显卡上平均接近 5%。一些网络游戏的反作弊要求开启它。Nítido 会显示其状态，但不会关闭它：这是真正的保护，由你决定。
+> 在 2021 至 2023 年发布的测试中，游戏性能损失从几乎没有到约 15% 不等，在一款高端显卡上平均接近 5%。一些网络游戏的反作弊要求开启它。Nitido 会显示其状态，但不会关闭它：这是真正的保护，由你决定。
 
 < Este equipo lo administra {0}. Los bloqueos los puso su área de informática, así que Nítido no los toca.
-> 这台电脑由 {0} 管理。这些限制由其 IT 部门设置，因此 Nítido 不会更改。
+> 这台电脑由 {0} 管理。这些限制由其 IT 部门设置，因此 Nitido 不会更改。
 
 < No encontré bloqueos de otros programas.
 > 没有发现其他程序留下的限制。
@@ -3741,7 +3741,7 @@
 > 删除
 
 < Nítido no puede saber quién los puso: pudo ser otro optimizador, un antivirus o tú. Revisa antes de aplicar. Todo queda en Historial y se puede deshacer.
-> Nítido 无法知道是谁设置的：可能是其他优化工具、杀毒软件，或你自己。应用前请先检查。一切都会记录在历史记录中，并可撤销。
+> Nitido 无法知道是谁设置的：可能是其他优化工具、杀毒软件，或你自己。应用前请先检查。一切都会记录在历史记录中，并可撤销。
 
 < Conviene quitarlos
 > 建议移除
@@ -3996,13 +3996,13 @@
 > 图标更少，部分应用的后台活动也更少。它们占用的磁盘空间很小。如果勾选新账户选项，Windows 会记下在升级版本时不要恢复它们；即便如此，Microsoft 仍可能再次推荐某个应用。
 
 < Muchos optimizadores escriben directivas, que son las reglas que usan las empresas para bloquear opciones. Al desinstalarlos, esas reglas quedan. Nítido compara una lista de reglas, servicios y tareas conocidas con lo que Windows trae de fábrica, y te muestra lo que sobra. Lo que activaste en Nítido no aparece: eso se apaga en su propio interruptor.
-> 许多优化工具会写入策略，也就是企业用来锁定选项的规则。卸载这些工具后，规则仍会留下。Nítido 将一份已知的规则、服务和任务清单与 Windows 的默认状态比较，并显示多出来的部分。你在 Nítido 中开启的内容不会出现：请用它们各自的开关关闭。
+> 许多优化工具会写入策略，也就是企业用来锁定选项的规则。卸载这些工具后，规则仍会留下。Nitido 将一份已知的规则、服务和任务清单与 Windows 的默认状态比较，并显示多出来的部分。你在 Nitido 中开启的内容不会出现：请用它们各自的开关关闭。
 
 < Vuelven las opciones que estaban en gris, desaparece "administrado por tu organización" y Windows Update revive. Si quitas reglas de privacidad, Windows vuelve a enviar lo que envía de fábrica. No recupera apps borradas ni archivos del sistema: para eso está Reparar archivos de Windows.
 > 变灰的选项会恢复，“由你的组织管理”会消失，Windows 更新也会恢复工作。如果移除隐私规则，Windows 会恢复默认的数据发送。它不能恢复已删除的应用或系统文件；如需恢复，请使用“修复 Windows 文件”。
 
 < Windows Update guarda una marca de "oculta" para cada actualización. Nítido le pregunta qué tiene pendiente y pone esa marca en las que elijas, igual que la herramienta oficial de Microsoft para ocultar actualizaciones.
-> Windows 更新会为每个更新保存一个“隐藏”标记。Nítido 查询有哪些待安装的更新，并给你选择的更新加上该标记，与 Microsoft 官方的隐藏更新工具相同。
+> Windows 更新会为每个更新保存一个“隐藏”标记。Nitido 查询有哪些待安装的更新，并给你选择的更新加上该标记，与 Microsoft 官方的隐藏更新工具相同。
 
 < Esa actualización deja de instalarse sola y el resto sigue normal. Cuando Microsoft publica otra que la reemplaza, la nueva sí llega.
 > 该更新不再自动安装，其他更新照常。当 Microsoft 发布替代它的更新时，新的更新仍会到来。
@@ -4191,7 +4191,7 @@
 > 推荐项已全部开启
 
 < Si una actualización de Windows cambia algo, Nítido te avisa al abrirlo.
-> 如果 Windows 更新改动了什么，Nítido 会在你打开时告诉你。
+> 如果 Windows 更新改动了什么，Nitido 会在你打开时告诉你。
 
 < Ya tienes {0} de {1}. Verás la lista completa antes de cambiar algo.
 > 共 {1} 项，已开启 {0} 项。更改之前会显示完整列表。
